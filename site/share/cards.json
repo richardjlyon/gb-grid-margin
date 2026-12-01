@@ -1,13 +1,13 @@
 {
-  "asof": "30 November 2026",
+  "asof": "01 December 2026",
   "cards": [
     {
       "slug": "live-balance",
       "figure": "49%",
       "label": "of Britain's grid was firm power \u2014 the rest depended on weather and imports, in roughly equal measure.",
       "kind": "live",
-      "version": "ff56d15c29",
-      "png": "/share/live-balance.png?v=ff56d15c29"
+      "version": "28e1ea2071",
+      "png": "/share/live-balance.png?v=28e1ea2071"
     },
     {
       "slug": "recent-lull",
