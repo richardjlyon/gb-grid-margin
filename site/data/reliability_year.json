@@ -7,7 +7,7 @@
     "The live gauge reads NESO's embedded forecast; this settled series reads NESO's embedded outturn estimate (same owner, sibling product) and lags ~21 days, so it ends before today \u2014 the live 'now' caret is not part of the settled series.",
     "The reliable share can read above 100% on net-export half-hours, because firm generation exceeded GB demand and the surplus was exported. This is faithful to the live gauge, not an error."
   ],
-  "generated_utc": "2026-12-04T09:25:51.867267+00:00",
+  "generated_utc": "2026-12-04T20:08:34.728350+00:00",
   "start_utc": "2025-11-09T23:30:00Z",
   "step_minutes": 30,
   "values": [
