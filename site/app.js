@@ -6,6 +6,7 @@
 // presentation; every number it shows comes from one of those, and every figure carries
 // its baked source line. Pure maths lives in render.js (unit-tested).
 import { resolveState } from './live.js';
+import { fetchAvailable, importCapacity } from './interconnect.js';
 import { resolveWarnings } from './warnings.js';
 import { windLullLamp, firmMajorityLamp, heavyImportsLamp, overcastLamp, scarcityLamp, scarcityShapeClass } from './conditions.js';
 import {
@@ -941,11 +942,11 @@ function updateComputedLamps(verdict) {
   const uDist = REL_CARPET ? distForDays(REL_CARPET, REL_CARPET.days) : null;
   const firmP25 = uDist ? 100 - uDist.p75 : NaN;
   const firm = ov.firm || firmMajorityLamp(verdict ? verdict.firm_pct : NaN, firmP25);
-  // imports: signed net-import share of interconnector capacity (the Entry-03 needle's basis), against
+  // imports: signed net-import share of AVAILABLE interconnector capacity (the Entry-03 needle's basis), against
   // the P75 of that panel's box-plot. Same capacity denominator the panel uses.
   const ipData = window.__importPowerData;
   const impDist = (ipData && ipData.days) ? distForDays(ipData, ipData.days) : null;
-  const impCapMw = (ipData && ipData.capacity_mw) || 10300;
+  const impCapMw = importCapacity(IMPORT_AVAIL, ipData).mw;   // capacity AVAILABLE now (REMIT)
   const impPct = (verdict && Number.isFinite(verdict.net_import_mw))
     ? (verdict.net_import_mw / impCapMw) * 100 : NaN;
   const imp = ov.import || heavyImportsLamp(impPct, impDist ? impDist.p75 : NaN);
@@ -1368,7 +1369,9 @@ function renderImportRate(data, live, liveVerdict) {
 function renderImportPower(data, verdict) {
   window.__importPowerData = data;
   const has = !!(data && data.days && data.days.length);
-  const capMw = (data && data.capacity_mw) || 10300;
+  // The dial divides by the capacity AVAILABLE now (Elexon REMIT outage notices, read live by
+  // refreshImportAvailability; else the build-time figure; else the rated fleet), as the carpet does.
+  const capMw = importCapacity(IMPORT_AVAIL, data).mw;
   const days = has ? data.days : null;
   const dist = has ? distForDays(data, days) : null;
   const liveNet = verdict && Number.isFinite(verdict.net_import_mw) ? Math.max(0, verdict.net_import_mw) : 0;
@@ -1380,11 +1383,11 @@ function renderImportPower(data, verdict) {
         kind: 'import', label: 'Imports', palette: DIAL_PALETTE.import,
         nameplateMw: capMw, sat: has ? data.sat : 1, days, dist,
         liveCf: capMw ? liveNet / capMw : 0,
-        unitNoun: 'interconnector capacity',
-        legendLabels: { lo: 'No imports', hi: 'Full capacity' },
+        unitNoun: 'available interconnector capacity',
+        legendLabels: { lo: 'No imports', hi: 'All available capacity' },
         gaugeExtra: dialNowLine('import', netRaw, demandMw, 'demand'),   // live net imports + share of demand (exposure)
-        gaugeLabel: 'Imports — net imports as a share of interconnector capacity',
-        carpetAria: 'Net imports as a share of GB interconnector capacity, every half-hour of the last year. Date runs left to right; time of day runs top (00:00) to bottom (24:00). Pale = little or no import; deepening magenta = leaning harder on imports.',
+        gaugeLabel: 'Imports — net imports as a share of the interconnector capacity available',
+        carpetAria: 'Net imports as a share of the GB interconnector capacity available (cables out of service excluded), every half-hour of the last year. Date runs left to right; time of day runs top (00:00) to bottom (24:00). Pale = little or no import; deepening magenta = leaning harder on imports.',
       })}
     </div>
     ${entryFooter('imports', [{ href: 'import.html', label: 'What those imports cost: the £ history since 2016' }])}`;
@@ -1488,9 +1491,30 @@ function logLiveCycle(state) {
   return summary;
 }
 
+// Interconnector capacity available now, from Elexon REMIT outage notices (site/interconnect.js).
+// Notices change rarely, so it is re-read at most every 15 minutes; a failed read keeps the last good
+// figure, and with none the dial falls back to import_power.json's build-time figure.
+let IMPORT_AVAIL = null;
+let IMPORT_AVAIL_AT = 0;
+const IMPORT_AVAIL_TTL_MS = 15 * 60 * 1000;
+async function refreshImportAvailability() {
+  const links = window.__importPowerData && window.__importPowerData.links;
+  if (!links || Date.now() - IMPORT_AVAIL_AT < IMPORT_AVAIL_TTL_MS) return;
+  try {
+    IMPORT_AVAIL = await fetchAvailable(links, Date.now(), async (url) => {
+      const r = await fetch(url, { cache: 'no-store' });
+      if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      return r.json();
+    });
+    IMPORT_AVAIL_AT = Date.now();
+  } catch (e) {
+    console.warn('[grid] REMIT availability read failed — using the last good / build-time figure', e);
+  }
+}
+
 async function refreshLive() {
   try {
-    const state = await resolveState({}, () => Date.now());
+    const [state] = await Promise.all([resolveState({}, () => Date.now()), refreshImportAvailability()]);
     const feedSummary = logLiveCycle(state);
     renderVerdict(state);
     updateComputedLamps(state.verdict);

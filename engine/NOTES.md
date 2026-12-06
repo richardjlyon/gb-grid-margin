@@ -687,8 +687,8 @@ honestly, on settled data, by the wind detail page's drought plot. An earlier `w
 series (transmission-only daily run counter) was built and then removed for this reason.
 
 **Heavy imports — trips on capacity `> P75`, reads the exposure (`% of supply`).** The *trigger* is
-net imports as a share of GB interconnector capacity — the signed figure the Entry-03 dial needle
-points to (sum of signed `INT*` columns ÷ active-reporting interconnector capacity; see §15 / the
+net imports as a share of the GB interconnector capacity available — the signed figure the Entry-03
+dial needle points to (sum of signed `INT*` columns ÷ available interconnector capacity; see §20 / the
 import-power payload) — exceeding the **P75** of that panel's box-plot (above the usual half: the
 cables working harder than in a typical hour). An export hour is a negative share and so never trips.
 But the lamp **displays a different number from the one it trips on**: it reads **net imports as a
@@ -817,3 +817,50 @@ is now the single author.** It holds a flat registry of ~12 units keyed by stabl
 
 The per-module payload `source`/`basis` fields remain (the share cards and some panels still read
 them); the registry is their canonical home and should be kept in step when a basis changes.
+
+## 20. Import gauges divide by AVAILABLE interconnector capacity *(aios-harness#319, 2026-12-06)*
+
+Richard ruled on 6 Dec 2026: the import gauges divide net imports by the capacity the cables can
+actually carry, not their full rated 10.3 GW. Found on the mid-November 2026 dark band: IFA ran flat
+near 1,000 MW from 13 to 22 Nov while the heatmap still counted all 2,000 MW.
+
+**Source.** Elexon REMIT outage notices (`/remit/list/by-event`, 7-day window, one asset per call,
+then `/remit?messageId=…`). Each cable's import direction is one REMIT asset, kept as `remit_asset` in
+`data/interconnectors.json`: `I_IEG-*` for eight links, `I_IBG-BRTN1` (BritNed) and `I_ING-NEMO1`
+(Nemo). Found from Elexon's BM unit register plus a scan of every REMIT notice from Dec 2025 to Dec
+2026 (16,746 messages); `I_IED-*`/`I_IBD-`/`I_IND-` are the export directions, ignored.
+
+**Reading a notice.** Latest revision of each notice (`mrid`); `Dismissed` ignored; the
+`outageProfile` step covering the instant overrides the headline `availableCapacity`; where notices
+overlap the lowest figure wins (operators write later notices "taking into account" earlier ones); a
+missing or negative figure is skipped; a cable never counts above its DESNZ rated capacity (Viking
+notices say 1,456 MW, the table 1,400). East-West and Moyle notices carry `normalCapacity` 0.0: their
+`availableCapacity` is still a real declaration and is used. Read at the half-hour's MIDPOINT.
+
+**The "known gap" was not a gap.** The ticket expected REMIT to say 1,500 MW for IFA through
+November (the headline `availableCapacity`), against flows near 1,000. The notice's own outage
+profile says 1,000 MW from 24 Oct to 1 Dec 16:53, then 1,500 to 11 Dec, then 1,000 to 12 Dec (revision
+3, published 1 Dec). Reading the profile, declared and flowing agree; no figure was invented.
+
+**Pipeline.**
+- `engine/remit.py` — parse, `Availability.leg_mw(leg, t, rated)`, the store
+  `data/history/remit_interconnectors.json` (`coverage` from/to + notices), `merge` (refuses a gap in
+  coverage), `guard_store`, CLI `backfill [from] | append | validate`. Backfilled from 2025-01-01 so
+  both post-mortem days are covered. The daily `append` re-reads the last 28 days and 7 days ahead:
+  notices are revised after the event (IFA's was revised on 1 Dec, back-dating its profile).
+- `engine/import_cost.py` — `available_capacity_mw(row, caps, avail)`; `import_cf_carpet_days` and
+  `build_power_payload` take `avail`. The payload now carries `links` (rating + REMIT asset per cable,
+  for the live dial) and `available_mw` (the build-time total, the dial's fallback).
+- `engine/derived.py` — `_import_power` builds the payload with the REMIT store and guards that the
+  store covers the carpet and every post-mortem window (fails the build loudly otherwise); the same
+  `avail` goes to `engine/scenarios.py` → `engine/snapshot.py` for post-mortem frames.
+- `site/interconnect.js` — the live twin: `availableMw`, `fetchAvailable` (10 list calls + 1 detail
+  call, re-read at most every 15 min), `importCapacity` (live → build-time → rated). `site/app.js`
+  uses it for the dial and the HEAVY IMPORTS lamp, so both sides of the lamp's P75 test move together.
+- Gate: `tests/test_import_cost_gate.py` recomputes every carpet cell from the raw REMIT store with
+  its own code. Workflow: `remit append` + `validate`, best-effort with revert like the other stores;
+  the derived build's guard is what fails loudly if coverage falls behind the settled data.
+
+Not changed: import share of demand, import cost, the £/h rate, firm/weather share. Wind and solar keep
+nameplate denominators (the DUKES load-factor convention).
+

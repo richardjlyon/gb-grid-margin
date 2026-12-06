@@ -156,8 +156,9 @@
     <h2>Imports (§03)</h2>
     <article class="source-card" data-unit="import-power" id="src-import-power">
       <div class="source-card__head"><h3>Imports — capacity-factor panel (live needle, settled strip)</h3><span class="cadence cadence--settled">settled</span></div>
-      <p class="source-card__feeds"><span class="k">Feeds</span> <a href="https://bmrs.elexon.co.uk/generation-by-fuel-type" rel="noopener">Elexon FUELINST (live)</a>, <a href="https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH" rel="noopener">Elexon FUELHH (settled)</a>, <a href="https://www.gov.uk/government/publications/next-steps-for-electricity-interconnection-in-great-britain/next-steps-for-electricity-interconnection-in-great-britain-accessible-webpage" rel="noopener">DESNZ GB interconnector capacity</a></p>
-      <p class="source-card__basis"><span class="k">Basis</span> Net imports as a share of GB interconnector capacity per half-hour = max(net interconnector inflow, 0) ÷ the capacity of the legs reporting that half-hour. The live needle is the same net-import figure as the verdict gauge; export half-hours floor to zero.</p>
+      <p class="source-card__feeds"><span class="k">Feeds</span> <a href="https://bmrs.elexon.co.uk/generation-by-fuel-type" rel="noopener">Elexon FUELINST (live)</a>, <a href="https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH" rel="noopener">Elexon FUELHH (settled)</a>, <a href="https://www.gov.uk/government/publications/next-steps-for-electricity-interconnection-in-great-britain/next-steps-for-electricity-interconnection-in-great-britain-accessible-webpage" rel="noopener">DESNZ GB interconnector capacity</a>, <a href="https://data.elexon.co.uk/bmrs/api/v1/remit/list/by-event" rel="noopener">Elexon REMIT (interconnector outage notices)</a></p>
+      <p class="source-card__basis"><span class="k">Basis</span> Net imports as a share of the GB interconnector capacity available per half-hour = max(net interconnector inflow, 0) ÷ the capacity available on the legs reporting that half-hour: each cable's rated capacity, less what its operator's REMIT outage notices declare out of service. The live needle is the same net-import figure as the verdict gauge, over the capacity the live REMIT notices declare available now; export half-hours floor to zero.</p>
+      <ul class="source-card__caveats"><li>The denominator is the capacity the operators declare available in their REMIT notices, not a measured limit: a cable can run below its declared figure for market reasons, or briefly above it.</li></ul>
       <p class="source-card__more"><a href="#import-cost">→ full method</a></p>
     </article>
     <article class="source-card" data-unit="import-cost" id="src-import-cost">
@@ -186,8 +187,8 @@
     </article>
     <article class="source-card" data-unit="lamps-computed" id="src-lamps-computed">
       <div class="source-card__head"><h3>Computed lamps — UNRELIABLE · WIND LULL · HEAVY IMPORTS</h3><span class="cadence cadence--live">live</span></div>
-      <p class="source-card__feeds"><span class="k">Feeds</span> <a href="https://bmrs.elexon.co.uk/generation-by-fuel-type" rel="noopener">Elexon FUELINST (live)</a>, <a href="https://www.neso.energy/data-portal/embedded-wind-and-solar-forecasts" rel="noopener">NESO embedded wind &amp; solar forecast</a>, <a href="https://www.gov.uk/government/publications/next-steps-for-electricity-interconnection-in-great-britain/next-steps-for-electricity-interconnection-in-great-britain-accessible-webpage" rel="noopener">DESNZ GB interconnector capacity</a>, <a href="https://www.gov.uk/government/statistical-data-sets/dukes-renewable-sources-of-energy-chapter-6" rel="noopener">DUKES 2025, Table 6.2 (UK nameplate, end-2024)</a></p>
-      <p class="source-card__basis"><span class="k">Basis</span> Each computed lamp goes amber when the live reading leaves the usual half — the P25–P75 box of that panel's own rolling-year distribution — on the concerning side: UNRELIABLE when firm share of demand &lt; P25, WIND LULL when wind capacity factor (wind ÷ DUKES nameplate) &lt; P25, HEAVY IMPORTS when net imports ÷ interconnector capacity &gt; P75. Each active lamp shows the reading most telling for its condition: WIND LULL the live wind capacity factor itself (the same wind ÷ nameplate it trips on); UNRELIABLE the weather-and-imports share of demand; HEAVY IMPORTS the net-import share of supply. The threshold is the box-plot beside the panel.</p>
+      <p class="source-card__feeds"><span class="k">Feeds</span> <a href="https://bmrs.elexon.co.uk/generation-by-fuel-type" rel="noopener">Elexon FUELINST (live)</a>, <a href="https://www.neso.energy/data-portal/embedded-wind-and-solar-forecasts" rel="noopener">NESO embedded wind &amp; solar forecast</a>, <a href="https://www.gov.uk/government/publications/next-steps-for-electricity-interconnection-in-great-britain/next-steps-for-electricity-interconnection-in-great-britain-accessible-webpage" rel="noopener">DESNZ GB interconnector capacity</a>, <a href="https://data.elexon.co.uk/bmrs/api/v1/remit/list/by-event" rel="noopener">Elexon REMIT (interconnector outage notices)</a>, <a href="https://www.gov.uk/government/statistical-data-sets/dukes-renewable-sources-of-energy-chapter-6" rel="noopener">DUKES 2025, Table 6.2 (UK nameplate, end-2024)</a></p>
+      <p class="source-card__basis"><span class="k">Basis</span> Each computed lamp goes amber when the live reading leaves the usual half — the P25–P75 box of that panel's own rolling-year distribution — on the concerning side: UNRELIABLE when firm share of demand &lt; P25, WIND LULL when wind capacity factor (wind ÷ DUKES nameplate) &lt; P25, HEAVY IMPORTS when net imports ÷ available interconnector capacity &gt; P75. Each active lamp shows the reading most telling for its condition: WIND LULL the live wind capacity factor itself (the same wind ÷ nameplate it trips on); UNRELIABLE the weather-and-imports share of demand; HEAVY IMPORTS the net-import share of supply. The threshold is the box-plot beside the panel.</p>
       <ul class="source-card__caveats"><li>The amber lamps are this site's own reading of live conditions, not an official statement of system state. Only the red SCARCITY NOTICE carries an authoritative NESO source.</li></ul>
       <p class="source-card__more"><a href="#conditions">→ full method</a></p>
     </article>
@@ -482,7 +483,8 @@
             <p class="meta">
                 Sources: Elexon FUELINST + NESO embedded (live wind CF, solar
                 CF, firm share, net imports) &#247; DUKES nameplate &amp; DESNZ
-                interconnector capacity · Elexon SYSWARN (system warnings, live)
+                interconnector capacity less Elexon REMIT outage notices ·
+                Elexon SYSWARN (system warnings, live)
                 · cadence: all lamps live, ~5 min
             </p>
             <p>
@@ -569,8 +571,8 @@
                 </li>
                 <li>
                     <strong>HEAVY IMPORTS.</strong> The trigger is net imports
-                    as a share of GB
-                    <strong>interconnector capacity</strong> &#8212; the figure
+                    as a share of the GB
+                    <strong>interconnector capacity available</strong> &#8212; the figure
                     the imports dial points to &#8212; exceeding the
                     <strong>75th percentile</strong> of that panel's
                     distribution (the cables working harder than in a typical
@@ -709,7 +711,8 @@
             </h2>
             <p class="meta">
                 Sources: Elexon FUELHH net interconnector flow; DESNZ GB
-                interconnector capacity; Elexon system (cash-out) price.
+                interconnector capacity; Elexon REMIT interconnector outage
+                notices; Elexon system (cash-out) price.
                 Settled, back to 2016.
             </p>
             <p>
@@ -718,27 +721,43 @@
                     interconnectors.</strong
                 >
                 The homepage shows imports the way it shows wind and solar: net
-                imports as a share of <strong>interconnector capacity</strong> —
-                a capacity factor — not in £. The denominator is GB's
-                operational interconnector capacity, currently
-                <strong>10.3 GW</strong> across ten links (IFA, IFA2, ElecLink,
-                BritNed, Nemo Link, North Sea Link, Viking Link, East-West,
-                Greenlink and Moyle), from
+                imports as a share of capacity — a capacity factor — not in £.
+                The difference is that the denominator is the interconnector
+                capacity <strong>available</strong> in each half-hour, not the
+                full rated capacity: a cable that is partly or wholly out of
+                service cannot carry power, so counting it would understate how
+                hard the working cables are running. GB has
+                <strong>10.3 GW</strong> of rated interconnector capacity across
+                ten links (IFA, IFA2, ElecLink, BritNed, Nemo Link, North Sea
+                Link, Viking Link, East-West, Greenlink and Moyle), from
                 <a
                     href="https://www.gov.uk/government/publications/next-steps-for-electricity-interconnection-in-great-britain/next-steps-for-electricity-interconnection-in-great-britain-accessible-webpage"
                     >DESNZ interconnector statistics</a
                 >
                 (the per-link table is in
                 <code>data/interconnectors.json</code>, reconciling to the 10.3
-                GW headline). For each settled half-hour the denominator is the
-                capacity of the legs <em>reporting</em> that half-hour: settled
-                FUELHH blanks a leg before its link was commissioned, so the
-                capacity factor tracks the fleet exactly as it grew — Greenlink,
-                for example, only counts from its 2025 commissioning, with no
-                commissioning-date table needed. The dial's MW ring runs from 0
-                to the full fleet; the live needle reads net imports ÷ capacity
-                — the same net-import figure as the verdict gauge and the
-                conditions lamp. Export half-hours floor to zero.
+                GW headline). From each link's rated capacity we take away what
+                its operator declares out of service in its
+                <a href="https://data.elexon.co.uk/bmrs/api/v1/remit/list/by-event"
+                    >REMIT outage notices</a
+                >
+                published by Elexon, read at the middle of each half-hour: the
+                latest revision of each notice, the notice's step-by-step outage
+                profile where it has one, and the lowest figure where notices
+                overlap. A link with no notice counts in full. The notices are
+                stored in <code>data/history/remit_interconnectors.json</code>
+                and refreshed with the daily data; the build fails if they do
+                not cover every half-hour shown. The denominator is therefore
+                the operators' own declared availability, not a measured limit:
+                a cable can run below its declared figure for market reasons,
+                or briefly above it. Settled FUELHH also blanks a leg before its
+                link was commissioned, so the fleet grows as it did — Greenlink,
+                for example, only counts from its 2025 commissioning. The dial's
+                MW ring runs from 0 to the capacity available now; the live
+                needle reads net imports ÷ the capacity the live REMIT notices
+                declare available now — the same net-import figure as the
+                verdict gauge and the conditions lamp. Export half-hours floor
+                to zero.
             </p>
             <p>
                 <strong>The cost lives on the detail page.</strong> The

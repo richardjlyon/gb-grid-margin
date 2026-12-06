@@ -1,0 +1,7243 @@
+{
+ "source": "Elexon REMIT outage notices, https://data.elexon.co.uk/bmrs/api/v1/remit (import assets in data/interconnectors.json); latest revision of each notice",
+ "coverage": {
+  "from": "2025-01-01",
+  "to": "2026-12-13"
+ },
+ "notices": [
+  {
+   "mrid": "0934762398450934-ELXP-RMT-87346534",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2025-05-27T06:00:00Z",
+   "end": "2025-05-29T11:00:00Z",
+   "profile": [
+    [
+     "2025-05-27T06:00:00Z",
+     "2025-05-29T11:00:00Z",
+     0.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "Maintenance and Repair Outage",
+   "published": "2025-05-28T17:46:05Z"
+  },
+  {
+   "mrid": "1090397333800420-ELXP-RMT-93546030",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2025-09-29T03:00:00Z",
+   "end": "2025-09-29T07:00:00Z",
+   "profile": [
+    [
+     "2025-09-29T03:00:00Z",
+     "2025-09-29T04:00:00Z",
+     324.0
+    ],
+    [
+     "2025-09-29T04:00:00Z",
+     "2025-09-29T05:00:00Z",
+     308.0
+    ],
+    [
+     "2025-09-29T05:00:00Z",
+     "2025-09-29T06:00:00Z",
+     190.0
+    ],
+    [
+     "2025-09-29T06:00:00Z",
+     "2025-09-29T07:00:00Z",
+     490.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "TSO NTC Reduction",
+   "published": "2025-09-28T13:30:52Z"
+  },
+  {
+   "mrid": "10X1001A1001A58S-ELXP-RMT-25111402",
+   "revision": 1,
+   "asset": "I_IBG-BRTN1",
+   "leg": "INTNED",
+   "status": "Active",
+   "normal_mw": 1016.0,
+   "available_mw": 508.0,
+   "start": "2025-11-14T12:05:00Z",
+   "end": "2025-11-14T13:00:00Z",
+   "profile": [
+    [
+     "2025-11-14T12:05:00Z",
+     "2025-11-14T13:00:00Z",
+     508.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Unplanned outage: Asset Failure",
+   "published": "2025-11-14T12:26:44Z"
+  },
+  {
+   "mrid": "10X1001A1001A58S-ELXP-RMT-26031002",
+   "revision": 1,
+   "asset": "I_IBG-BRTN1",
+   "leg": "INTNED",
+   "status": "Active",
+   "normal_mw": 1016.0,
+   "available_mw": 1016.0,
+   "start": "2026-03-10T21:37:00Z",
+   "end": "2026-03-11T07:00:00Z",
+   "profile": [
+    [
+     "2026-03-10T21:37:00Z",
+     "2026-03-11T07:00:00Z",
+     1016.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Unplanned outage: Additional capacity above installed capacity currently unavailable",
+   "published": "2026-03-10T22:09:57Z"
+  },
+  {
+   "mrid": "10X1001A1001A58S-ELXP-RMT-26031302",
+   "revision": 4,
+   "asset": "I_IBG-BRTN1",
+   "leg": "INTNED",
+   "status": "Active",
+   "normal_mw": 1016.0,
+   "available_mw": 508.0,
+   "start": "2026-03-13T13:13:00Z",
+   "end": "2026-03-17T23:00:00Z",
+   "profile": [
+    [
+     "2026-03-13T13:13:00Z",
+     "2026-03-15T19:00:00Z",
+     1016.0
+    ],
+    [
+     "2026-03-15T19:00:00Z",
+     "2026-03-16T03:00:00Z",
+     508.0
+    ],
+    [
+     "2026-03-16T03:00:00Z",
+     "2026-03-17T23:00:00Z",
+     1016.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Unplanned outage: Additional capacity above installed capacity currently unavailable",
+   "published": "2026-03-16T09:27:44Z"
+  },
+  {
+   "mrid": "10X1001A1001A58S-ELXP-RMT-26032302",
+   "revision": 2,
+   "asset": "I_IBG-BRTN1",
+   "leg": "INTNED",
+   "status": "Active",
+   "normal_mw": 1016.0,
+   "available_mw": 689.0,
+   "start": "2026-03-23T06:00:00Z",
+   "end": "2026-03-23T08:11:00Z",
+   "profile": [
+    [
+     "2026-03-23T06:00:00Z",
+     "2026-03-23T08:11:00Z",
+     689.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "Planned outage: Foreseen maintenance",
+   "published": "2026-03-23T08:14:59Z"
+  },
+  {
+   "mrid": "10X1001A1001A58S-ELXP-RMT-26033102",
+   "revision": 1,
+   "asset": "I_IBG-BRTN1",
+   "leg": "INTNED",
+   "status": "Active",
+   "normal_mw": 1016.0,
+   "available_mw": 689.0,
+   "start": "2026-03-31T06:00:00Z",
+   "end": "2026-03-31T10:00:00Z",
+   "profile": [
+    [
+     "2026-03-31T06:00:00Z",
+     "2026-03-31T10:00:00Z",
+     689.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "Planned outage: Foreseen Maintenance",
+   "published": "2026-03-30T10:34:57Z"
+  },
+  {
+   "mrid": "10X1001A1001A58S-ELXP-RMT-26040202",
+   "revision": 1,
+   "asset": "I_IBG-BRTN1",
+   "leg": "INTNED",
+   "status": "Active",
+   "normal_mw": 1016.0,
+   "available_mw": 689.0,
+   "start": "2026-04-02T05:00:00Z",
+   "end": "2026-04-02T13:00:00Z",
+   "profile": [
+    [
+     "2026-04-02T05:00:00Z",
+     "2026-04-02T13:00:00Z",
+     689.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "Planned outage: Foreseen Maintenance",
+   "published": "2026-03-31T20:28:00Z"
+  },
+  {
+   "mrid": "10X1001A1001A58S-ELXP-RMT-26041202",
+   "revision": 1,
+   "asset": "I_IBG-BRTN1",
+   "leg": "INTNED",
+   "status": "Active",
+   "normal_mw": 1016.0,
+   "available_mw": 1016.0,
+   "start": "2026-04-12T05:00:00Z",
+   "end": "2026-05-10T15:00:00Z",
+   "profile": [
+    [
+     "2026-04-12T05:00:00Z",
+     "2026-04-12T15:00:00Z",
+     1016.0
+    ],
+    [
+     "2026-04-12T15:00:00Z",
+     "2026-04-14T05:00:00Z",
+     1016.0
+    ],
+    [
+     "2026-04-14T05:00:00Z",
+     "2026-04-14T18:00:00Z",
+     1016.0
+    ],
+    [
+     "2026-04-14T18:00:00Z",
+     "2026-04-25T04:00:00Z",
+     1016.0
+    ],
+    [
+     "2026-04-25T04:00:00Z",
+     "2026-04-26T16:00:00Z",
+     1016.0
+    ],
+    [
+     "2026-04-26T16:00:00Z",
+     "2026-05-02T05:00:00Z",
+     1016.0
+    ],
+    [
+     "2026-05-02T05:00:00Z",
+     "2026-05-03T15:00:00Z",
+     1016.0
+    ],
+    [
+     "2026-05-03T15:00:00Z",
+     "2026-05-09T05:00:00Z",
+     1016.0
+    ],
+    [
+     "2026-05-09T05:00:00Z",
+     "2026-05-10T15:00:00Z",
+     1016.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "Planned outage: Capacity restriction as instructed by TenneT TSO due to local infrastructure upgrade",
+   "published": "2026-04-02T15:27:55Z"
+  },
+  {
+   "mrid": "10X1001A1001A58S-ELXP-RMT-26042902",
+   "revision": 3,
+   "asset": "I_IBG-BRTN1",
+   "leg": "INTNED",
+   "status": "Active",
+   "normal_mw": 1016.0,
+   "available_mw": 0.0,
+   "start": "2026-04-29T08:45:00Z",
+   "end": "2026-04-29T11:00:00Z",
+   "profile": [
+    [
+     "2026-04-29T08:45:00Z",
+     "2026-04-29T10:00:00Z",
+     538.0
+    ],
+    [
+     "2026-04-29T10:00:00Z",
+     "2026-04-29T11:00:00Z",
+     0.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Unplanned outage: asset failure",
+   "published": "2026-04-29T10:13:56Z"
+  },
+  {
+   "mrid": "10X1001A1001A58S-ELXP-RMT-26101602",
+   "revision": 7,
+   "asset": "I_IBG-BRTN1",
+   "leg": "INTNED",
+   "status": "Active",
+   "normal_mw": 1016.0,
+   "available_mw": 508.0,
+   "start": "2026-10-16T18:51:00Z",
+   "end": "2026-10-28T13:00:00Z",
+   "profile": [
+    [
+     "2026-10-16T18:51:00Z",
+     "2026-10-27T12:59:00Z",
+     985.0
+    ],
+    [
+     "2026-10-27T12:59:00Z",
+     "2026-10-28T02:00:00Z",
+     538.0
+    ],
+    [
+     "2026-10-28T02:00:00Z",
+     "2026-10-28T11:00:00Z",
+     508.0
+    ],
+    [
+     "2026-10-28T11:00:00Z",
+     "2026-10-28T13:00:00Z",
+     985.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Unplanned outage: Technical failure",
+   "published": "2026-10-28T12:31:13Z"
+  },
+  {
+   "mrid": "10X1001A1001A58S-ELXP-RMT-26111202",
+   "revision": 3,
+   "asset": "I_IBG-BRTN1",
+   "leg": "INTNED",
+   "status": "Active",
+   "normal_mw": 1016.0,
+   "available_mw": 985.0,
+   "start": "2026-11-12T09:35:00Z",
+   "end": "2026-11-12T17:00:00Z",
+   "profile": [
+    [
+     "2026-11-12T09:35:00Z",
+     "2026-11-12T17:00:00Z",
+     985.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Unplanned outage: Asset failure",
+   "published": "2026-11-12T16:11:02Z"
+  },
+  {
+   "mrid": "10X1001A1001A58S-ELXP-RMT-26112702",
+   "revision": 3,
+   "asset": "I_IBG-BRTN1",
+   "leg": "INTNED",
+   "status": "Active",
+   "normal_mw": 1016.0,
+   "available_mw": 985.0,
+   "start": "2026-11-27T14:00:00Z",
+   "end": "2026-11-30T10:00:00Z",
+   "profile": [
+    [
+     "2026-11-27T14:00:00Z",
+     "2026-11-27T20:00:00Z",
+     985.0
+    ],
+    [
+     "2026-11-27T20:00:00Z",
+     "2026-11-30T10:00:00Z",
+     1016.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Unplanned outage: Additional capacity above installed capacity currently unavailable",
+   "published": "2026-11-30T09:36:16Z"
+  },
+  {
+   "mrid": "10X1001C--00004R-ELXP-RMT-22071101",
+   "revision": 3,
+   "asset": "I_ING-NEMO1",
+   "leg": "INTNEM",
+   "status": "Dismissed",
+   "normal_mw": 1000.0,
+   "available_mw": 0.0,
+   "start": "2026-09-21T05:00:00Z",
+   "end": "2026-09-27T21:00:00Z",
+   "profile": [],
+   "type": "Planned",
+   "cause": "Planned Annual Maintenance",
+   "published": "2026-09-28T07:47:55Z"
+  },
+  {
+   "mrid": "10X1001C--00004R-ELXP-RMT-25012633",
+   "revision": 6,
+   "asset": "I_ING-NEMO1",
+   "leg": "INTNEM",
+   "status": "Inactive",
+   "normal_mw": 1000.0,
+   "available_mw": 0.0,
+   "start": "2025-01-27T06:40:00Z",
+   "end": "2025-01-27T07:27:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "TBC",
+   "published": "2025-01-27T18:45:06Z"
+  },
+  {
+   "mrid": "10X1001C--00004R-ELXP-RMT-25032106",
+   "revision": 2,
+   "asset": "I_ING-NEMO1",
+   "leg": "INTNEM",
+   "status": "Active",
+   "normal_mw": 1000.0,
+   "available_mw": 0.0,
+   "start": "2025-04-10T16:00:00Z",
+   "end": "2025-04-10T17:00:00Z",
+   "profile": [],
+   "type": "Planned",
+   "cause": "TBC",
+   "published": "2025-04-07T13:50:07Z"
+  },
+  {
+   "mrid": "10X1001C--00004R-ELXP-RMT-25092207",
+   "revision": 3,
+   "asset": "I_ING-NEMO1",
+   "leg": "INTNEM",
+   "status": "Active",
+   "normal_mw": 1000.0,
+   "available_mw": 0.0,
+   "start": "2025-09-22T05:00:00Z",
+   "end": "2025-09-26T20:00:00Z",
+   "profile": [],
+   "type": "Planned",
+   "cause": "TBC",
+   "published": "2025-09-26T19:41:49Z"
+  },
+  {
+   "mrid": "10X1001C--00004R-ELXP-RMT-26060327",
+   "revision": 3,
+   "asset": "I_ING-NEMO1",
+   "leg": "INTNEM",
+   "status": "Dismissed",
+   "normal_mw": 1000.0,
+   "available_mw": 0.0,
+   "start": "2026-09-09T06:00:00Z",
+   "end": "2026-09-09T09:00:00Z",
+   "profile": [],
+   "type": "Planned",
+   "cause": "Testing of auxiliary power systems",
+   "published": "2026-08-13T18:52:49Z"
+  },
+  {
+   "mrid": "10X1001C--00004R-ELXP-RMT-26082827",
+   "revision": 2,
+   "asset": "I_ING-NEMO1",
+   "leg": "INTNEM",
+   "status": "Inactive",
+   "normal_mw": 1000.0,
+   "available_mw": 0.0,
+   "start": "2026-10-15T06:00:00Z",
+   "end": "2026-10-15T08:39:00Z",
+   "profile": [],
+   "type": "Planned",
+   "cause": "Testing of auxiliary power systems",
+   "published": "2026-10-15T09:17:41Z"
+  },
+  {
+   "mrid": "10X1001C--00004R-ELXP-RMT-26092107",
+   "revision": 6,
+   "asset": "I_ING-NEMO1",
+   "leg": "INTNEM",
+   "status": "Inactive",
+   "normal_mw": 1000.0,
+   "available_mw": 0.0,
+   "start": "2026-09-21T05:00:00Z",
+   "end": "2026-09-25T14:17:00Z",
+   "profile": [],
+   "type": "Planned",
+   "cause": "Planned Annual Maintenance ",
+   "published": "2026-09-28T07:48:51Z"
+  },
+  {
+   "mrid": "10X1001C--00004R-ELXP-RMT-26100520",
+   "revision": 2,
+   "asset": "I_ING-NEMO1",
+   "leg": "INTNEM",
+   "status": "Inactive",
+   "normal_mw": 1000.0,
+   "available_mw": 0.0,
+   "start": "2026-10-07T09:00:00Z",
+   "end": "2026-10-07T13:00:00Z",
+   "profile": [],
+   "type": "Planned",
+   "cause": "Planned Maintenance ",
+   "published": "2026-10-08T06:42:18Z"
+  },
+  {
+   "mrid": "10X1001C--00004R-ELXP-RMT-26102018",
+   "revision": 4,
+   "asset": "I_ING-NEMO1",
+   "leg": "INTNEM",
+   "status": "Inactive",
+   "normal_mw": 1000.0,
+   "available_mw": 0.0,
+   "start": "2026-10-28T08:00:00Z",
+   "end": "2026-10-31T10:21:00Z",
+   "profile": [],
+   "type": "Planned",
+   "cause": "Planned Maintenance. ",
+   "published": "2026-11-02T08:14:01Z"
+  },
+  {
+   "mrid": "1234567897654321-ELXP-RMT-12345687",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Dismissed",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2025-08-15T10:00:00Z",
+   "end": "2025-08-15T22:00:00Z",
+   "profile": [],
+   "type": "Planned",
+   "cause": "Planned outage - Black Start Test",
+   "published": "2024-09-06T08:07:12Z"
+  },
+  {
+   "mrid": "1234569826252777-ELXP-RMT-76428922",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 92.0,
+   "start": "2026-09-28T16:00:00Z",
+   "end": "2026-09-28T20:00:00Z",
+   "profile": [
+    [
+     "2026-09-28T16:00:00Z",
+     "2026-09-28T20:00:00Z",
+     92.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "NTC Reduction",
+   "published": "2026-09-28T05:57:06Z"
+  },
+  {
+   "mrid": "1246898563215478-ELXP-RMT-89564785",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2025-01-22T16:00:00Z",
+   "end": "2025-01-22T20:00:00Z",
+   "profile": [
+    [
+     "2025-01-22T16:00:00Z",
+     "2025-01-22T17:00:00Z",
+     475.0
+    ],
+    [
+     "2025-01-22T17:00:00Z",
+     "2025-01-22T18:00:00Z",
+     387.0
+    ],
+    [
+     "2025-01-22T18:00:00Z",
+     "2025-01-22T19:00:00Z",
+     344.0
+    ],
+    [
+     "2025-01-22T19:00:00Z",
+     "2025-01-22T20:00:00Z",
+     493.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC Reduction",
+   "published": "2025-01-21T14:10:07Z"
+  },
+  {
+   "mrid": "1547953165498652-ELXP-RMT-54836258",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2025-01-21T17:00:00Z",
+   "end": "2025-01-21T20:00:00Z",
+   "profile": [
+    [
+     "2025-01-21T17:00:00Z",
+     "2025-01-21T18:00:00Z",
+     360.0
+    ],
+    [
+     "2025-01-21T18:00:00Z",
+     "2025-01-21T19:00:00Z",
+     385.0
+    ],
+    [
+     "2025-01-21T19:00:00Z",
+     "2025-01-21T20:00:00Z",
+     452.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC Reduction",
+   "published": "2025-01-20T14:01:06Z"
+  },
+  {
+   "mrid": "1658876946994190-ELXP-RMT-35446323",
+   "revision": 2,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-11-09T05:00:00Z",
+   "end": "2026-11-09T23:00:00Z",
+   "profile": [
+    [
+     "2026-11-09T05:00:00Z",
+     "2026-11-09T05:30:00Z",
+     358.0
+    ],
+    [
+     "2026-11-09T05:30:00Z",
+     "2026-11-09T06:00:00Z",
+     208.0
+    ],
+    [
+     "2026-11-09T06:00:00Z",
+     "2026-11-09T10:00:00Z",
+     58.0
+    ],
+    [
+     "2026-11-09T10:00:00Z",
+     "2026-11-09T10:30:00Z",
+     208.0
+    ],
+    [
+     "2026-11-09T10:30:00Z",
+     "2026-11-09T11:30:00Z",
+     358.0
+    ],
+    [
+     "2026-11-09T11:30:00Z",
+     "2026-11-09T12:00:00Z",
+     208.0
+    ],
+    [
+     "2026-11-09T12:00:00Z",
+     "2026-11-09T21:00:00Z",
+     58.0
+    ],
+    [
+     "2026-11-09T21:00:00Z",
+     "2026-11-09T22:00:00Z",
+     208.0
+    ],
+    [
+     "2026-11-09T22:00:00Z",
+     "2026-11-09T23:00:00Z",
+     58.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC Reduction",
+   "published": "2026-11-08T18:58:50Z"
+  },
+  {
+   "mrid": "1704290854773840-ELXP-RMT-30734799",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 500.0,
+   "start": "2026-06-25T13:00:00Z",
+   "end": "2026-06-25T18:00:00Z",
+   "profile": [
+    [
+     "2026-06-25T13:00:00Z",
+     "2026-06-25T18:00:00Z",
+     300.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Curtailment",
+   "published": "2026-06-24T13:04:12Z"
+  },
+  {
+   "mrid": "1845409336339970-ELXP-RMT-56536211",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-08-14T15:30:00Z",
+   "end": "2026-08-14T20:30:00Z",
+   "profile": [
+    [
+     "2026-08-14T15:30:00Z",
+     "2026-08-14T16:00:00Z",
+     450.0
+    ],
+    [
+     "2026-08-14T16:00:00Z",
+     "2026-08-14T16:30:00Z",
+     300.0
+    ],
+    [
+     "2026-08-14T16:30:00Z",
+     "2026-08-14T17:00:00Z",
+     150.0
+    ],
+    [
+     "2026-08-14T17:00:00Z",
+     "2026-08-14T19:00:00Z",
+     0.0
+    ],
+    [
+     "2026-08-14T19:00:00Z",
+     "2026-08-14T19:30:00Z",
+     150.0
+    ],
+    [
+     "2026-08-14T19:30:00Z",
+     "2026-08-14T20:00:00Z",
+     300.0
+    ],
+    [
+     "2026-08-14T20:00:00Z",
+     "2026-08-14T20:30:00Z",
+     450.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC Reduction",
+   "published": "2026-08-13T13:20:53Z"
+  },
+  {
+   "mrid": "2025010702120001-ELXP-RMT-20250107",
+   "revision": 1,
+   "asset": "I_IEG-MOYL1",
+   "leg": "INTIRL",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 250.0,
+   "start": "2025-01-07T02:12:00Z",
+   "end": "2025-01-07T03:42:00Z",
+   "profile": [
+    [
+     "2025-01-07T02:12:00Z",
+     "2025-01-07T03:42:00Z",
+     250.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Trip",
+   "published": "2025-01-07T09:43:05Z"
+  },
+  {
+   "mrid": "2025010815000001-ELXP-RMT-20250108",
+   "revision": 1,
+   "asset": "I_IEG-MOYL1",
+   "leg": "INTIRL",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2025-01-08T15:00:00Z",
+   "end": "2025-01-08T21:00:00Z",
+   "profile": [
+    [
+     "2025-01-08T15:00:00Z",
+     "2025-01-08T16:00:00Z",
+     300.0
+    ],
+    [
+     "2025-01-08T16:00:00Z",
+     "2025-01-08T20:00:00Z",
+     0.0
+    ],
+    [
+     "2025-01-08T20:00:00Z",
+     "2025-01-08T21:00:00Z",
+     300.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "SONI TSO restricting NI to GB flows",
+   "published": "2025-01-07T23:04:08Z"
+  },
+  {
+   "mrid": "2025012007000001-ELXP-RMT-20250120",
+   "revision": 1,
+   "asset": "I_IEG-MOYL1",
+   "leg": "INTIRL",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2025-01-20T07:00:00Z",
+   "end": "2025-01-20T22:00:00Z",
+   "profile": [
+    [
+     "2025-01-20T07:00:00Z",
+     "2025-01-20T08:00:00Z",
+     184.0
+    ],
+    [
+     "2025-01-20T08:00:00Z",
+     "2025-01-20T09:00:00Z",
+     234.0
+    ],
+    [
+     "2025-01-20T09:00:00Z",
+     "2025-01-20T11:00:00Z",
+     0.0
+    ],
+    [
+     "2025-01-20T11:00:00Z",
+     "2025-01-20T12:00:00Z",
+     22.0
+    ],
+    [
+     "2025-01-20T12:00:00Z",
+     "2025-01-20T13:00:00Z",
+     101.0
+    ],
+    [
+     "2025-01-20T13:00:00Z",
+     "2025-01-20T14:00:00Z",
+     214.0
+    ],
+    [
+     "2025-01-20T14:00:00Z",
+     "2025-01-20T15:00:00Z",
+     283.0
+    ],
+    [
+     "2025-01-20T15:00:00Z",
+     "2025-01-20T16:00:00Z",
+     179.0
+    ],
+    [
+     "2025-01-20T16:00:00Z",
+     "2025-01-20T19:00:00Z",
+     0.0
+    ],
+    [
+     "2025-01-20T19:00:00Z",
+     "2025-01-20T20:00:00Z",
+     7.0
+    ],
+    [
+     "2025-01-20T20:00:00Z",
+     "2025-01-20T21:00:00Z",
+     37.0
+    ],
+    [
+     "2025-01-20T21:00:00Z",
+     "2025-01-20T22:00:00Z",
+     214.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "SONI TSO restricting NI to GB flows",
+   "published": "2025-01-19T15:19:06Z"
+  },
+  {
+   "mrid": "2025012107000001-ELXP-RMT-20250121",
+   "revision": 1,
+   "asset": "I_IEG-MOYL1",
+   "leg": "INTIRL",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2025-01-21T07:00:00Z",
+   "end": "2025-01-21T22:00:00Z",
+   "profile": [
+    [
+     "2025-01-21T07:00:00Z",
+     "2025-01-21T08:00:00Z",
+     342.0
+    ],
+    [
+     "2025-01-21T08:00:00Z",
+     "2025-01-21T09:00:00Z",
+     76.0
+    ],
+    [
+     "2025-01-21T09:00:00Z",
+     "2025-01-21T11:00:00Z",
+     0.0
+    ],
+    [
+     "2025-01-21T11:00:00Z",
+     "2025-01-21T12:00:00Z",
+     69.0
+    ],
+    [
+     "2025-01-21T12:00:00Z",
+     "2025-01-21T13:00:00Z",
+     67.0
+    ],
+    [
+     "2025-01-21T13:00:00Z",
+     "2025-01-21T14:00:00Z",
+     101.0
+    ],
+    [
+     "2025-01-21T14:00:00Z",
+     "2025-01-21T15:00:00Z",
+     184.0
+    ],
+    [
+     "2025-01-21T15:00:00Z",
+     "2025-01-21T21:00:00Z",
+     0.0
+    ],
+    [
+     "2025-01-21T21:00:00Z",
+     "2025-01-21T22:00:00Z",
+     122.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "SONI TSO restricting NI to GB flows",
+   "published": "2025-01-20T13:21:07Z"
+  },
+  {
+   "mrid": "2025012207000001-ELXP-RMT-20250122",
+   "revision": 1,
+   "asset": "I_IEG-MOYL1",
+   "leg": "INTIRL",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2025-01-22T07:00:00Z",
+   "end": "2025-01-22T22:00:00Z",
+   "profile": [
+    [
+     "2025-01-22T07:00:00Z",
+     "2025-01-22T08:00:00Z",
+     255.0
+    ],
+    [
+     "2025-01-22T08:00:00Z",
+     "2025-01-22T09:00:00Z",
+     14.0
+    ],
+    [
+     "2025-01-22T09:00:00Z",
+     "2025-01-22T10:00:00Z",
+     0.0
+    ],
+    [
+     "2025-01-22T10:00:00Z",
+     "2025-01-22T11:00:00Z",
+     7.0
+    ],
+    [
+     "2025-01-22T11:00:00Z",
+     "2025-01-22T12:00:00Z",
+     8.0
+    ],
+    [
+     "2025-01-22T12:00:00Z",
+     "2025-01-22T13:00:00Z",
+     82.0
+    ],
+    [
+     "2025-01-22T13:00:00Z",
+     "2025-01-22T14:00:00Z",
+     139.0
+    ],
+    [
+     "2025-01-22T14:00:00Z",
+     "2025-01-22T15:00:00Z",
+     262.0
+    ],
+    [
+     "2025-01-22T15:00:00Z",
+     "2025-01-22T16:00:00Z",
+     224.0
+    ],
+    [
+     "2025-01-22T16:00:00Z",
+     "2025-01-22T20:00:00Z",
+     0.0
+    ],
+    [
+     "2025-01-22T20:00:00Z",
+     "2025-01-22T21:00:00Z",
+     137.0
+    ],
+    [
+     "2025-01-22T21:00:00Z",
+     "2025-01-22T22:00:00Z",
+     387.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "SONI TSO restricting NI to GB flows",
+   "published": "2025-01-21T13:30:08Z"
+  },
+  {
+   "mrid": "2025012409550001-ELXP-RMT-20250124",
+   "revision": 1,
+   "asset": "I_IEG-MOYL1",
+   "leg": "INTIRL",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2025-01-24T09:55:00Z",
+   "end": "2025-01-24T10:50:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Trip",
+   "published": "2025-01-24T11:33:06Z"
+  },
+  {
+   "mrid": "2025060207000001-ELXP-RMT-20250602",
+   "revision": 1,
+   "asset": "I_IEG-MOYL1",
+   "leg": "INTIRL",
+   "status": "Dismissed",
+   "normal_mw": 0.0,
+   "available_mw": 250.0,
+   "start": "2025-06-02T07:00:00Z",
+   "end": "2025-06-13T15:00:00Z",
+   "profile": [],
+   "type": "Planned",
+   "cause": "Circuit breaker replacement, routine maintenance",
+   "published": "2024-07-25T12:38:08Z"
+  },
+  {
+   "mrid": "2025092905000001-ELXP-RMT-20250929",
+   "revision": 1,
+   "asset": "I_IEG-MOYL1",
+   "leg": "INTIRL",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 133.0,
+   "start": "2025-09-29T05:00:00Z",
+   "end": "2025-09-29T21:00:00Z",
+   "profile": [
+    [
+     "2025-09-29T05:00:00Z",
+     "2025-09-29T06:00:00Z",
+     311.0
+    ],
+    [
+     "2025-09-29T13:00:00Z",
+     "2025-09-29T14:00:00Z",
+     310.0
+    ],
+    [
+     "2025-09-29T14:00:00Z",
+     "2025-09-29T15:00:00Z",
+     322.0
+    ],
+    [
+     "2025-09-29T16:00:00Z",
+     "2025-09-29T17:00:00Z",
+     144.0
+    ],
+    [
+     "2025-09-29T17:00:00Z",
+     "2025-09-29T18:00:00Z",
+     133.0
+    ],
+    [
+     "2025-09-29T18:00:00Z",
+     "2025-09-29T19:00:00Z",
+     192.0
+    ],
+    [
+     "2025-09-29T19:00:00Z",
+     "2025-09-29T20:00:00Z",
+     190.0
+    ],
+    [
+     "2025-09-29T20:00:00Z",
+     "2025-09-29T21:00:00Z",
+     329.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "SONI TSO restricting NI to GB flows",
+   "published": "2025-09-28T14:12:45Z"
+  },
+  {
+   "mrid": "2025100122300001-ELXP-RMT-20251001",
+   "revision": 1,
+   "asset": "I_IEG-MOYL1",
+   "leg": "INTIRL",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 250.0,
+   "start": "2025-10-01T22:30:00Z",
+   "end": "2025-10-01T22:55:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Trip",
+   "published": "2025-10-01T23:31:56Z"
+  },
+  {
+   "mrid": "2025122701520001-ELXP-RMT-20251227",
+   "revision": 1,
+   "asset": "I_IEG-MOYL1",
+   "leg": "INTIRL",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 250.0,
+   "start": "2025-12-27T01:52:00Z",
+   "end": "2025-12-27T03:23:00Z",
+   "profile": [
+    [
+     "2025-12-27T01:52:00Z",
+     "2025-12-27T03:23:00Z",
+     250.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Pole trip.",
+   "published": "2025-12-27T03:38:28Z"
+  },
+  {
+   "mrid": "2025122716480001-ELXP-RMT-20271227",
+   "revision": 5,
+   "asset": "I_IEG-MOYL1",
+   "leg": "INTIRL",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2025-12-27T16:46:00Z",
+   "end": "2025-12-28T01:05:49Z",
+   "profile": [
+    [
+     "2025-12-27T16:46:00Z",
+     "2025-12-27T18:06:00Z",
+     250.0
+    ],
+    [
+     "2025-12-27T18:06:00Z",
+     "2025-12-27T18:51:00Z",
+     0.0
+    ],
+    [
+     "2025-12-27T18:51:00Z",
+     "2025-12-28T01:05:49Z",
+     250.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Trip",
+   "published": "2025-12-28T01:25:41Z"
+  },
+  {
+   "mrid": "2026010811000001-ELXP-RMT-20260108",
+   "revision": 1,
+   "asset": "I_IEG-MOYL1",
+   "leg": "INTIRL",
+   "status": "Active",
+   "normal_mw": null,
+   "available_mw": null,
+   "start": "2026-01-08T11:00:00Z",
+   "end": "2026-01-08T20:00:00Z",
+   "profile": [
+    [
+     "2026-01-08T11:00:00Z",
+     "2026-01-08T16:00:00Z",
+     292.0
+    ],
+    [
+     "2026-01-08T16:00:00Z",
+     "2026-01-08T19:00:00Z",
+     145.0
+    ],
+    [
+     "2026-01-08T19:00:00Z",
+     "2026-01-08T20:00:00Z",
+     292.0
+    ]
+   ],
+   "type": null,
+   "cause": "SONI TSO NTC restriction in NI to GB direction",
+   "published": "2026-01-07T23:38:45Z"
+  },
+  {
+   "mrid": "2026010906060001-ELXP-RMT-20260109",
+   "revision": 1,
+   "asset": "I_IEG-MOYL1",
+   "leg": "INTIRL",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 250.0,
+   "start": "2026-01-09T06:06:00Z",
+   "end": "2026-01-09T06:15:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Pole 1 trip.",
+   "published": "2026-01-09T13:53:45Z"
+  },
+  {
+   "mrid": "2026011112480001-ELXP-RMT-20260111",
+   "revision": 6,
+   "asset": "I_IEG-MOYL1",
+   "leg": "INTIRL",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 250.0,
+   "start": "2026-01-11T12:48:00Z",
+   "end": "2026-01-11T21:27:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "One pole taken out of service for ad hoc maintenance. \r\n\r\nRevision 6 - return to service after software issue preventing return resolved.",
+   "published": "2026-01-11T21:48:42Z"
+  },
+  {
+   "mrid": "2026012711110001-ELXP-RMT-20260127",
+   "revision": 4,
+   "asset": "I_IEG-MOYL1",
+   "leg": "INTIRL",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-01-27T11:11:00Z",
+   "end": "2026-01-29T13:22:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Coylton Line trip.",
+   "published": "2026-01-29T13:27:48Z"
+  },
+  {
+   "mrid": "2026021810090001-ELXP-RMT-20260218",
+   "revision": 2,
+   "asset": "I_IEG-MOYL1",
+   "leg": "INTIRL",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 250.0,
+   "start": "2026-02-18T10:09:00Z",
+   "end": "2026-02-18T10:41:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Trip.",
+   "published": "2026-02-18T10:57:42Z"
+  },
+  {
+   "mrid": "2026053009000001-ELXP-RMT-20260530",
+   "revision": 2,
+   "asset": "I_IEG-MOYL1",
+   "leg": "INTIRL",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-05-30T08:00:00Z",
+   "end": "2026-05-30T13:00:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "NESO TSO restricting NI to GB flows.",
+   "published": "2026-05-29T08:36:53Z"
+  },
+  {
+   "mrid": "2026062623000001-ELXP-RMT-20260626",
+   "revision": 1,
+   "asset": "I_IEG-MOYL1",
+   "leg": "INTIRL",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 130.0,
+   "start": "2026-06-26T22:00:00Z",
+   "end": "2026-06-27T22:00:00Z",
+   "profile": [
+    [
+     "2026-06-26T22:00:00Z",
+     "2026-06-26T22:30:00Z",
+     250.0
+    ],
+    [
+     "2026-06-26T22:30:00Z",
+     "2026-06-27T21:30:00Z",
+     130.0
+    ],
+    [
+     "2026-06-27T21:30:00Z",
+     "2026-06-27T22:00:00Z",
+     280.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "SONI TSO restricting NI to GB flows",
+   "published": "2026-06-26T12:41:57Z"
+  },
+  {
+   "mrid": "2026062808000001-ELXP-RMT-20260628",
+   "revision": 1,
+   "asset": "I_IEG-MOYL1",
+   "leg": "INTIRL",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 70.0,
+   "start": "2026-06-28T07:00:00Z",
+   "end": "2026-06-28T23:00:00Z",
+   "profile": [
+    [
+     "2026-06-28T07:00:00Z",
+     "2026-06-28T07:30:00Z",
+     370.0
+    ],
+    [
+     "2026-06-28T07:30:00Z",
+     "2026-06-28T08:00:00Z",
+     220.0
+    ],
+    [
+     "2026-06-28T08:00:00Z",
+     "2026-06-28T22:00:00Z",
+     70.0
+    ],
+    [
+     "2026-06-28T22:00:00Z",
+     "2026-06-28T23:00:00Z",
+     220.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Request by SONI",
+   "published": "2026-06-27T16:30:50Z"
+  },
+  {
+   "mrid": "2026062922000001-ELXP-RMT-20260629",
+   "revision": 2,
+   "asset": "I_IEG-MOYL1",
+   "leg": "INTIRL",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 70.0,
+   "start": "2026-06-28T22:00:00Z",
+   "end": "2026-06-29T22:30:00Z",
+   "profile": [
+    [
+     "2026-06-28T22:00:00Z",
+     "2026-06-29T05:30:00Z",
+     70.0
+    ],
+    [
+     "2026-06-29T05:30:00Z",
+     "2026-06-29T06:00:00Z",
+     220.0
+    ],
+    [
+     "2026-06-29T06:00:00Z",
+     "2026-06-29T06:30:00Z",
+     370.0
+    ],
+    [
+     "2026-06-29T16:00:00Z",
+     "2026-06-29T16:30:00Z",
+     370.0
+    ],
+    [
+     "2026-06-29T16:30:00Z",
+     "2026-06-29T17:00:00Z",
+     220.0
+    ],
+    [
+     "2026-06-29T17:00:00Z",
+     "2026-06-29T22:00:00Z",
+     70.0
+    ],
+    [
+     "2026-06-29T22:00:00Z",
+     "2026-06-29T22:30:00Z",
+     220.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "SONI TSO restricting NI to GB flows",
+   "published": "2026-06-29T12:54:42Z"
+  },
+  {
+   "mrid": "2026062923000001-ELXP-RMT-20260630",
+   "revision": 2,
+   "asset": "I_IEG-MOYL1",
+   "leg": "INTIRL",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 47.0,
+   "start": "2026-06-30T14:00:00Z",
+   "end": "2026-06-30T22:30:00Z",
+   "profile": [
+    [
+     "2026-06-30T14:00:00Z",
+     "2026-06-30T14:30:00Z",
+     347.0
+    ],
+    [
+     "2026-06-30T14:30:00Z",
+     "2026-06-30T15:00:00Z",
+     197.0
+    ],
+    [
+     "2026-06-30T15:00:00Z",
+     "2026-06-30T22:00:00Z",
+     47.0
+    ],
+    [
+     "2026-06-30T22:00:00Z",
+     "2026-06-30T22:30:00Z",
+     197.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "SONI TSO restricting NI to GB flows",
+   "published": "2026-06-29T14:18:46Z"
+  },
+  {
+   "mrid": "2026072003450001-ELXP-RMT-20260720",
+   "revision": 1,
+   "asset": "I_IEG-MOYL1",
+   "leg": "INTIRL",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-07-20T03:45:00Z",
+   "end": "2026-07-20T05:15:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Trip",
+   "published": "2026-07-20T07:41:57Z"
+  },
+  {
+   "mrid": "2026081416000001-ELXP-RMT-20260814",
+   "revision": 1,
+   "asset": "I_IEG-MOYL1",
+   "leg": "INTIRL",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 57.0,
+   "start": "2026-08-14T16:00:00Z",
+   "end": "2026-08-14T20:00:00Z",
+   "profile": [
+    [
+     "2026-08-14T16:00:00Z",
+     "2026-08-14T16:30:00Z",
+     357.0
+    ],
+    [
+     "2026-08-14T16:30:00Z",
+     "2026-08-14T17:00:00Z",
+     207.0
+    ],
+    [
+     "2026-08-14T17:00:00Z",
+     "2026-08-14T19:00:00Z",
+     57.0
+    ],
+    [
+     "2026-08-14T19:00:00Z",
+     "2026-08-14T19:30:00Z",
+     207.0
+    ],
+    [
+     "2026-08-14T19:30:00Z",
+     "2026-08-14T20:00:00Z",
+     357.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "SONI TSO restricting NI to GB flows",
+   "published": "2026-08-13T12:43:46Z"
+  },
+  {
+   "mrid": "2026090106060001-ELXP-RMT-20260212",
+   "revision": 1,
+   "asset": "I_IEG-MOYL1",
+   "leg": "INTIRL",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 250.0,
+   "start": "2026-02-12T00:49:00Z",
+   "end": "2026-02-12T01:12:00Z",
+   "profile": [
+    [
+     "2026-02-12T00:49:00Z",
+     "2026-02-12T01:12:00Z",
+     250.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Pole trip",
+   "published": "2026-02-12T01:27:49Z"
+  },
+  {
+   "mrid": "2026090216000001-ELXP-RMT-20260902",
+   "revision": 1,
+   "asset": "I_IEG-MOYL1",
+   "leg": "INTIRL",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 57.0,
+   "start": "2026-09-02T17:00:00Z",
+   "end": "2026-09-02T22:00:00Z",
+   "profile": [
+    [
+     "2026-09-02T17:00:00Z",
+     "2026-09-02T17:30:00Z",
+     357.0
+    ],
+    [
+     "2026-09-02T17:30:00Z",
+     "2026-09-02T18:00:00Z",
+     207.0
+    ],
+    [
+     "2026-09-02T18:00:00Z",
+     "2026-09-02T21:00:00Z",
+     57.0
+    ],
+    [
+     "2026-09-02T21:00:00Z",
+     "2026-09-02T21:30:00Z",
+     207.0
+    ],
+    [
+     "2026-09-02T21:30:00Z",
+     "2026-09-02T22:00:00Z",
+     357.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "SONI TSO restricting NI to GB flows",
+   "published": "2026-09-01T14:13:54Z"
+  },
+  {
+   "mrid": "2026090815300001-ELXP-RMT-20260908",
+   "revision": 1,
+   "asset": "I_IEG-MOYL1",
+   "leg": "INTIRL",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 116.0,
+   "start": "2026-09-08T15:30:00Z",
+   "end": "2026-09-08T22:00:00Z",
+   "profile": [
+    [
+     "2026-09-08T15:30:00Z",
+     "2026-09-08T16:00:00Z",
+     266.0
+    ],
+    [
+     "2026-09-08T16:00:00Z",
+     "2026-09-08T21:30:00Z",
+     116.0
+    ],
+    [
+     "2026-09-08T21:30:00Z",
+     "2026-09-08T22:00:00Z",
+     266.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "SONI TSO restricting NI to GB flows",
+   "published": "2026-09-07T15:11:59Z"
+  },
+  {
+   "mrid": "2026092217300001-ELXP-RMT-20260922",
+   "revision": 1,
+   "asset": "I_IEG-MOYL1",
+   "leg": "INTIRL",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-09-22T17:30:00Z",
+   "end": "2026-09-22T21:00:00Z",
+   "profile": [
+    [
+     "2026-09-22T18:00:00Z",
+     "2026-09-22T18:30:00Z",
+     116.0
+    ],
+    [
+     "2026-09-22T18:30:00Z",
+     "2026-09-22T20:00:00Z",
+     0.0
+    ],
+    [
+     "2026-09-22T17:30:00Z",
+     "2026-09-22T18:00:00Z",
+     266.0
+    ],
+    [
+     "2026-09-22T20:00:00Z",
+     "2026-09-22T20:30:00Z",
+     150.0
+    ],
+    [
+     "2026-09-22T20:30:00Z",
+     "2026-09-22T21:00:00Z",
+     300.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "SONI TSO restricting NI to GB flows",
+   "published": "2026-09-21T12:54:04Z"
+  },
+  {
+   "mrid": "2026092815000001-ELXP-RMT-20260928",
+   "revision": 2,
+   "asset": "I_IEG-MOYL1",
+   "leg": "INTIRL",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 110.0,
+   "start": "2026-09-28T14:00:00Z",
+   "end": "2026-09-28T19:30:00Z",
+   "profile": [
+    [
+     "2026-09-28T15:00:00Z",
+     "2026-09-28T17:00:00Z",
+     110.0
+    ],
+    [
+     "2026-09-28T17:00:00Z",
+     "2026-09-28T18:00:00Z",
+     137.0
+    ],
+    [
+     "2026-09-28T18:00:00Z",
+     "2026-09-28T18:30:00Z",
+     110.0
+    ],
+    [
+     "2026-09-28T14:00:00Z",
+     "2026-09-28T14:30:00Z",
+     400.0
+    ],
+    [
+     "2026-09-28T14:30:00Z",
+     "2026-09-28T15:00:00Z",
+     250.0
+    ],
+    [
+     "2026-09-28T18:30:00Z",
+     "2026-09-28T19:00:00Z",
+     250.0
+    ],
+    [
+     "2026-09-28T19:00:00Z",
+     "2026-09-28T19:30:00Z",
+     400.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "SONI TSO restricting NI to GB flows",
+   "published": "2026-09-28T08:21:28Z"
+  },
+  {
+   "mrid": "2026100112300001-ELXP-RMT-20261001",
+   "revision": 1,
+   "asset": "I_IEG-MOYL1",
+   "leg": "INTIRL",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 140.0,
+   "start": "2026-10-01T12:30:00Z",
+   "end": "2026-10-01T21:00:00Z",
+   "profile": [
+    [
+     "2026-10-01T13:00:00Z",
+     "2026-10-01T13:30:00Z",
+     140.0
+    ],
+    [
+     "2026-10-01T12:30:00Z",
+     "2026-10-01T13:00:00Z",
+     290.0
+    ],
+    [
+     "2026-10-01T13:30:00Z",
+     "2026-10-01T15:00:00Z",
+     146.0
+    ],
+    [
+     "2026-10-01T15:00:00Z",
+     "2026-10-01T15:30:00Z",
+     150.0
+    ],
+    [
+     "2026-10-01T15:30:00Z",
+     "2026-10-01T20:30:00Z",
+     146.0
+    ],
+    [
+     "2026-10-01T20:30:00Z",
+     "2026-10-01T21:00:00Z",
+     290.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "SONI TSO restricting NI to GB flows",
+   "published": "2026-09-30T22:01:01Z"
+  },
+  {
+   "mrid": "2026102105240001-ELXP-RMT-20261021",
+   "revision": 8,
+   "asset": "I_IEG-MOYL1",
+   "leg": "INTIRL",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 250.0,
+   "start": "2026-10-21T05:24:00Z",
+   "end": "2026-12-19T23:00:00Z",
+   "profile": [
+    [
+     "2026-10-21T05:24:00Z",
+     "2026-10-21T09:24:00Z",
+     250.0
+    ],
+    [
+     "2026-10-21T09:24:00Z",
+     "2026-10-21T13:24:00Z",
+     250.0
+    ],
+    [
+     "2026-10-21T13:24:00Z",
+     "2026-10-21T16:00:00Z",
+     250.0
+    ],
+    [
+     "2026-10-21T16:00:00Z",
+     "2026-10-22T22:00:00Z",
+     250.0
+    ],
+    [
+     "2026-10-25T23:00:00Z",
+     "2026-10-26T05:00:00Z",
+     0.0
+    ],
+    [
+     "2026-10-22T22:00:00Z",
+     "2026-10-25T23:00:00Z",
+     250.0
+    ],
+    [
+     "2026-10-26T05:00:00Z",
+     "2026-12-13T23:00:00Z",
+     250.0
+    ],
+    [
+     "2026-12-13T23:00:00Z",
+     "2026-12-19T23:00:00Z",
+     250.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Detail: Original message posted 21/10/26 - Fault on pole one cable equipment. Under investigation.\r\n\r\nRevision 8 posted 4/12/26 - Completion of pole one cable equipment repair and reinstatement of cable protection.",
+   "published": "2026-12-04T16:40:03Z"
+  },
+  {
+   "mrid": "2026102817230000-ELXP-RMT-00000001",
+   "revision": 2,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 43.0,
+   "start": "2026-10-28T23:30:00Z",
+   "end": "2026-10-29T13:00:00Z",
+   "profile": [
+    [
+     "2026-10-28T23:30:00Z",
+     "2026-10-29T00:00:00Z",
+     359.0
+    ],
+    [
+     "2026-10-29T00:00:00Z",
+     "2026-10-29T00:30:00Z",
+     215.0
+    ],
+    [
+     "2026-10-29T00:30:00Z",
+     "2026-10-29T01:00:00Z",
+     69.0
+    ],
+    [
+     "2026-10-29T01:00:00Z",
+     "2026-10-29T11:30:00Z",
+     43.0
+    ],
+    [
+     "2026-10-29T11:30:00Z",
+     "2026-10-29T12:00:00Z",
+     69.0
+    ],
+    [
+     "2026-10-29T12:00:00Z",
+     "2026-10-29T12:30:00Z",
+     215.0
+    ],
+    [
+     "2026-10-29T12:30:00Z",
+     "2026-10-29T13:00:00Z",
+     359.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "EirGrid TSO System security",
+   "published": "2026-10-28T19:34:53Z"
+  },
+  {
+   "mrid": "2026102823000001-ELXP-RMT-20261028",
+   "revision": 2,
+   "asset": "I_IEG-MOYL1",
+   "leg": "INTIRL",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 145.0,
+   "start": "2026-10-28T23:00:00Z",
+   "end": "2026-10-29T23:00:00Z",
+   "profile": [
+    [
+     "2026-10-28T23:00:00Z",
+     "2026-10-28T23:30:00Z",
+     243.0
+    ],
+    [
+     "2026-10-28T23:30:00Z",
+     "2026-10-29T11:30:00Z",
+     145.0
+    ],
+    [
+     "2026-10-29T11:30:00Z",
+     "2026-10-29T23:00:00Z",
+     244.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "SONI TSO restricting NI to GB flows",
+   "published": "2026-10-28T21:07:49Z"
+  },
+  {
+   "mrid": "2026112623001001-ELXP-RMT-20261126",
+   "revision": 1,
+   "asset": "I_IEG-MOYL1",
+   "leg": "INTIRL",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-11-26T23:00:00Z",
+   "end": "2026-11-27T23:00:00Z",
+   "profile": [
+    [
+     "2026-11-26T23:00:00Z",
+     "2026-11-27T07:30:00Z",
+     238.0
+    ],
+    [
+     "2026-11-27T07:30:00Z",
+     "2026-11-27T08:00:00Z",
+     47.0
+    ],
+    [
+     "2026-11-27T08:00:00Z",
+     "2026-11-27T10:00:00Z",
+     0.0
+    ],
+    [
+     "2026-11-27T10:00:00Z",
+     "2026-11-27T10:30:00Z",
+     105.0
+    ],
+    [
+     "2026-11-27T10:30:00Z",
+     "2026-11-27T14:30:00Z",
+     238.0
+    ],
+    [
+     "2026-11-27T14:30:00Z",
+     "2026-11-27T15:00:00Z",
+     145.0
+    ],
+    [
+     "2026-11-27T15:00:00Z",
+     "2026-11-27T20:00:00Z",
+     0.0
+    ],
+    [
+     "2026-11-27T20:00:00Z",
+     "2026-11-27T20:30:00Z",
+     145.0
+    ],
+    [
+     "2026-11-27T20:30:00Z",
+     "2026-11-27T23:00:00Z",
+     238.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "SONI TSO restricting NI to GB flows",
+   "published": "2026-11-26T15:31:04Z"
+  },
+  {
+   "mrid": "2277127522313070-ELXP-RMT-49406925",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-09-14T13:30:00Z",
+   "end": "2026-09-14T22:30:00Z",
+   "profile": [
+    [
+     "2026-09-14T13:30:00Z",
+     "2026-09-14T14:00:00Z",
+     450.0
+    ],
+    [
+     "2026-09-14T14:00:00Z",
+     "2026-09-14T14:30:00Z",
+     300.0
+    ],
+    [
+     "2026-09-14T14:30:00Z",
+     "2026-09-14T15:00:00Z",
+     150.0
+    ],
+    [
+     "2026-09-14T15:00:00Z",
+     "2026-09-14T18:30:00Z",
+     0.0
+    ],
+    [
+     "2026-09-14T18:30:00Z",
+     "2026-09-14T19:00:00Z",
+     14.0
+    ],
+    [
+     "2026-09-14T19:00:00Z",
+     "2026-09-14T21:00:00Z",
+     0.0
+    ],
+    [
+     "2026-09-14T21:00:00Z",
+     "2026-09-14T21:30:00Z",
+     150.0
+    ],
+    [
+     "2026-09-14T21:30:00Z",
+     "2026-09-14T22:00:00Z",
+     300.0
+    ],
+    [
+     "2026-09-14T22:00:00Z",
+     "2026-09-14T22:30:00Z",
+     450.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC reduction",
+   "published": "2026-09-14T11:39:56Z"
+  },
+  {
+   "mrid": "2933713127417110-ELXP-RMT-17372949",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-09-24T09:00:00Z",
+   "end": "2026-09-24T19:30:00Z",
+   "profile": [
+    [
+     "2026-09-24T09:00:00Z",
+     "2026-09-24T09:30:00Z",
+     353.0
+    ],
+    [
+     "2026-09-24T09:30:00Z",
+     "2026-09-24T10:00:00Z",
+     203.0
+    ],
+    [
+     "2026-09-24T10:00:00Z",
+     "2026-09-24T18:30:00Z",
+     53.0
+    ],
+    [
+     "2026-09-24T18:30:00Z",
+     "2026-09-24T19:00:00Z",
+     203.0
+    ],
+    [
+     "2026-09-24T19:00:00Z",
+     "2026-09-24T19:30:00Z",
+     353.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC Reduction",
+   "published": "2026-09-23T13:49:59Z"
+  },
+  {
+   "mrid": "3135125137038410-ELXP-RMT-35230659",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-01-08T11:30:00Z",
+   "end": "2026-01-08T22:00:00Z",
+   "profile": [
+    [
+     "2026-01-08T11:30:00Z",
+     "2026-01-08T12:00:00Z",
+     450.0
+    ],
+    [
+     "2026-01-08T12:00:00Z",
+     "2026-01-08T12:30:00Z",
+     300.0
+    ],
+    [
+     "2026-01-08T12:30:00Z",
+     "2026-01-08T13:00:00Z",
+     150.0
+    ],
+    [
+     "2026-01-08T13:00:00Z",
+     "2026-01-08T20:30:00Z",
+     0.0
+    ],
+    [
+     "2026-01-08T20:30:00Z",
+     "2026-01-08T21:00:00Z",
+     150.0
+    ],
+    [
+     "2026-01-08T21:00:00Z",
+     "2026-01-08T21:30:00Z",
+     300.0
+    ],
+    [
+     "2026-01-08T21:30:00Z",
+     "2026-01-08T22:00:00Z",
+     450.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "TSO NTC reduction",
+   "published": "2026-01-07T23:38:45Z"
+  },
+  {
+   "mrid": "3322577087779980-ELXP-RMT-16918776",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-11-27T05:30:00Z",
+   "end": "2026-11-27T22:30:00Z",
+   "profile": [
+    [
+     "2026-11-27T05:30:00Z",
+     "2026-11-27T06:00:00Z",
+     475.0
+    ],
+    [
+     "2026-11-27T06:00:00Z",
+     "2026-11-27T06:30:00Z",
+     334.0
+    ],
+    [
+     "2026-11-27T06:30:00Z",
+     "2026-11-27T07:00:00Z",
+     190.0
+    ],
+    [
+     "2026-11-27T07:00:00Z",
+     "2026-11-27T07:30:00Z",
+     43.0
+    ],
+    [
+     "2026-11-27T07:30:00Z",
+     "2026-11-27T12:00:00Z",
+     0.0
+    ],
+    [
+     "2026-11-27T12:00:00Z",
+     "2026-11-27T14:00:00Z",
+     43.0
+    ],
+    [
+     "2026-11-27T14:00:00Z",
+     "2026-11-27T20:30:00Z",
+     0.0
+    ],
+    [
+     "2026-11-27T20:30:00Z",
+     "2026-11-27T21:00:00Z",
+     92.0
+    ],
+    [
+     "2026-11-27T21:00:00Z",
+     "2026-11-27T21:30:00Z",
+     190.0
+    ],
+    [
+     "2026-11-27T21:30:00Z",
+     "2026-11-27T22:00:00Z",
+     286.0
+    ],
+    [
+     "2026-11-27T22:00:00Z",
+     "2026-11-27T22:30:00Z",
+     429.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC Reduction",
+   "published": "2026-11-26T15:54:03Z"
+  },
+  {
+   "mrid": "3461280334606770-ELXP-RMT-27504127",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-12-03T05:30:00Z",
+   "end": "2026-12-03T21:30:00Z",
+   "profile": [
+    [
+     "2026-12-03T05:30:00Z",
+     "2026-12-03T06:00:00Z",
+     450.0
+    ],
+    [
+     "2026-12-03T06:00:00Z",
+     "2026-12-03T06:30:00Z",
+     300.0
+    ],
+    [
+     "2026-12-03T06:30:00Z",
+     "2026-12-03T07:00:00Z",
+     150.0
+    ],
+    [
+     "2026-12-03T07:00:00Z",
+     "2026-12-03T20:00:00Z",
+     0.0
+    ],
+    [
+     "2026-12-03T20:00:00Z",
+     "2026-12-03T20:30:00Z",
+     150.0
+    ],
+    [
+     "2026-12-03T20:30:00Z",
+     "2026-12-03T21:00:00Z",
+     300.0
+    ],
+    [
+     "2026-12-03T21:00:00Z",
+     "2026-12-03T21:30:00Z",
+     450.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC Reduction",
+   "published": "2026-12-02T14:32:15Z"
+  },
+  {
+   "mrid": "3550113088003950-ELXP-RMT-92906829",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-09-22T14:00:00Z",
+   "end": "2026-09-22T19:30:00Z",
+   "profile": [
+    [
+     "2026-09-22T14:00:00Z",
+     "2026-09-22T14:30:00Z",
+     353.0
+    ],
+    [
+     "2026-09-22T14:30:00Z",
+     "2026-09-22T15:00:00Z",
+     203.0
+    ],
+    [
+     "2026-09-22T15:00:00Z",
+     "2026-09-22T16:00:00Z",
+     53.0
+    ],
+    [
+     "2026-09-22T16:00:00Z",
+     "2026-09-22T16:30:00Z",
+     34.0
+    ],
+    [
+     "2026-09-22T16:30:00Z",
+     "2026-09-22T18:00:00Z",
+     0.0
+    ],
+    [
+     "2026-09-22T18:00:00Z",
+     "2026-09-22T18:30:00Z",
+     150.0
+    ],
+    [
+     "2026-09-22T18:30:00Z",
+     "2026-09-22T19:00:00Z",
+     300.0
+    ],
+    [
+     "2026-09-22T19:00:00Z",
+     "2026-09-22T19:30:00Z",
+     450.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC Reduction",
+   "published": "2026-09-21T13:24:03Z"
+  },
+  {
+   "mrid": "3843955026211210-ELXP-RMT-57902534",
+   "revision": 2,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-12-04T00:00:00Z",
+   "end": "2026-12-05T00:30:00Z",
+   "profile": [
+    [
+     "2026-12-04T00:00:00Z",
+     "2026-12-04T00:30:00Z",
+     350.0
+    ],
+    [
+     "2026-12-04T00:30:00Z",
+     "2026-12-04T01:00:00Z",
+     200.0
+    ],
+    [
+     "2026-12-04T01:00:00Z",
+     "2026-12-04T01:30:00Z",
+     50.0
+    ],
+    [
+     "2026-12-04T01:30:00Z",
+     "2026-12-04T17:00:00Z",
+     43.0
+    ],
+    [
+     "2026-12-04T17:00:00Z",
+     "2026-12-04T18:30:00Z",
+     0.0
+    ],
+    [
+     "2026-12-04T18:30:00Z",
+     "2026-12-04T23:00:00Z",
+     43.0
+    ],
+    [
+     "2026-12-04T23:00:00Z",
+     "2026-12-04T23:30:00Z",
+     193.0
+    ],
+    [
+     "2026-12-04T23:30:00Z",
+     "2026-12-05T00:00:00Z",
+     343.0
+    ],
+    [
+     "2026-12-05T00:00:00Z",
+     "2026-12-05T00:30:00Z",
+     493.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC Reduction",
+   "published": "2026-12-04T10:05:07Z"
+  },
+  {
+   "mrid": "3857812432938020-ELXP-RMT-63935560",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-12-04T23:00:00Z",
+   "end": "2026-12-06T00:30:00Z",
+   "profile": [
+    [
+     "2026-12-04T23:00:00Z",
+     "2026-12-05T23:00:00Z",
+     43.0
+    ],
+    [
+     "2026-12-05T23:00:00Z",
+     "2026-12-05T23:30:00Z",
+     193.0
+    ],
+    [
+     "2026-12-05T23:30:00Z",
+     "2026-12-06T00:00:00Z",
+     343.0
+    ],
+    [
+     "2026-12-06T00:00:00Z",
+     "2026-12-06T00:30:00Z",
+     493.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC Reduction",
+   "published": "2026-12-04T15:04:59Z"
+  },
+  {
+   "mrid": "3869756423101390-ELXP-RMT-76802227",
+   "revision": 3,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-05-22T11:32:00Z",
+   "end": "2026-05-22T19:20:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "EWIC Trip. \r\n\r\nPortan (IE) station operating in Statcom mode",
+   "published": "2026-05-22T19:27:52Z"
+  },
+  {
+   "mrid": "4124715235070790-ELXP-RMT-36679365",
+   "revision": 3,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-04-13T08:00:00Z",
+   "end": "2026-05-02T16:52:00Z",
+   "profile": [
+    [
+     "2026-04-13T08:00:00Z",
+     "2026-05-02T16:52:00Z",
+     0.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "Blackstart test &amp; annual maintenance",
+   "published": "2026-05-02T17:23:48Z"
+  },
+  {
+   "mrid": "4452745763984750-ELXP-RMT-80694280",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Inactive",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2025-01-24T15:00:00Z",
+   "end": "2025-01-24T22:00:00Z",
+   "profile": [
+    [
+     "2025-01-24T15:00:00Z",
+     "2025-01-24T16:00:00Z",
+     300.0
+    ],
+    [
+     "2025-01-24T16:00:00Z",
+     "2025-01-24T20:00:00Z",
+     0.0
+    ],
+    [
+     "2025-01-24T20:00:00Z",
+     "2025-01-24T21:00:00Z",
+     186.0
+    ],
+    [
+     "2025-01-24T21:00:00Z",
+     "2025-01-24T22:00:00Z",
+     486.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "NTC Reduction",
+   "published": "2024-04-26T09:10:11Z"
+  },
+  {
+   "mrid": "4609976121301680-ELXP-RMT-96812110",
+   "revision": 3,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-05-25T10:52:00Z",
+   "end": "2026-05-27T19:30:00Z",
+   "profile": [
+    [
+     "2026-05-25T10:52:00Z",
+     "2026-05-27T19:30:00Z",
+     0.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "EWIC Trip in Shotton\r\n\r\nPortan to operate in statcom mode",
+   "published": "2026-05-27T20:10:52Z"
+  },
+  {
+   "mrid": "47X000000000386O-ELXP-RMT-00000023",
+   "revision": 5,
+   "asset": "I_IEG-GRN1",
+   "leg": "INTGRNL",
+   "status": "Dismissed",
+   "normal_mw": 504.0,
+   "available_mw": 0.0,
+   "start": "2025-01-24T23:00:00Z",
+   "end": "2025-01-25T23:00:00Z",
+   "profile": [
+    [
+     "2025-01-24T23:00:00Z",
+     "2025-01-25T23:00:00Z",
+     0.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "Following successful completion of power flow testing, there will be a short outage required in preparation for commercial operations. Updates will be provided as required.",
+   "published": "2025-01-23T17:45:07Z"
+  },
+  {
+   "mrid": "47X000000000386O-ELXP-RMT-00000032",
+   "revision": 7,
+   "asset": "I_IEG-GRN1",
+   "leg": "INTGRNL",
+   "status": "Active",
+   "normal_mw": 504.0,
+   "available_mw": 0.0,
+   "start": "2025-02-01T08:11:00Z",
+   "end": "2025-02-02T17:15:00Z",
+   "profile": [
+    [
+     "2025-02-01T08:11:00Z",
+     "2025-02-02T17:15:00Z",
+     0.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Greenlink interconnector unavailable due to trip. Further Updates will be provided.",
+   "published": "2025-02-02T17:26:07Z"
+  },
+  {
+   "mrid": "47X000000000386O-ELXP-RMT-00000034",
+   "revision": 2,
+   "asset": "I_IEG-GRN1",
+   "leg": "INTGRNL",
+   "status": "Active",
+   "normal_mw": 504.0,
+   "available_mw": 0.0,
+   "start": "2025-04-08T13:50:00Z",
+   "end": "2025-04-10T22:00:00Z",
+   "profile": [
+    [
+     "2025-04-08T13:50:00Z",
+     "2025-04-10T22:00:00Z",
+     0.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "Scheduled Maintenance",
+   "published": "2025-04-08T13:55:04Z"
+  },
+  {
+   "mrid": "47X000000000386O-ELXP-RMT-00000037",
+   "revision": 3,
+   "asset": "I_IEG-GRN1",
+   "leg": "INTGRNL",
+   "status": "Active",
+   "normal_mw": 504.0,
+   "available_mw": 0.0,
+   "start": "2025-09-08T22:00:00Z",
+   "end": "2025-09-09T10:04:00Z",
+   "profile": [
+    [
+     "2025-09-08T22:00:00Z",
+     "2025-09-09T10:04:00Z",
+     0.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "Interconnector maintenance in parallel with EPEX SPOT SEM-GB IDA1 planned maintenance.",
+   "published": "2025-09-09T10:07:46Z"
+  },
+  {
+   "mrid": "47X000000000386O-ELXP-RMT-00000041",
+   "revision": 1,
+   "asset": "I_IEG-GRN1",
+   "leg": "INTGRNL",
+   "status": "Dismissed",
+   "normal_mw": 504.0,
+   "available_mw": 0.0,
+   "start": "2026-01-08T13:00:00Z",
+   "end": "2026-01-08T20:00:00Z",
+   "profile": [
+    [
+     "2026-01-08T13:00:00Z",
+     "2026-01-08T20:00:00Z",
+     0.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "NTC Reduction",
+   "published": "2026-01-07T23:44:41Z"
+  },
+  {
+   "mrid": "47X000000000386O-ELXP-RMT-00000043",
+   "revision": 2,
+   "asset": "I_IEG-GRN1",
+   "leg": "INTGRNL",
+   "status": "Active",
+   "normal_mw": 504.0,
+   "available_mw": 0.0,
+   "start": "2026-01-08T13:00:00Z",
+   "end": "2026-01-08T20:00:00Z",
+   "profile": [
+    [
+     "2026-01-08T13:00:00Z",
+     "2026-01-08T20:00:00Z",
+     0.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC reduction",
+   "published": "2026-01-08T15:02:44Z"
+  },
+  {
+   "mrid": "47X000000000386O-ELXP-RMT-00000044",
+   "revision": 3,
+   "asset": "I_IEG-GRN1",
+   "leg": "INTGRNL",
+   "status": "Active",
+   "normal_mw": 504.0,
+   "available_mw": 0.0,
+   "start": "2026-02-08T07:00:00Z",
+   "end": "2026-02-08T16:00:00Z",
+   "profile": [
+    [
+     "2026-02-08T07:00:00Z",
+     "2026-02-08T16:00:00Z",
+     0.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "Black start restoration path test. Values subject to change depending on systems conditions. Updates will be provided as required.",
+   "published": "2026-02-08T15:44:45Z"
+  },
+  {
+   "mrid": "47X000000000386O-ELXP-RMT-00000052",
+   "revision": 5,
+   "asset": "I_IEG-GRN1",
+   "leg": "INTGRNL",
+   "status": "Active",
+   "normal_mw": 504.0,
+   "available_mw": 0.0,
+   "start": "2026-06-22T04:00:00Z",
+   "end": "2026-07-11T18:57:00Z",
+   "profile": [
+    [
+     "2026-06-22T04:00:00Z",
+     "2026-07-11T18:57:00Z",
+     0.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "Due to an equipment failure affecting the NGET owned and operated GIS Bay at the Pembroke Substation, through which the Greenlink IC connects to the GB transmission system, the IC will be unavailable for the duration of the associated repair works.\nThis UMM REMIT message supersedes the other market information message published on 25th November 2025 at 12:43 and is issued to ensure full compliance with Article 4 of REMIT. The original message remains part of the disclosure record.\n",
+   "published": "2026-07-11T19:29:05Z"
+  },
+  {
+   "mrid": "47X000000000386O-ELXP-RMT-00000054",
+   "revision": 2,
+   "asset": "I_IEG-GRN1",
+   "leg": "INTGRNL",
+   "status": "Active",
+   "normal_mw": 504.0,
+   "available_mw": 0.0,
+   "start": "2026-06-12T13:25:00Z",
+   "end": "2026-06-13T22:00:00Z",
+   "profile": [
+    [
+     "2026-06-12T13:25:00Z",
+     "2026-06-13T22:00:00Z",
+     0.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Due to issues discovered on some equipment, further inspection is required and the asset is required to come out of service to allow this inspection to be completed safely. Further updates will be provided as they become available.\u00a0\u00a0",
+   "published": "2026-06-15T01:30:44Z"
+  },
+  {
+   "mrid": "47X000000000386O-ELXP-RMT-00000056",
+   "revision": 2,
+   "asset": "I_IEG-GRN1",
+   "leg": "INTGRNL",
+   "status": "Active",
+   "normal_mw": 504.0,
+   "available_mw": 0.0,
+   "start": "2026-08-14T15:30:00Z",
+   "end": "2026-08-14T20:30:00Z",
+   "profile": [
+    [
+     "2026-08-14T15:30:00Z",
+     "2026-08-14T16:00:00Z",
+     450.0
+    ],
+    [
+     "2026-08-14T16:00:00Z",
+     "2026-08-14T16:30:00Z",
+     300.0
+    ],
+    [
+     "2026-08-14T16:30:00Z",
+     "2026-08-14T17:00:00Z",
+     150.0
+    ],
+    [
+     "2026-08-14T17:00:00Z",
+     "2026-08-14T19:00:00Z",
+     0.0
+    ],
+    [
+     "2026-08-14T19:00:00Z",
+     "2026-08-14T19:30:00Z",
+     150.0
+    ],
+    [
+     "2026-08-14T19:30:00Z",
+     "2026-08-14T20:00:00Z",
+     300.0
+    ],
+    [
+     "2026-08-14T20:00:00Z",
+     "2026-08-14T20:30:00Z",
+     450.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC Reduction IE--GB direction",
+   "published": "2026-08-13T12:58:52Z"
+  },
+  {
+   "mrid": "47X000000000386O-ELXP-RMT-00000057",
+   "revision": 1,
+   "asset": "I_IEG-GRN1",
+   "leg": "INTGRNL",
+   "status": "Active",
+   "normal_mw": 504.0,
+   "available_mw": 58.0,
+   "start": "2026-09-02T15:00:00Z",
+   "end": "2026-09-02T19:30:00Z",
+   "profile": [
+    [
+     "2026-09-02T15:00:00Z",
+     "2026-09-02T15:30:00Z",
+     358.0
+    ],
+    [
+     "2026-09-02T15:30:00Z",
+     "2026-09-02T16:00:00Z",
+     208.0
+    ],
+    [
+     "2026-09-02T16:00:00Z",
+     "2026-09-02T18:30:00Z",
+     58.0
+    ],
+    [
+     "2026-09-02T18:30:00Z",
+     "2026-09-02T19:00:00Z",
+     208.0
+    ],
+    [
+     "2026-09-02T19:00:00Z",
+     "2026-09-02T19:30:00Z",
+     358.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC Reduction",
+   "published": "2026-09-01T14:42:54Z"
+  },
+  {
+   "mrid": "47X000000000386O-ELXP-RMT-00000058",
+   "revision": 1,
+   "asset": "I_IEG-GRN1",
+   "leg": "INTGRNL",
+   "status": "Active",
+   "normal_mw": 504.0,
+   "available_mw": 58.0,
+   "start": "2026-09-08T13:00:00Z",
+   "end": "2026-09-08T20:30:00Z",
+   "profile": [
+    [
+     "2026-09-08T13:00:00Z",
+     "2026-09-08T13:30:00Z",
+     358.0
+    ],
+    [
+     "2026-09-08T13:30:00Z",
+     "2026-09-08T14:00:00Z",
+     208.0
+    ],
+    [
+     "2026-09-08T14:00:00Z",
+     "2026-09-08T19:30:00Z",
+     58.0
+    ],
+    [
+     "2026-09-08T19:30:00Z",
+     "2026-09-08T20:00:00Z",
+     208.0
+    ],
+    [
+     "2026-09-08T20:00:00Z",
+     "2026-09-08T20:30:00Z",
+     358.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC Reduction",
+   "published": "2026-09-07T15:03:00Z"
+  },
+  {
+   "mrid": "47X000000000386O-ELXP-RMT-00000059",
+   "revision": 3,
+   "asset": "I_IEG-GRN1",
+   "leg": "INTGRNL",
+   "status": "Active",
+   "normal_mw": 504.0,
+   "available_mw": 0.0,
+   "start": "2026-09-14T13:30:00Z",
+   "end": "2026-09-14T22:30:00Z",
+   "profile": [
+    [
+     "2026-09-14T13:30:00Z",
+     "2026-09-14T14:00:00Z",
+     450.0
+    ],
+    [
+     "2026-09-14T14:00:00Z",
+     "2026-09-14T14:30:00Z",
+     300.0
+    ],
+    [
+     "2026-09-14T14:30:00Z",
+     "2026-09-14T15:00:00Z",
+     150.0
+    ],
+    [
+     "2026-09-14T15:00:00Z",
+     "2026-09-14T16:00:00Z",
+     0.0
+    ],
+    [
+     "2026-09-14T16:00:00Z",
+     "2026-09-14T16:30:00Z",
+     102.0
+    ],
+    [
+     "2026-09-14T16:30:00Z",
+     "2026-09-14T17:00:00Z",
+     103.0
+    ],
+    [
+     "2026-09-14T17:00:00Z",
+     "2026-09-14T18:00:00Z",
+     191.0
+    ],
+    [
+     "2026-09-14T18:00:00Z",
+     "2026-09-14T18:30:00Z",
+     115.0
+    ],
+    [
+     "2026-09-14T18:30:00Z",
+     "2026-09-14T21:00:00Z",
+     0.0
+    ],
+    [
+     "2026-09-14T21:00:00Z",
+     "2026-09-14T21:30:00Z",
+     150.0
+    ],
+    [
+     "2026-09-14T21:30:00Z",
+     "2026-09-14T22:00:00Z",
+     300.0
+    ],
+    [
+     "2026-09-14T22:00:00Z",
+     "2026-09-14T22:30:00Z",
+     450.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC Reduction",
+   "published": "2026-09-14T06:58:59Z"
+  },
+  {
+   "mrid": "47X000000000386O-ELXP-RMT-00000060",
+   "revision": 2,
+   "asset": "I_IEG-GRN1",
+   "leg": "INTGRNL",
+   "status": "Active",
+   "normal_mw": 504.0,
+   "available_mw": 0.0,
+   "start": "2026-09-22T14:00:00Z",
+   "end": "2026-09-22T19:30:00Z",
+   "profile": [
+    [
+     "2026-09-22T14:00:00Z",
+     "2026-09-22T14:30:00Z",
+     398.0
+    ],
+    [
+     "2026-09-22T14:30:00Z",
+     "2026-09-22T15:00:00Z",
+     248.0
+    ],
+    [
+     "2026-09-22T15:00:00Z",
+     "2026-09-22T15:30:00Z",
+     98.0
+    ],
+    [
+     "2026-09-22T15:30:00Z",
+     "2026-09-22T16:00:00Z",
+     98.0
+    ],
+    [
+     "2026-09-22T16:00:00Z",
+     "2026-09-22T16:30:00Z",
+     31.0
+    ],
+    [
+     "2026-09-22T16:30:00Z",
+     "2026-09-22T18:00:00Z",
+     0.0
+    ],
+    [
+     "2026-09-22T18:00:00Z",
+     "2026-09-22T18:30:00Z",
+     150.0
+    ],
+    [
+     "2026-09-22T18:30:00Z",
+     "2026-09-22T19:00:00Z",
+     300.0
+    ],
+    [
+     "2026-09-22T19:00:00Z",
+     "2026-09-22T19:30:00Z",
+     450.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC Reduction",
+   "published": "2026-09-21T13:33:57Z"
+  },
+  {
+   "mrid": "47X000000000386O-ELXP-RMT-00000061",
+   "revision": 1,
+   "asset": "I_IEG-GRN1",
+   "leg": "INTGRNL",
+   "status": "Active",
+   "normal_mw": 504.0,
+   "available_mw": 118.0,
+   "start": "2026-09-24T09:00:00Z",
+   "end": "2026-09-24T19:30:00Z",
+   "profile": [
+    [
+     "2026-09-24T09:00:00Z",
+     "2026-09-24T09:30:00Z",
+     418.0
+    ],
+    [
+     "2026-09-24T09:30:00Z",
+     "2026-09-24T10:00:00Z",
+     268.0
+    ],
+    [
+     "2026-09-24T10:00:00Z",
+     "2026-09-24T18:30:00Z",
+     118.0
+    ],
+    [
+     "2026-09-24T18:30:00Z",
+     "2026-09-24T19:00:00Z",
+     268.0
+    ],
+    [
+     "2026-09-24T19:00:00Z",
+     "2026-09-24T19:30:00Z",
+     418.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC Reduction",
+   "published": "2026-09-23T13:50:55Z"
+  },
+  {
+   "mrid": "47X000000000386O-ELXP-RMT-00000062",
+   "revision": 2,
+   "asset": "I_IEG-GRN1",
+   "leg": "INTGRNL",
+   "status": "Active",
+   "normal_mw": 504.0,
+   "available_mw": 196.0,
+   "start": "2026-09-28T14:00:00Z",
+   "end": "2026-09-28T19:30:00Z",
+   "profile": [
+    [
+     "2026-09-28T14:00:00Z",
+     "2026-09-28T14:30:00Z",
+     450.0
+    ],
+    [
+     "2026-09-28T14:30:00Z",
+     "2026-09-28T15:00:00Z",
+     346.0
+    ],
+    [
+     "2026-09-28T15:00:00Z",
+     "2026-09-28T18:30:00Z",
+     196.0
+    ],
+    [
+     "2026-09-28T18:30:00Z",
+     "2026-09-28T19:00:00Z",
+     346.0
+    ],
+    [
+     "2026-09-28T19:00:00Z",
+     "2026-09-28T19:30:00Z",
+     450.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "EirGrid TSO requires the Transfer Capacity on the Greenlink Interconnector to be restricted in the export direction (relative to the SEM bidding zone) as per the details set out in the below table",
+   "published": "2026-09-28T06:28:54Z"
+  },
+  {
+   "mrid": "47X000000000386O-ELXP-RMT-00000063",
+   "revision": 2,
+   "asset": "I_IEG-GRN1",
+   "leg": "INTGRNL",
+   "status": "Active",
+   "normal_mw": 504.0,
+   "available_mw": 140.0,
+   "start": "2026-10-01T12:00:00Z",
+   "end": "2026-10-01T21:30:00Z",
+   "profile": [
+    [
+     "2026-10-01T12:00:00Z",
+     "2026-10-01T12:30:00Z",
+     440.0
+    ],
+    [
+     "2026-10-01T12:30:00Z",
+     "2026-10-01T13:00:00Z",
+     290.0
+    ],
+    [
+     "2026-10-01T13:00:00Z",
+     "2026-10-01T14:00:00Z",
+     140.0
+    ],
+    [
+     "2026-10-01T14:00:00Z",
+     "2026-10-01T14:30:00Z",
+     208.0
+    ],
+    [
+     "2026-10-01T14:30:00Z",
+     "2026-10-01T15:00:00Z",
+     215.0
+    ],
+    [
+     "2026-10-01T15:00:00Z",
+     "2026-10-01T15:30:00Z",
+     255.0
+    ],
+    [
+     "2026-10-01T15:30:00Z",
+     "2026-10-01T16:00:00Z",
+     155.0
+    ],
+    [
+     "2026-10-01T16:00:00Z",
+     "2026-10-01T20:30:00Z",
+     140.0
+    ],
+    [
+     "2026-10-01T20:30:00Z",
+     "2026-10-01T21:00:00Z",
+     290.0
+    ],
+    [
+     "2026-10-01T21:00:00Z",
+     "2026-10-01T21:30:00Z",
+     440.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC Reduction",
+   "published": "2026-09-30T23:42:55Z"
+  },
+  {
+   "mrid": "47X000000000386O-ELXP-RMT-00000064",
+   "revision": 3,
+   "asset": "I_IEG-GRN1",
+   "leg": "INTGRNL",
+   "status": "Active",
+   "normal_mw": 504.0,
+   "available_mw": 48.0,
+   "start": "2026-10-28T23:30:00Z",
+   "end": "2026-10-29T13:00:00Z",
+   "profile": [
+    [
+     "2026-10-28T23:30:00Z",
+     "2026-10-29T00:00:00Z",
+     360.0
+    ],
+    [
+     "2026-10-29T00:00:00Z",
+     "2026-10-29T00:30:00Z",
+     214.0
+    ],
+    [
+     "2026-10-29T00:30:00Z",
+     "2026-10-29T01:00:00Z",
+     66.0
+    ],
+    [
+     "2026-10-29T01:00:00Z",
+     "2026-10-29T11:30:00Z",
+     48.0
+    ],
+    [
+     "2026-10-29T11:30:00Z",
+     "2026-10-29T12:00:00Z",
+     96.0
+    ],
+    [
+     "2026-10-29T12:00:00Z",
+     "2026-10-29T12:30:00Z",
+     214.0
+    ],
+    [
+     "2026-10-29T12:30:00Z",
+     "2026-10-29T13:00:00Z",
+     360.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "EirGrid TSO requires the transfer capacity on the Greenlink Interconnector to be restricted for exports, from Eirgrid to GB",
+   "published": "2026-10-28T19:05:09Z"
+  },
+  {
+   "mrid": "47X000000000386O-ELXP-RMT-00000065",
+   "revision": 2,
+   "asset": "I_IEG-GRN1",
+   "leg": "INTGRNL",
+   "status": "Active",
+   "normal_mw": 504.0,
+   "available_mw": 147.0,
+   "start": "2026-11-09T05:00:00Z",
+   "end": "2026-11-10T00:00:00Z",
+   "profile": [
+    [
+     "2026-11-09T05:00:00Z",
+     "2026-11-09T05:30:00Z",
+     447.0
+    ],
+    [
+     "2026-11-09T05:30:00Z",
+     "2026-11-09T06:00:00Z",
+     297.0
+    ],
+    [
+     "2026-11-09T06:00:00Z",
+     "2026-11-09T10:00:00Z",
+     147.0
+    ],
+    [
+     "2026-11-09T10:00:00Z",
+     "2026-11-09T10:30:00Z",
+     297.0
+    ],
+    [
+     "2026-11-09T10:30:00Z",
+     "2026-11-09T11:30:00Z",
+     447.0
+    ],
+    [
+     "2026-11-09T11:30:00Z",
+     "2026-11-09T12:00:00Z",
+     297.0
+    ],
+    [
+     "2026-11-09T12:00:00Z",
+     "2026-11-09T21:00:00Z",
+     147.0
+    ],
+    [
+     "2026-11-09T21:00:00Z",
+     "2026-11-09T22:00:00Z",
+     297.0
+    ],
+    [
+     "2026-11-09T22:00:00Z",
+     "2026-11-09T23:00:00Z",
+     147.0
+    ],
+    [
+     "2026-11-09T23:00:00Z",
+     "2026-11-09T23:30:00Z",
+     297.0
+    ],
+    [
+     "2026-11-09T23:30:00Z",
+     "2026-11-10T00:00:00Z",
+     447.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC Reduction",
+   "published": "2026-11-08T14:54:59Z"
+  },
+  {
+   "mrid": "47X000000000386O-ELXP-RMT-00000066",
+   "revision": 1,
+   "asset": "I_IEG-GRN1",
+   "leg": "INTGRNL",
+   "status": "Active",
+   "normal_mw": 504.0,
+   "available_mw": 147.0,
+   "start": "2026-11-10T06:00:00Z",
+   "end": "2026-11-10T19:00:00Z",
+   "profile": [
+    [
+     "2026-11-10T06:00:00Z",
+     "2026-11-10T06:30:00Z",
+     447.0
+    ],
+    [
+     "2026-11-10T06:30:00Z",
+     "2026-11-10T07:00:00Z",
+     297.0
+    ],
+    [
+     "2026-11-10T07:00:00Z",
+     "2026-11-10T08:00:00Z",
+     147.0
+    ],
+    [
+     "2026-11-10T08:00:00Z",
+     "2026-11-10T08:30:00Z",
+     297.0
+    ],
+    [
+     "2026-11-10T08:30:00Z",
+     "2026-11-10T09:00:00Z",
+     447.0
+    ],
+    [
+     "2026-11-10T09:00:00Z",
+     "2026-11-10T15:00:00Z",
+     504.0
+    ],
+    [
+     "2026-11-10T15:00:00Z",
+     "2026-11-10T15:30:00Z",
+     447.0
+    ],
+    [
+     "2026-11-10T15:30:00Z",
+     "2026-11-10T16:00:00Z",
+     297.0
+    ],
+    [
+     "2026-11-10T16:00:00Z",
+     "2026-11-10T18:00:00Z",
+     147.0
+    ],
+    [
+     "2026-11-10T18:00:00Z",
+     "2026-11-10T18:30:00Z",
+     297.0
+    ],
+    [
+     "2026-11-10T18:30:00Z",
+     "2026-11-10T19:00:00Z",
+     447.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC Reduction",
+   "published": "2026-11-09T14:43:56Z"
+  },
+  {
+   "mrid": "47X000000000386O-ELXP-RMT-00000067",
+   "revision": 2,
+   "asset": "I_IEG-GRN1",
+   "leg": "INTGRNL",
+   "status": "Active",
+   "normal_mw": 504.0,
+   "available_mw": 0.0,
+   "start": "2026-11-16T11:30:00Z",
+   "end": "2026-11-16T23:00:00Z",
+   "profile": [
+    [
+     "2026-11-16T11:30:00Z",
+     "2026-11-16T12:00:00Z",
+     439.0
+    ],
+    [
+     "2026-11-16T12:00:00Z",
+     "2026-11-16T12:30:00Z",
+     294.0
+    ],
+    [
+     "2026-11-16T12:30:00Z",
+     "2026-11-16T13:00:00Z",
+     147.0
+    ],
+    [
+     "2026-11-16T13:00:00Z",
+     "2026-11-16T14:30:00Z",
+     0.0
+    ],
+    [
+     "2026-11-16T14:30:00Z",
+     "2026-11-16T15:00:00Z",
+     147.0
+    ],
+    [
+     "2026-11-16T15:00:00Z",
+     "2026-11-16T15:30:00Z",
+     294.0
+    ],
+    [
+     "2026-11-16T15:30:00Z",
+     "2026-11-16T16:00:00Z",
+     439.0
+    ],
+    [
+     "2026-11-16T16:00:00Z",
+     "2026-11-16T19:00:00Z",
+     504.0
+    ],
+    [
+     "2026-11-16T19:00:00Z",
+     "2026-11-16T19:30:00Z",
+     482.0
+    ],
+    [
+     "2026-11-16T19:30:00Z",
+     "2026-11-16T20:00:00Z",
+     332.0
+    ],
+    [
+     "2026-11-16T20:00:00Z",
+     "2026-11-16T20:30:00Z",
+     191.0
+    ],
+    [
+     "2026-11-16T20:30:00Z",
+     "2026-11-16T21:00:00Z",
+     43.0
+    ],
+    [
+     "2026-11-16T21:00:00Z",
+     "2026-11-16T21:30:00Z",
+     0.0
+    ],
+    [
+     "2026-11-16T21:30:00Z",
+     "2026-11-16T22:00:00Z",
+     147.0
+    ],
+    [
+     "2026-11-16T22:00:00Z",
+     "2026-11-16T22:30:00Z",
+     294.0
+    ],
+    [
+     "2026-11-16T22:30:00Z",
+     "2026-11-16T23:00:00Z",
+     439.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC Reduction",
+   "published": "2026-11-16T09:24:04Z"
+  },
+  {
+   "mrid": "47X000000000386O-ELXP-RMT-00000068",
+   "revision": 2,
+   "asset": "I_IEG-GRN1",
+   "leg": "INTGRNL",
+   "status": "Active",
+   "normal_mw": 504.0,
+   "available_mw": 0.0,
+   "start": "2026-11-27T06:00:00Z",
+   "end": "2026-11-27T22:00:00Z",
+   "profile": [
+    [
+     "2026-11-27T06:00:00Z",
+     "2026-11-27T06:30:00Z",
+     439.0
+    ],
+    [
+     "2026-11-27T06:30:00Z",
+     "2026-11-27T07:00:00Z",
+     294.0
+    ],
+    [
+     "2026-11-27T07:00:00Z",
+     "2026-11-27T07:30:00Z",
+     147.0
+    ],
+    [
+     "2026-11-27T07:30:00Z",
+     "2026-11-27T11:00:00Z",
+     0.0
+    ],
+    [
+     "2026-11-27T11:00:00Z",
+     "2026-11-27T11:30:00Z",
+     147.0
+    ],
+    [
+     "2026-11-27T11:30:00Z",
+     "2026-11-27T14:00:00Z",
+     196.0
+    ],
+    [
+     "2026-11-27T14:00:00Z",
+     "2026-11-27T14:30:00Z",
+     147.0
+    ],
+    [
+     "2026-11-27T14:30:00Z",
+     "2026-11-27T20:30:00Z",
+     0.0
+    ],
+    [
+     "2026-11-27T20:30:00Z",
+     "2026-11-27T21:00:00Z",
+     147.0
+    ],
+    [
+     "2026-11-27T21:00:00Z",
+     "2026-11-27T21:30:00Z",
+     294.0
+    ],
+    [
+     "2026-11-27T21:30:00Z",
+     "2026-11-27T22:00:00Z",
+     439.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": " EirGrid TSO requires the transfer capacity on the Greenlink Interconnector to be restricted for exports, from Eirgrid to GB",
+   "published": "2026-11-26T15:38:59Z"
+  },
+  {
+   "mrid": "47X000000000386O-ELXP-RMT-00000069",
+   "revision": 1,
+   "asset": "I_IEG-GRN1",
+   "leg": "INTGRNL",
+   "status": "Active",
+   "normal_mw": 504.0,
+   "available_mw": 0.0,
+   "start": "2026-12-03T05:30:00Z",
+   "end": "2026-12-03T21:30:00Z",
+   "profile": [
+    [
+     "2026-12-03T05:30:00Z",
+     "2026-12-03T06:00:00Z",
+     450.0
+    ],
+    [
+     "2026-12-03T06:00:00Z",
+     "2026-12-03T06:30:00Z",
+     300.0
+    ],
+    [
+     "2026-12-03T06:30:00Z",
+     "2026-12-03T07:00:00Z",
+     150.0
+    ],
+    [
+     "2026-12-03T07:00:00Z",
+     "2026-12-03T20:00:00Z",
+     0.0
+    ],
+    [
+     "2026-12-03T20:00:00Z",
+     "2026-12-03T20:30:00Z",
+     150.0
+    ],
+    [
+     "2026-12-03T20:30:00Z",
+     "2026-12-03T21:00:00Z",
+     300.0
+    ],
+    [
+     "2026-12-03T21:00:00Z",
+     "2026-12-03T21:30:00Z",
+     450.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC Reduction",
+   "published": "2026-12-02T14:01:15Z"
+  },
+  {
+   "mrid": "47X000000000386O-ELXP-RMT-00000070",
+   "revision": 2,
+   "asset": "I_IEG-GRN1",
+   "leg": "INTGRNL",
+   "status": "Active",
+   "normal_mw": 504.0,
+   "available_mw": 48.0,
+   "start": "2026-12-04T00:00:00Z",
+   "end": "2026-12-05T00:00:00Z",
+   "profile": [
+    [
+     "2026-12-04T00:00:00Z",
+     "2026-12-04T00:30:00Z",
+     496.0
+    ],
+    [
+     "2026-12-04T00:30:00Z",
+     "2026-12-04T01:00:00Z",
+     346.0
+    ],
+    [
+     "2026-12-04T01:00:00Z",
+     "2026-12-04T17:00:00Z",
+     196.0
+    ],
+    [
+     "2026-12-04T17:00:00Z",
+     "2026-12-04T18:30:00Z",
+     48.0
+    ],
+    [
+     "2026-12-04T18:30:00Z",
+     "2026-12-04T23:00:00Z",
+     196.0
+    ],
+    [
+     "2026-12-04T23:00:00Z",
+     "2026-12-04T23:30:00Z",
+     196.0
+    ],
+    [
+     "2026-12-04T23:30:00Z",
+     "2026-12-05T00:00:00Z",
+     196.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC Reduction",
+   "published": "2026-12-04T15:01:12Z"
+  },
+  {
+   "mrid": "47X000000000386O-ELXP-RMT-00000071",
+   "revision": 4,
+   "asset": "I_IEG-GRN1",
+   "leg": "INTGRNL",
+   "status": "Active",
+   "normal_mw": 504.0,
+   "available_mw": 196.0,
+   "start": "2026-12-05T00:00:00Z",
+   "end": "2026-12-07T00:00:00Z",
+   "profile": [
+    [
+     "2026-12-05T00:00:00Z",
+     "2026-12-06T23:00:00Z",
+     196.0
+    ],
+    [
+     "2026-12-06T23:00:00Z",
+     "2026-12-06T23:30:00Z",
+     346.0
+    ],
+    [
+     "2026-12-06T23:30:00Z",
+     "2026-12-07T00:00:00Z",
+     496.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC Reduction",
+   "published": "2026-12-05T14:30:09Z"
+  },
+  {
+   "mrid": "4860734061893040-ELXP-RMT-99634164",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Inactive",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-01-18T09:00:00Z",
+   "end": "2026-01-18T15:22:00Z",
+   "profile": [
+    [
+     "2026-01-18T09:00:00Z",
+     "2026-01-18T15:22:00Z",
+     0.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "Blackstart Test",
+   "published": "2026-01-18T15:36:28Z"
+  },
+  {
+   "mrid": "48X000000000101E-ELXP-RMT-00000112",
+   "revision": 1,
+   "asset": "I_IEG-ELEC1",
+   "leg": "INTELEC",
+   "status": "Dismissed",
+   "normal_mw": 1014.0,
+   "available_mw": 0.0,
+   "start": "2025-10-12T04:00:00Z",
+   "end": "2025-10-15T22:00:00Z",
+   "profile": [
+    [
+     "2025-10-12T04:00:00Z",
+     "2025-10-15T22:00:00Z",
+     0.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "Planned",
+   "published": "2024-06-03T09:51:12Z"
+  },
+  {
+   "mrid": "4937776969074140-ELXP-RMT-71327058",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-05-29T09:00:00Z",
+   "end": "2026-05-29T17:00:00Z",
+   "profile": [
+    [
+     "2026-05-29T09:00:00Z",
+     "2026-05-29T17:00:00Z",
+     0.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Operational constraints",
+   "published": "2026-05-28T14:21:52Z"
+  },
+  {
+   "mrid": "4952347941898060-ELXP-RMT-13511437",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 72.0,
+   "start": "2026-10-01T13:00:00Z",
+   "end": "2026-10-01T22:30:00Z",
+   "profile": [
+    [
+     "2026-10-01T13:00:00Z",
+     "2026-10-01T13:30:00Z",
+     372.0
+    ],
+    [
+     "2026-10-01T13:30:00Z",
+     "2026-10-01T14:00:00Z",
+     222.0
+    ],
+    [
+     "2026-10-01T14:00:00Z",
+     "2026-10-01T21:30:00Z",
+     72.0
+    ],
+    [
+     "2026-10-01T21:30:00Z",
+     "2026-10-01T22:00:00Z",
+     222.0
+    ],
+    [
+     "2026-10-01T22:00:00Z",
+     "2026-10-01T22:30:00Z",
+     372.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "NTC Reduction",
+   "published": "2026-09-30T22:03:55Z"
+  },
+  {
+   "mrid": "4974903814278560-ELXP-RMT-79697708",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-06-24T05:00:00Z",
+   "end": "2026-06-24T22:00:00Z",
+   "profile": [
+    [
+     "2026-06-24T05:00:00Z",
+     "2026-06-24T05:30:00Z",
+     438.0
+    ],
+    [
+     "2026-06-24T05:30:00Z",
+     "2026-06-24T06:00:00Z",
+     333.0
+    ],
+    [
+     "2026-06-24T06:00:00Z",
+     "2026-06-24T06:30:00Z",
+     242.0
+    ],
+    [
+     "2026-06-24T06:30:00Z",
+     "2026-06-24T07:00:00Z",
+     92.0
+    ],
+    [
+     "2026-06-24T07:00:00Z",
+     "2026-06-24T07:30:00Z",
+     65.0
+    ],
+    [
+     "2026-06-24T07:30:00Z",
+     "2026-06-24T08:00:00Z",
+     213.0
+    ],
+    [
+     "2026-06-24T08:00:00Z",
+     "2026-06-24T08:30:00Z",
+     358.0
+    ],
+    [
+     "2026-06-24T08:30:00Z",
+     "2026-06-24T16:00:00Z",
+     500.0
+    ],
+    [
+     "2026-06-24T16:00:00Z",
+     "2026-06-24T16:30:00Z",
+     392.0
+    ],
+    [
+     "2026-06-24T16:30:00Z",
+     "2026-06-24T17:00:00Z",
+     242.0
+    ],
+    [
+     "2026-06-24T17:00:00Z",
+     "2026-06-24T17:30:00Z",
+     186.0
+    ],
+    [
+     "2026-06-24T17:30:00Z",
+     "2026-06-24T18:00:00Z",
+     162.0
+    ],
+    [
+     "2026-06-24T18:00:00Z",
+     "2026-06-24T18:30:00Z",
+     173.0
+    ],
+    [
+     "2026-06-24T18:30:00Z",
+     "2026-06-24T19:00:00Z",
+     173.0
+    ],
+    [
+     "2026-06-24T19:00:00Z",
+     "2026-06-24T19:30:00Z",
+     170.0
+    ],
+    [
+     "2026-06-24T19:30:00Z",
+     "2026-06-24T20:00:00Z",
+     174.0
+    ],
+    [
+     "2026-06-24T20:00:00Z",
+     "2026-06-24T20:30:00Z",
+     175.0
+    ],
+    [
+     "2026-06-24T20:30:00Z",
+     "2026-06-24T21:00:00Z",
+     176.0
+    ],
+    [
+     "2026-06-24T21:00:00Z",
+     "2026-06-24T21:30:00Z",
+     282.0
+    ],
+    [
+     "2026-06-24T21:30:00Z",
+     "2026-06-24T22:00:00Z",
+     432.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC Reduction",
+   "published": "2026-06-23T15:25:47Z"
+  },
+  {
+   "mrid": "5699190641192410-ELXP-RMT-87333003",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 500.0,
+   "start": "2026-08-12T13:00:00Z",
+   "end": "2026-08-12T19:00:00Z",
+   "profile": [
+    [
+     "2026-08-12T13:00:00Z",
+     "2026-08-12T14:00:00Z",
+     400.0
+    ],
+    [
+     "2026-08-12T14:00:00Z",
+     "2026-08-12T18:00:00Z",
+     350.0
+    ],
+    [
+     "2026-08-12T18:00:00Z",
+     "2026-08-12T19:00:00Z",
+     400.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Operational curtailment - high temperatures",
+   "published": "2026-08-11T13:14:46Z"
+  },
+  {
+   "mrid": "5856885815308080-ELXP-RMT-41828685",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-09-02T15:00:00Z",
+   "end": "2026-09-02T20:00:00Z",
+   "profile": [
+    [
+     "2026-09-02T15:00:00Z",
+     "2026-09-02T15:30:00Z",
+     353.0
+    ],
+    [
+     "2026-09-02T15:30:00Z",
+     "2026-09-02T16:00:00Z",
+     203.0
+    ],
+    [
+     "2026-09-02T16:00:00Z",
+     "2026-09-02T19:00:00Z",
+     53.0
+    ],
+    [
+     "2026-09-02T19:00:00Z",
+     "2026-09-02T19:30:00Z",
+     203.0
+    ],
+    [
+     "2026-09-02T19:30:00Z",
+     "2026-09-02T20:00:00Z",
+     353.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC Reduction",
+   "published": "2026-09-01T14:31:03Z"
+  },
+  {
+   "mrid": "5866106264310790-ELXP-RMT-37009883",
+   "revision": 5,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Inactive",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2025-09-18T06:00:00Z",
+   "end": "2025-09-18T16:47:00Z",
+   "profile": [
+    [
+     "2025-09-18T06:00:00Z",
+     "2025-09-18T16:47:00Z",
+     0.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "maintenance",
+   "published": "2025-09-18T16:59:43Z"
+  },
+  {
+   "mrid": "6219289736980080-ELXP-RMT-16947404",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-09-08T13:00:00Z",
+   "end": "2026-09-08T20:30:00Z",
+   "profile": [
+    [
+     "2026-09-08T13:00:00Z",
+     "2026-09-08T13:30:00Z",
+     353.0
+    ],
+    [
+     "2026-09-08T13:30:00Z",
+     "2026-09-08T14:00:00Z",
+     203.0
+    ],
+    [
+     "2026-09-08T14:00:00Z",
+     "2026-09-08T19:30:00Z",
+     53.0
+    ],
+    [
+     "2026-09-08T19:30:00Z",
+     "2026-09-08T20:00:00Z",
+     203.0
+    ],
+    [
+     "2026-09-08T20:00:00Z",
+     "2026-09-08T20:30:00Z",
+     353.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC Reduction",
+   "published": "2026-09-07T15:04:02Z"
+  },
+  {
+   "mrid": "6226189343052060-ELXP-RMT-62712803",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 500.0,
+   "start": "2026-06-26T10:00:00Z",
+   "end": "2026-06-26T14:00:00Z",
+   "profile": [
+    [
+     "2026-06-26T10:00:00Z",
+     "2026-06-26T14:00:00Z",
+     300.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Curtailment",
+   "published": "2026-06-25T13:38:54Z"
+  },
+  {
+   "mrid": "6340634740241190-ELXP-RMT-10045558",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-11-09T05:00:00Z",
+   "end": "2026-11-09T23:00:00Z",
+   "profile": [
+    [
+     "2026-11-09T05:00:00Z",
+     "2026-11-09T05:30:00Z",
+     358.0
+    ],
+    [
+     "2026-11-09T05:30:00Z",
+     "2026-11-09T06:00:00Z",
+     208.0
+    ],
+    [
+     "2026-11-09T06:00:00Z",
+     "2026-11-09T21:00:00Z",
+     58.0
+    ],
+    [
+     "2026-11-09T21:00:00Z",
+     "2026-11-09T22:00:00Z",
+     208.0
+    ],
+    [
+     "2026-11-09T22:00:00Z",
+     "2026-11-09T23:00:00Z",
+     58.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Unplanned Outage",
+   "published": "2026-11-08T18:02:10Z"
+  },
+  {
+   "mrid": "6599832659744860-ELXP-RMT-25197696",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-06-26T22:00:00Z",
+   "end": "2026-06-27T22:30:00Z",
+   "profile": [
+    [
+     "2026-06-26T22:00:00Z",
+     "2026-06-26T22:30:00Z",
+     350.0
+    ],
+    [
+     "2026-06-26T22:30:00Z",
+     "2026-06-26T23:00:00Z",
+     200.0
+    ],
+    [
+     "2026-06-26T23:00:00Z",
+     "2026-06-27T22:00:00Z",
+     50.0
+    ],
+    [
+     "2026-06-27T22:00:00Z",
+     "2026-06-27T22:30:00Z",
+     200.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC Reduction",
+   "published": "2026-06-26T12:46:59Z"
+  },
+  {
+   "mrid": "7117112497840740-ELXP-RMT-27208596",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-11-16T11:30:00Z",
+   "end": "2026-11-16T23:00:00Z",
+   "profile": [
+    [
+     "2026-11-16T11:30:00Z",
+     "2026-11-16T12:00:00Z",
+     429.0
+    ],
+    [
+     "2026-11-16T12:00:00Z",
+     "2026-11-16T12:30:00Z",
+     286.0
+    ],
+    [
+     "2026-11-16T12:30:00Z",
+     "2026-11-16T13:00:00Z",
+     141.0
+    ],
+    [
+     "2026-11-16T13:00:00Z",
+     "2026-11-16T19:00:00Z",
+     0.0
+    ],
+    [
+     "2026-11-16T19:00:00Z",
+     "2026-11-16T19:30:00Z",
+     73.0
+    ],
+    [
+     "2026-11-16T19:30:00Z",
+     "2026-11-16T20:00:00Z",
+     220.0
+    ],
+    [
+     "2026-11-16T20:00:00Z",
+     "2026-11-16T20:30:00Z",
+     73.0
+    ],
+    [
+     "2026-11-16T20:30:00Z",
+     "2026-11-16T21:30:00Z",
+     0.0
+    ],
+    [
+     "2026-11-16T21:30:00Z",
+     "2026-11-16T22:00:00Z",
+     121.0
+    ],
+    [
+     "2026-11-16T22:00:00Z",
+     "2026-11-16T22:30:00Z",
+     286.0
+    ],
+    [
+     "2026-11-16T22:30:00Z",
+     "2026-11-16T23:00:00Z",
+     429.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC REDUCTION",
+   "published": "2026-11-15T19:25:08Z"
+  },
+  {
+   "mrid": "7125251409458980-ELXP-RMT-18059512",
+   "revision": 3,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-10-31T07:15:00Z",
+   "end": "2026-11-03T13:30:00Z",
+   "profile": [
+    [
+     "2026-10-31T07:15:00Z",
+     "2026-10-31T13:30:00Z",
+     0.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Unplanned repair works necessary",
+   "published": "2026-11-03T13:42:57Z"
+  },
+  {
+   "mrid": "7206572615413430-ELXP-RMT-24240685",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-11-10T05:30:00Z",
+   "end": "2026-11-10T19:30:00Z",
+   "profile": [
+    [
+     "2026-11-10T05:30:00Z",
+     "2026-11-10T06:00:00Z",
+     493.0
+    ],
+    [
+     "2026-11-10T06:00:00Z",
+     "2026-11-10T06:30:00Z",
+     343.0
+    ],
+    [
+     "2026-11-10T06:30:00Z",
+     "2026-11-10T07:00:00Z",
+     193.0
+    ],
+    [
+     "2026-11-10T07:00:00Z",
+     "2026-11-10T08:00:00Z",
+     43.0
+    ],
+    [
+     "2026-11-10T08:00:00Z",
+     "2026-11-10T08:30:00Z",
+     193.0
+    ],
+    [
+     "2026-11-10T08:30:00Z",
+     "2026-11-10T09:00:00Z",
+     343.0
+    ],
+    [
+     "2026-11-10T09:00:00Z",
+     "2026-11-10T09:30:00Z",
+     493.0
+    ],
+    [
+     "2026-11-10T14:30:00Z",
+     "2026-11-10T15:00:00Z",
+     493.0
+    ],
+    [
+     "2026-11-10T15:00:00Z",
+     "2026-11-10T15:30:00Z",
+     343.0
+    ],
+    [
+     "2026-11-10T15:30:00Z",
+     "2026-11-10T16:00:00Z",
+     193.0
+    ],
+    [
+     "2026-11-10T16:00:00Z",
+     "2026-11-10T18:00:00Z",
+     43.0
+    ],
+    [
+     "2026-11-10T18:00:00Z",
+     "2026-11-10T18:30:00Z",
+     193.0
+    ],
+    [
+     "2026-11-10T18:30:00Z",
+     "2026-11-10T19:00:00Z",
+     343.0
+    ],
+    [
+     "2026-11-10T19:00:00Z",
+     "2026-11-10T19:30:00Z",
+     493.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC Reduction",
+   "published": "2026-11-09T14:12:03Z"
+  },
+  {
+   "mrid": "7564534297846371-ELXP-RMT-86079832",
+   "revision": 2,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-06-27T22:00:00Z",
+   "end": "2026-06-28T22:00:00Z",
+   "profile": [
+    [
+     "2026-06-28T06:30:00Z",
+     "2026-06-28T07:00:00Z",
+     500.0
+    ],
+    [
+     "2026-06-28T07:00:00Z",
+     "2026-06-28T07:30:00Z",
+     350.0
+    ],
+    [
+     "2026-06-28T07:30:00Z",
+     "2026-06-28T08:00:00Z",
+     200.0
+    ],
+    [
+     "2026-06-28T08:00:00Z",
+     "2026-06-28T22:00:00Z",
+     50.0
+    ],
+    [
+     "2026-06-27T22:00:00Z",
+     "2026-06-27T22:30:00Z",
+     200.0
+    ],
+    [
+     "2026-06-27T22:30:00Z",
+     "2026-06-27T23:00:00Z",
+     350.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "TSO NTC Reduction",
+   "published": "2026-06-27T13:02:45Z"
+  },
+  {
+   "mrid": "7579931604509630-ELXP-RMT-66195685",
+   "revision": 3,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2025-04-14T08:00:00Z",
+   "end": "2025-05-10T10:00:00Z",
+   "profile": [
+    [
+     "2025-04-14T08:00:00Z",
+     "2025-05-10T10:00:00Z",
+     0.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "Structural damage - further investigation underway",
+   "published": "2025-05-09T15:23:03Z"
+  },
+  {
+   "mrid": "7623987462836472-ELXP-RMT-87530143",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2025-01-20T09:00:00Z",
+   "end": "2025-01-20T19:00:00Z",
+   "profile": [
+    [
+     "2025-01-20T09:00:00Z",
+     "2025-01-20T10:00:00Z",
+     494.0
+    ],
+    [
+     "2025-01-20T10:00:00Z",
+     "2025-01-20T11:00:00Z",
+     457.0
+    ],
+    [
+     "2025-01-20T17:00:00Z",
+     "2025-01-20T18:00:00Z",
+     424.0
+    ],
+    [
+     "2025-01-20T18:00:00Z",
+     "2025-01-20T19:00:00Z",
+     377.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC Reduction",
+   "published": "2025-01-19T14:13:05Z"
+  },
+  {
+   "mrid": "7870814383660480-ELXP-RMT-58585830",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-05-30T09:00:00Z",
+   "end": "2026-06-02T17:00:00Z",
+   "profile": [
+    [
+     "2026-05-30T09:00:00Z",
+     "2026-05-30T17:00:00Z",
+     0.0
+    ],
+    [
+     "2026-05-31T09:00:00Z",
+     "2026-05-31T17:00:00Z",
+     0.0
+    ],
+    [
+     "2026-06-01T09:00:00Z",
+     "2026-06-01T17:00:00Z",
+     0.0
+    ],
+    [
+     "2026-06-02T09:00:00Z",
+     "2026-06-02T17:00:00Z",
+     0.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Operational constraints",
+   "published": "2026-05-29T13:14:51Z"
+  },
+  {
+   "mrid": "8576452413289657-ELXP-RMT-76859309",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-06-28T22:00:00Z",
+   "end": "2026-06-28T22:30:00Z",
+   "profile": [
+    [
+     "2026-06-28T22:00:00Z",
+     "2026-06-28T22:30:00Z",
+     200.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "TSO NTC Reduction",
+   "published": "2026-06-27T13:20:52Z"
+  },
+  {
+   "mrid": "8654108964207410-ELXP-RMT-20333553",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-06-30T13:30:00Z",
+   "end": "2026-06-30T22:30:00Z",
+   "profile": [
+    [
+     "2026-06-30T13:30:00Z",
+     "2026-06-30T14:00:00Z",
+     493.0
+    ],
+    [
+     "2026-06-30T14:00:00Z",
+     "2026-06-30T14:30:00Z",
+     343.0
+    ],
+    [
+     "2026-06-30T14:30:00Z",
+     "2026-06-30T15:00:00Z",
+     193.0
+    ],
+    [
+     "2026-06-30T15:00:00Z",
+     "2026-06-30T22:00:00Z",
+     43.0
+    ],
+    [
+     "2026-06-30T22:00:00Z",
+     "2026-06-30T22:30:00Z",
+     193.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC Reduction",
+   "published": "2026-06-29T13:20:54Z"
+  },
+  {
+   "mrid": "8762364518273645-ELXP-RMT-87230987",
+   "revision": 2,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-06-28T22:00:00Z",
+   "end": "2026-06-29T23:00:00Z",
+   "profile": [
+    [
+     "2026-06-29T07:30:00Z",
+     "2026-06-29T08:00:00Z",
+     372.0
+    ],
+    [
+     "2026-06-29T15:30:00Z",
+     "2026-06-29T16:00:00Z",
+     372.0
+    ],
+    [
+     "2026-06-29T16:00:00Z",
+     "2026-06-29T16:30:00Z",
+     222.0
+    ],
+    [
+     "2026-06-29T16:30:00Z",
+     "2026-06-29T21:30:00Z",
+     72.0
+    ],
+    [
+     "2026-06-28T22:00:00Z",
+     "2026-06-29T07:00:00Z",
+     72.0
+    ],
+    [
+     "2026-06-29T07:00:00Z",
+     "2026-06-29T07:30:00Z",
+     222.0
+    ],
+    [
+     "2026-06-29T21:30:00Z",
+     "2026-06-29T22:00:00Z",
+     72.0
+    ],
+    [
+     "2026-06-29T22:00:00Z",
+     "2026-06-29T22:30:00Z",
+     222.0
+    ],
+    [
+     "2026-06-29T22:30:00Z",
+     "2026-06-29T23:00:00Z",
+     372.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "TSO NTC Reduction",
+   "published": "2026-06-28T13:27:48Z"
+  },
+  {
+   "mrid": "8765432187654321-ELXP-RMT-12345678",
+   "revision": 2,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2025-10-23T08:00:00Z",
+   "end": "2025-10-23T10:42:00Z",
+   "profile": [
+    [
+     "2025-10-23T08:00:00Z",
+     "2025-10-23T10:42:00Z",
+     0.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "Blackstart Test",
+   "published": "2025-10-23T11:16:45Z"
+  },
+  {
+   "mrid": "8985050910159110-ELXP-RMT-26940109",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-12-05T23:00:00Z",
+   "end": "2026-12-07T00:30:00Z",
+   "profile": [
+    [
+     "2026-12-05T23:00:00Z",
+     "2026-12-06T23:00:00Z",
+     43.0
+    ],
+    [
+     "2026-12-06T23:00:00Z",
+     "2026-12-06T23:30:00Z",
+     193.0
+    ],
+    [
+     "2026-12-06T23:30:00Z",
+     "2026-12-07T00:00:00Z",
+     343.0
+    ],
+    [
+     "2026-12-07T00:00:00Z",
+     "2026-12-07T00:30:00Z",
+     493.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC Reduction",
+   "published": "2026-12-05T13:48:07Z"
+  },
+  {
+   "mrid": "9362890773706400-ELXP-RMT-55423443",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2025-01-08T15:00:00Z",
+   "end": "2025-01-08T22:00:00Z",
+   "profile": [
+    [
+     "2025-01-08T15:00:00Z",
+     "2025-01-08T16:00:00Z",
+     300.0
+    ],
+    [
+     "2025-01-08T16:00:00Z",
+     "2025-01-08T21:00:00Z",
+     0.0
+    ],
+    [
+     "2025-01-08T21:00:00Z",
+     "2025-01-08T22:00:00Z",
+     300.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "TSO NTC Reduction",
+   "published": "2025-01-07T23:08:05Z"
+  },
+  {
+   "mrid": "9876549876546521-ELXP-RMT-98674534",
+   "revision": 1,
+   "asset": "I_IEG-EWIC1",
+   "leg": "INTEW",
+   "status": "Active",
+   "normal_mw": 0.0,
+   "available_mw": 0.0,
+   "start": "2026-07-27T11:30:00Z",
+   "end": "2026-07-27T16:30:00Z",
+   "profile": [
+    [
+     "2026-07-27T11:30:00Z",
+     "2026-07-27T16:30:00Z",
+     0.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "Unit under test",
+   "published": "2026-07-24T15:32:59Z"
+  },
+  {
+   "mrid": "ELK130920262200D-ELXP-RMT-00000139",
+   "revision": 1,
+   "asset": "I_IEG-ELEC1",
+   "leg": "INTELEC",
+   "status": "Dismissed",
+   "normal_mw": 1014.0,
+   "available_mw": 0.0,
+   "start": "2026-09-13T20:00:00Z",
+   "end": "2026-09-14T06:00:00Z",
+   "profile": [
+    [
+     "2026-09-13T20:00:00Z",
+     "2026-09-14T06:00:00Z",
+     0.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "Planned",
+   "published": "2024-06-03T14:21:11Z"
+  },
+  {
+   "mrid": "IF2202501300900G-ELXP-RMT-00000008",
+   "revision": 5,
+   "asset": "I_IEG-IFA2",
+   "leg": "INTIFA2",
+   "status": "Inactive",
+   "normal_mw": 1014.0,
+   "available_mw": 0.0,
+   "start": "2025-01-30T09:00:00Z",
+   "end": "2025-02-02T10:56:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Converter Valves",
+   "published": "2025-02-02T11:01:08Z"
+  },
+  {
+   "mrid": "IF2202503020352G-ELXP-RMT-00000009",
+   "revision": 6,
+   "asset": "I_IEG-IFA2",
+   "leg": "INTIFA2",
+   "status": "Inactive",
+   "normal_mw": 1014.0,
+   "available_mw": 0.0,
+   "start": "2025-03-02T03:52:00Z",
+   "end": "2025-03-04T17:11:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Converter Valves",
+   "published": "2025-03-08T17:46:05Z"
+  },
+  {
+   "mrid": "IF2202504280700G-ELXP-RMT-00000010",
+   "revision": 3,
+   "asset": "I_IEG-IFA2",
+   "leg": "INTIFA2",
+   "status": "Inactive",
+   "normal_mw": 1014.0,
+   "available_mw": 0.0,
+   "start": "2025-04-28T07:00:00Z",
+   "end": "2025-05-02T14:29:00Z",
+   "profile": [],
+   "type": "Planned",
+   "cause": "Planned Maintenance Works",
+   "published": "2025-05-02T14:43:04Z"
+  },
+  {
+   "mrid": "IF2202506090700G-ELXP-RMT-00000035",
+   "revision": 6,
+   "asset": "I_IEG-IFA2",
+   "leg": "INTIFA2",
+   "status": "Inactive",
+   "normal_mw": 1014.0,
+   "available_mw": 0.0,
+   "start": "2025-06-09T07:00:00Z",
+   "end": "2025-06-19T17:52:00Z",
+   "profile": [],
+   "type": "Planned",
+   "cause": "Maintenance",
+   "published": "2025-06-19T17:59:06Z"
+  },
+  {
+   "mrid": "IF2202507201329G-ELXP-RMT-00000013",
+   "revision": 5,
+   "asset": "I_IEG-IFA2",
+   "leg": "INTIFA2",
+   "status": "Inactive",
+   "normal_mw": 1014.0,
+   "available_mw": 0.0,
+   "start": "2025-07-20T13:29:00Z",
+   "end": "2025-07-20T19:40:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Converter Transformers",
+   "published": "2025-07-20T19:50:54Z"
+  },
+  {
+   "mrid": "IF2202508291436G-ELXP-RMT-00000015",
+   "revision": 6,
+   "asset": "I_IEG-IFA2",
+   "leg": "INTIFA2",
+   "status": "Inactive",
+   "normal_mw": 1014.0,
+   "available_mw": 0.0,
+   "start": "2025-08-29T14:35:00Z",
+   "end": "2025-08-30T07:34:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Converter Transformers",
+   "published": "2025-08-30T07:38:53Z"
+  },
+  {
+   "mrid": "IF2202509020948G-ELXP-RMT-00000016",
+   "revision": 7,
+   "asset": "I_IEG-IFA2",
+   "leg": "INTIFA2",
+   "status": "Inactive",
+   "normal_mw": 1014.0,
+   "available_mw": 0.0,
+   "start": "2025-09-02T09:48:00Z",
+   "end": "2025-09-04T09:57:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Converter Valves",
+   "published": "2025-09-04T10:07:52Z"
+  },
+  {
+   "mrid": "IF2202510270600G-ELXP-RMT-00000014",
+   "revision": 6,
+   "asset": "I_IEG-IFA2",
+   "leg": "INTIFA2",
+   "status": "Inactive",
+   "normal_mw": 1014.0,
+   "available_mw": 0.0,
+   "start": "2025-10-27T06:00:00Z",
+   "end": "2025-11-21T15:00:00Z",
+   "profile": [],
+   "type": "Planned",
+   "cause": "Planned Maintenance Works",
+   "published": "2025-11-21T15:09:55Z"
+  },
+  {
+   "mrid": "IF2202602190857G-ELXP-RMT-00000018",
+   "revision": 9,
+   "asset": "I_IEG-IFA2",
+   "leg": "INTIFA2",
+   "status": "Inactive",
+   "normal_mw": 1014.0,
+   "available_mw": 0.0,
+   "start": "2026-02-19T08:57:00Z",
+   "end": "2026-02-21T12:46:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Valve Failure",
+   "published": "2026-02-24T13:01:59Z"
+  },
+  {
+   "mrid": "IF2202603210900G-ELXP-RMT-00000017",
+   "revision": 2,
+   "asset": "I_IEG-IFA2",
+   "leg": "INTIFA2",
+   "status": "Inactive",
+   "normal_mw": 1014.0,
+   "available_mw": 0.0,
+   "start": "2026-03-21T09:00:00Z",
+   "end": "2026-03-21T13:00:00Z",
+   "profile": [],
+   "type": "Planned",
+   "cause": "Planned Test Work",
+   "published": "2026-03-21T13:26:11Z"
+  },
+  {
+   "mrid": "IF2202604180800G-ELXP-RMT-00000019",
+   "revision": 2,
+   "asset": "I_IEG-IFA2",
+   "leg": "INTIFA2",
+   "status": "Inactive",
+   "normal_mw": 1014.0,
+   "available_mw": 0.0,
+   "start": "2026-04-18T08:00:00Z",
+   "end": "2026-04-18T10:45:00Z",
+   "profile": [],
+   "type": "Planned",
+   "cause": "Planned Test Work",
+   "published": "2026-04-18T10:53:27Z"
+  },
+  {
+   "mrid": "IF2202605241459G-ELXP-RMT-00000020",
+   "revision": 5,
+   "asset": "I_IEG-IFA2",
+   "leg": "INTIFA2",
+   "status": "Inactive",
+   "normal_mw": 1014.0,
+   "available_mw": 0.0,
+   "start": "2026-05-24T14:59:00Z",
+   "end": "2026-05-24T21:31:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Transformers",
+   "published": "2026-05-24T21:37:53Z"
+  },
+  {
+   "mrid": "IF2202606021029G-ELXP-RMT-00000021",
+   "revision": 8,
+   "asset": "I_IEG-IFA2",
+   "leg": "INTIFA2",
+   "status": "Inactive",
+   "normal_mw": 1014.0,
+   "available_mw": 0.0,
+   "start": "2026-06-02T10:29:00Z",
+   "end": "2026-06-08T06:59:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Control and Protection",
+   "published": "2026-07-03T14:51:53Z"
+  },
+  {
+   "mrid": "IF2202606080700G-ELXP-RMT-00000037",
+   "revision": 8,
+   "asset": "I_IEG-IFA2",
+   "leg": "INTIFA2",
+   "status": "Inactive",
+   "normal_mw": 1014.0,
+   "available_mw": 0.0,
+   "start": "2026-06-08T07:00:00Z",
+   "end": "2026-06-13T12:52:00Z",
+   "profile": [],
+   "type": "Planned",
+   "cause": "Planned Maintenance Works",
+   "published": "2026-06-15T06:25:02Z"
+  },
+  {
+   "mrid": "IF2202606121700G-ELXP-RMT-00000022",
+   "revision": 3,
+   "asset": "I_IEG-IFA2",
+   "leg": "INTIFA2",
+   "status": "Dismissed",
+   "normal_mw": 1014.0,
+   "available_mw": 0.0,
+   "start": "2026-06-12T17:00:00Z",
+   "end": "2026-06-12T19:00:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Duplicate Message",
+   "published": "2026-06-12T18:18:51Z"
+  },
+  {
+   "mrid": "IF2202608131155G-ELXP-RMT-00000023",
+   "revision": 2,
+   "asset": "I_IEG-IFA2",
+   "leg": "INTIFA2",
+   "status": "Inactive",
+   "normal_mw": 1014.0,
+   "available_mw": 760.0,
+   "start": "2026-08-13T11:55:00Z",
+   "end": "2026-08-13T12:55:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Converter Valve Cooling",
+   "published": "2026-08-13T13:01:57Z"
+  },
+  {
+   "mrid": "IF2202608171319G-ELXP-RMT-00000024",
+   "revision": 4,
+   "asset": "I_IEG-IFA2",
+   "leg": "INTIFA2",
+   "status": "Inactive",
+   "normal_mw": 1014.0,
+   "available_mw": 0.0,
+   "start": "2026-08-17T13:19:00Z",
+   "end": "2026-08-17T14:16:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Control and Protection Systems",
+   "published": "2026-08-19T09:11:59Z"
+  },
+  {
+   "mrid": "IF2202608191017G-ELXP-RMT-00000025",
+   "revision": 4,
+   "asset": "I_IEG-IFA2",
+   "leg": "INTIFA2",
+   "status": "Inactive",
+   "normal_mw": 1014.0,
+   "available_mw": 0.0,
+   "start": "2026-08-19T10:17:00Z",
+   "end": "2026-08-19T15:26:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Converter Transformers",
+   "published": "2026-09-03T07:31:51Z"
+  },
+  {
+   "mrid": "IF2300120250901G-ELXP-RMT-00050024",
+   "revision": 2,
+   "asset": "I_IEG-IFA2",
+   "leg": "INTIFA2",
+   "status": "Dismissed",
+   "normal_mw": 1014.0,
+   "available_mw": 0.0,
+   "start": "2025-01-30T09:01:30Z",
+   "end": "2025-01-30T10:01:30Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Duplicate of message group \r\nIF2202501300900G-ELXP-RMT-00000008",
+   "published": "2025-01-30T09:55:07Z"
+  },
+  {
+   "mrid": "IFA202412302200G-ELXP-RMT-00000031",
+   "revision": 10,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1000.0,
+   "start": "2024-12-30T22:00:00Z",
+   "end": "2025-01-10T17:22:00Z",
+   "profile": [
+    [
+     "2024-12-30T22:00:00Z",
+     "2024-12-30T23:50:00Z",
+     1000.0
+    ],
+    [
+     "2024-12-30T23:50:00Z",
+     "2025-01-10T16:00:00Z",
+     1500.0
+    ],
+    [
+     "2025-01-10T16:00:00Z",
+     "2025-01-10T17:22:00Z",
+     1000.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Converter Transformers - AC Side",
+   "published": "2025-01-10T17:28:06Z"
+  },
+  {
+   "mrid": "IFA202501130701G-ELXP-RMT-00000033",
+   "revision": 10,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1000.0,
+   "start": "2025-01-13T07:01:00Z",
+   "end": "2025-02-04T13:29:00Z",
+   "profile": [
+    [
+     "2025-01-13T07:01:00Z",
+     "2025-01-13T09:41:00Z",
+     98.0
+    ],
+    [
+     "2025-01-13T09:41:00Z",
+     "2025-01-13T10:51:00Z",
+     1000.0
+    ],
+    [
+     "2025-01-13T10:51:00Z",
+     "2025-01-24T10:00:00Z",
+     1500.0
+    ],
+    [
+     "2025-01-24T10:00:00Z",
+     "2025-01-24T12:00:00Z",
+     1000.0
+    ],
+    [
+     "2025-01-24T12:00:00Z",
+     "2025-02-04T09:00:00Z",
+     1500.0
+    ],
+    [
+     "2025-02-04T09:00:00Z",
+     "2025-02-04T13:29:00Z",
+     1000.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Converter Transformers",
+   "published": "2025-03-20T11:46:05Z"
+  },
+  {
+   "mrid": "IFA202501131100G-ELXP-RMT-00000034",
+   "revision": 4,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1000.0,
+   "start": "2025-01-13T11:00:00Z",
+   "end": "2025-01-13T18:04:00Z",
+   "profile": [
+    [
+     "2025-01-13T11:00:00Z",
+     "2025-01-13T11:41:00Z",
+     500.0
+    ],
+    [
+     "2025-01-13T11:41:00Z",
+     "2025-01-13T18:04:00Z",
+     1000.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Converter Transformers",
+   "published": "2025-01-13T18:12:05Z"
+  },
+  {
+   "mrid": "IFA202501141218G-ELXP-RMT-00000035",
+   "revision": 24,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 500.0,
+   "start": "2025-01-14T12:18:00Z",
+   "end": "2025-01-23T15:30:00Z",
+   "profile": [
+    [
+     "2025-01-14T12:18:00Z",
+     "2025-01-14T12:55:00Z",
+     500.0
+    ],
+    [
+     "2025-01-14T12:55:00Z",
+     "2025-01-15T10:00:00Z",
+     1000.0
+    ],
+    [
+     "2025-01-15T10:00:00Z",
+     "2025-01-15T12:00:00Z",
+     500.0
+    ],
+    [
+     "2025-01-15T12:00:00Z",
+     "2025-01-23T12:00:00Z",
+     1000.0
+    ],
+    [
+     "2025-01-23T12:00:00Z",
+     "2025-01-23T15:30:00Z",
+     500.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Converter Transformers",
+   "published": "2025-03-20T12:20:07Z"
+  },
+  {
+   "mrid": "IFA202502180700G-ELXP-RMT-00000036",
+   "revision": 2,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1000.0,
+   "start": "2025-02-18T07:00:00Z",
+   "end": "2025-02-21T14:30:00Z",
+   "profile": [],
+   "type": "Planned",
+   "cause": "Planned Maintenance Works",
+   "published": "2025-02-21T14:37:05Z"
+  },
+  {
+   "mrid": "IFA202502280600G-ELXP-RMT-00000037",
+   "revision": 3,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1500.0,
+   "start": "2025-02-28T07:00:00Z",
+   "end": "2025-02-28T16:00:00Z",
+   "profile": [
+    [
+     "2025-02-28T07:00:00Z",
+     "2025-02-28T08:00:00Z",
+     1000.0
+    ],
+    [
+     "2025-02-28T08:00:00Z",
+     "2025-02-28T15:00:00Z",
+     1500.0
+    ],
+    [
+     "2025-02-28T15:00:00Z",
+     "2025-02-28T16:00:00Z",
+     1000.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "Planned Maintenance Works",
+   "published": "2025-02-28T16:29:04Z"
+  },
+  {
+   "mrid": "IFA202503200800G-ELXP-RMT-00000038",
+   "revision": 5,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1000.0,
+   "start": "2025-03-20T08:00:00Z",
+   "end": "2025-03-20T16:25:00Z",
+   "profile": [
+    [
+     "2025-03-20T08:00:00Z",
+     "2025-03-20T10:00:00Z",
+     1000.0
+    ],
+    [
+     "2025-03-20T10:00:00Z",
+     "2025-03-20T15:00:00Z",
+     1500.0
+    ],
+    [
+     "2025-03-20T15:00:00Z",
+     "2025-03-20T16:25:00Z",
+     1000.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "DC Reactor ",
+   "published": "2025-03-20T16:31:07Z"
+  },
+  {
+   "mrid": "IFA202503310500G-ELXP-RMT-00000016",
+   "revision": 2,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1000.0,
+   "start": "2025-03-31T05:00:00Z",
+   "end": "2025-04-25T19:00:00Z",
+   "profile": [],
+   "type": "Planned",
+   "cause": "Planned Construction Works",
+   "published": "2025-04-25T19:52:50Z"
+  },
+  {
+   "mrid": "IFA202504251900G-ELXP-RMT-00000039",
+   "revision": 8,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1000.0,
+   "start": "2025-04-25T19:00:00Z",
+   "end": "2025-04-29T11:27:00Z",
+   "profile": [
+    [
+     "2025-04-25T19:00:00Z",
+     "2025-04-27T09:32:00Z",
+     1500.0
+    ],
+    [
+     "2025-04-27T09:32:00Z",
+     "2025-04-27T10:17:00Z",
+     500.0
+    ],
+    [
+     "2025-04-27T10:17:00Z",
+     "2025-04-29T08:00:00Z",
+     1500.0
+    ],
+    [
+     "2025-04-29T08:00:00Z",
+     "2025-04-29T11:27:00Z",
+     1000.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Converter Transformer",
+   "published": "2025-04-29T11:45:06Z"
+  },
+  {
+   "mrid": "IFA202504291524G-ELXP-RMT-00000040",
+   "revision": 13,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1500.0,
+   "start": "2025-04-29T15:24:00Z",
+   "end": "2025-05-13T11:00:00Z",
+   "profile": [
+    [
+     "2025-04-29T15:24:00Z",
+     "2025-04-29T16:46:00Z",
+     1000.0
+    ],
+    [
+     "2025-04-29T16:46:00Z",
+     "2025-05-13T06:00:00Z",
+     1500.0
+    ],
+    [
+     "2025-05-13T06:00:00Z",
+     "2025-05-13T11:00:00Z",
+     1000.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Converter Transformers",
+   "published": "2025-05-13T10:58:00Z"
+  },
+  {
+   "mrid": "IFA202505220500G-ELXP-RMT-00000017",
+   "revision": 3,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Dismissed",
+   "normal_mw": 2000.0,
+   "available_mw": 1000.0,
+   "start": "2025-03-17T06:00:00Z",
+   "end": "2025-03-21T19:00:00Z",
+   "profile": [],
+   "type": "Planned",
+   "cause": "Planned Construction Works",
+   "published": "2025-02-05T16:08:14Z"
+  },
+  {
+   "mrid": "IFA202506021802G-ELXP-RMT-00000046",
+   "revision": 6,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1364.0,
+   "start": "2025-06-02T18:02:00Z",
+   "end": "2025-06-02T19:45:00Z",
+   "profile": [
+    [
+     "2025-06-02T18:02:00Z",
+     "2025-06-02T19:30:00Z",
+     1675.0
+    ],
+    [
+     "2025-06-02T19:30:00Z",
+     "2025-06-02T19:45:00Z",
+     1364.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Telecommunications",
+   "published": "2025-06-02T21:11:04Z"
+  },
+  {
+   "mrid": "IFA202506061403G-ELXP-RMT-00000047",
+   "revision": 5,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1000.0,
+   "start": "2025-06-06T14:03:00Z",
+   "end": "2025-06-06T19:20:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Auxiliary Equipment",
+   "published": "2025-06-30T08:18:50Z"
+  },
+  {
+   "mrid": "IFA202506070007G-ELXP-RMT-00000048",
+   "revision": 2,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1364.0,
+   "start": "2025-06-07T00:07:00Z",
+   "end": "2025-06-07T10:07:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "AC Filters ",
+   "published": "2025-06-07T10:16:07Z"
+  },
+  {
+   "mrid": "IFA202506191244G-ELXP-RMT-00000049",
+   "revision": 7,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1000.0,
+   "start": "2025-06-19T12:44:00Z",
+   "end": "2025-06-25T19:44:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Auxiliary Equipment",
+   "published": "2025-06-25T19:55:06Z"
+  },
+  {
+   "mrid": "IFA202506302033G-ELXP-RMT-00000050",
+   "revision": 3,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1000.0,
+   "start": "2025-06-30T20:33:00Z",
+   "end": "2025-06-30T21:08:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Control and Protection",
+   "published": "2025-07-04T09:14:42Z"
+  },
+  {
+   "mrid": "IFA202507041259G-ELXP-RMT-00000051",
+   "revision": 13,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1000.0,
+   "start": "2025-07-04T12:59:00Z",
+   "end": "2025-07-07T14:39:00Z",
+   "profile": [
+    [
+     "2025-07-04T12:59:00Z",
+     "2025-07-04T15:30:00Z",
+     1000.0
+    ],
+    [
+     "2025-07-04T15:30:00Z",
+     "2025-07-07T13:00:00Z",
+     1500.0
+    ],
+    [
+     "2025-07-07T13:00:00Z",
+     "2025-07-07T14:39:00Z",
+     1000.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Control and Protection System",
+   "published": "2025-09-12T11:25:44Z"
+  },
+  {
+   "mrid": "IFA202507101649G-ELXP-RMT-00000052",
+   "revision": 3,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1960.0,
+   "start": "2025-07-10T16:49:00Z",
+   "end": "2025-07-11T07:00:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Converter Transformers",
+   "published": "2025-07-11T07:21:46Z"
+  },
+  {
+   "mrid": "IFA202507111500G-ELXP-RMT-00000053",
+   "revision": 3,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1960.0,
+   "start": "2025-07-11T15:00:00Z",
+   "end": "2025-07-11T21:00:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Converter Transformers",
+   "published": "2025-07-11T21:05:46Z"
+  },
+  {
+   "mrid": "IFA202507131730G-ELXP-RMT-00000054",
+   "revision": 2,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1960.0,
+   "start": "2025-07-13T17:30:00Z",
+   "end": "2025-07-13T22:00:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Converter Transformers ",
+   "published": "2025-07-13T21:57:43Z"
+  },
+  {
+   "mrid": "IFA202507141630G-ELXP-RMT-00000055",
+   "revision": 2,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1960.0,
+   "start": "2025-07-14T16:30:00Z",
+   "end": "2025-07-15T06:00:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Converter Transformer Issues",
+   "published": "2025-07-15T06:05:51Z"
+  },
+  {
+   "mrid": "IFA202507151400G-ELXP-RMT-00000056",
+   "revision": 11,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1000.0,
+   "start": "2025-07-15T14:00:00Z",
+   "end": "2025-07-16T19:37:00Z",
+   "profile": [
+    [
+     "2025-07-15T14:00:00Z",
+     "2025-07-15T15:21:00Z",
+     1000.0
+    ],
+    [
+     "2025-07-15T15:21:00Z",
+     "2025-07-16T11:35:00Z",
+     1500.0
+    ],
+    [
+     "2025-07-16T11:35:00Z",
+     "2025-07-16T19:04:00Z",
+     1470.0
+    ],
+    [
+     "2025-07-16T19:04:00Z",
+     "2025-07-16T19:37:00Z",
+     1000.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "DC Other Equipment and Converter Transformers",
+   "published": "2025-07-16T19:43:44Z"
+  },
+  {
+   "mrid": "IFA202507180500G-ELXP-RMT-00000057",
+   "revision": 4,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1000.0,
+   "start": "2025-07-18T05:00:00Z",
+   "end": "2025-07-18T16:18:00Z",
+   "profile": [
+    [
+     "2025-07-18T05:00:00Z",
+     "2025-07-18T14:40:00Z",
+     1000.0
+    ],
+    [
+     "2025-07-18T14:40:00Z",
+     "2025-07-18T15:44:00Z",
+     500.0
+    ],
+    [
+     "2025-07-18T15:44:00Z",
+     "2025-07-18T16:18:00Z",
+     1000.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "Converter Transformer",
+   "published": "2025-07-18T16:22:44Z"
+  },
+  {
+   "mrid": "IFA202507200320G-ELXP-RMT-00000058",
+   "revision": 6,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1000.0,
+   "start": "2025-07-20T03:20:00Z",
+   "end": "2025-07-20T08:30:00Z",
+   "profile": [
+    [
+     "2025-07-20T03:20:00Z",
+     "2025-07-20T04:01:00Z",
+     1000.0
+    ],
+    [
+     "2025-07-20T04:01:00Z",
+     "2025-07-20T08:00:00Z",
+     1500.0
+    ],
+    [
+     "2025-07-20T08:00:00Z",
+     "2025-07-20T08:23:00Z",
+     500.0
+    ],
+    [
+     "2025-07-20T08:23:00Z",
+     "2025-07-20T08:30:00Z",
+     1000.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "Converter Transformers",
+   "published": "2025-07-20T08:42:41Z"
+  },
+  {
+   "mrid": "IFA202507251238G-ELXP-RMT-00000059",
+   "revision": 4,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Dismissed",
+   "normal_mw": 2000.0,
+   "available_mw": 2000.0,
+   "start": "2025-07-25T12:38:00Z",
+   "end": "2025-07-25T12:53:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "NESO Intertrip",
+   "published": "2025-07-25T17:14:59Z"
+  },
+  {
+   "mrid": "IFA202507252200G-ELXP-RMT-00000060",
+   "revision": 2,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1500.0,
+   "start": "2025-07-25T22:00:00Z",
+   "end": "2025-07-25T22:15:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "AC Switchgear",
+   "published": "2025-07-25T22:23:46Z"
+  },
+  {
+   "mrid": "IFA202507281104G-ELXP-RMT-00000062",
+   "revision": 2,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 500.0,
+   "start": "2025-07-28T11:04:00Z",
+   "end": "2025-07-28T11:28:00Z",
+   "profile": [
+    [
+     "2025-07-28T11:04:00Z",
+     "2025-07-28T11:18:00Z",
+     1000.0
+    ],
+    [
+     "2025-07-28T11:18:00Z",
+     "2025-07-28T11:28:00Z",
+     500.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Converter Valve cooling",
+   "published": "2025-07-28T11:54:53Z"
+  },
+  {
+   "mrid": "IFA202507290600G-ELXP-RMT-00000061",
+   "revision": 3,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1000.0,
+   "start": "2025-07-29T06:00:00Z",
+   "end": "2025-07-31T09:00:00Z",
+   "profile": [],
+   "type": "Planned",
+   "cause": "Planned Maintenance",
+   "published": "2025-07-31T09:09:00Z"
+  },
+  {
+   "mrid": "IFA202508051103G-ELXP-RMT-00000063",
+   "revision": 4,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1000.0,
+   "start": "2025-08-05T11:03:00Z",
+   "end": "2025-08-05T15:58:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Convertor Valve Cooling",
+   "published": "2025-08-05T16:06:17Z"
+  },
+  {
+   "mrid": "IFA202508111350G-ELXP-RMT-00000064",
+   "revision": 4,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1580.0,
+   "start": "2025-08-11T13:50:00Z",
+   "end": "2025-08-11T20:30:00Z",
+   "profile": [
+    [
+     "2025-08-11T13:50:00Z",
+     "2025-08-11T14:40:00Z",
+     1780.0
+    ],
+    [
+     "2025-08-11T14:40:00Z",
+     "2025-08-11T20:30:00Z",
+     1580.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Converter Transformers",
+   "published": "2025-08-11T20:48:52Z"
+  },
+  {
+   "mrid": "IFA202508121145G-ELXP-RMT-00000065",
+   "revision": 7,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1580.0,
+   "start": "2025-08-12T11:45:00Z",
+   "end": "2025-08-12T18:00:00Z",
+   "profile": [
+    [
+     "2025-08-12T11:45:00Z",
+     "2025-08-12T13:30:00Z",
+     1790.0
+    ],
+    [
+     "2025-08-12T13:30:00Z",
+     "2025-08-12T18:00:00Z",
+     1580.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Converter Transformers",
+   "published": "2025-08-12T18:01:58Z"
+  },
+  {
+   "mrid": "IFA202508130500G-ELXP-RMT-00000066",
+   "revision": 2,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1000.0,
+   "start": "2025-08-13T05:00:00Z",
+   "end": "2025-08-13T09:00:00Z",
+   "profile": [],
+   "type": "Planned",
+   "cause": "Planned Maintenance",
+   "published": "2025-08-13T09:19:58Z"
+  },
+  {
+   "mrid": "IFA202509080111G-ELXP-RMT-00000067",
+   "revision": 3,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1000.0,
+   "start": "2025-09-08T01:11:00Z",
+   "end": "2025-09-08T05:00:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "DC Other Equipment",
+   "published": "2025-09-12T11:16:50Z"
+  },
+  {
+   "mrid": "IFA202509080500G-ELXP-RMT-00000018",
+   "revision": 8,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1000.0,
+   "start": "2025-09-08T05:00:00Z",
+   "end": "2025-10-17T20:00:00Z",
+   "profile": [
+    [
+     "2025-09-08T05:00:00Z",
+     "2025-10-07T08:00:00Z",
+     1000.0
+    ],
+    [
+     "2025-10-07T08:00:00Z",
+     "2025-10-09T19:00:00Z",
+     0.0
+    ],
+    [
+     "2025-10-09T19:00:00Z",
+     "2025-10-17T20:00:00Z",
+     1000.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "Planned Maintenance and Construction Works ",
+   "published": "2025-10-17T20:40:44Z"
+  },
+  {
+   "mrid": "IFA202509281530G-ELXP-RMT-00000068",
+   "revision": 10,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 0.0,
+   "start": "2025-09-28T15:30:00Z",
+   "end": "2025-10-01T20:20:00Z",
+   "profile": [
+    [
+     "2025-09-28T15:30:00Z",
+     "2025-09-28T17:30:00Z",
+     800.0
+    ],
+    [
+     "2025-09-28T19:00:00Z",
+     "2025-10-01T19:00:00Z",
+     500.0
+    ],
+    [
+     "2025-09-28T17:30:00Z",
+     "2025-09-28T19:00:00Z",
+     0.0
+    ],
+    [
+     "2025-10-01T19:00:00Z",
+     "2025-10-01T20:20:00Z",
+     0.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "DC Other Equipment",
+   "published": "2025-10-01T20:41:48Z"
+  },
+  {
+   "mrid": "IFA202510030830G-ELXP-RMT-00000069",
+   "revision": 2,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Dismissed",
+   "normal_mw": 2000.0,
+   "available_mw": 0.0,
+   "start": "2025-10-03T08:30:00Z",
+   "end": "2025-10-03T10:00:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Under investigation.",
+   "published": "2025-10-03T09:01:49Z"
+  },
+  {
+   "mrid": "IFA202510030830G-ELXP-RMT-00000070",
+   "revision": 9,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 0.0,
+   "start": "2025-10-03T08:30:00Z",
+   "end": "2025-10-03T19:48:00Z",
+   "profile": [
+    [
+     "2025-10-03T08:30:00Z",
+     "2025-10-03T10:15:00Z",
+     0.0
+    ],
+    [
+     "2025-10-03T19:00:00Z",
+     "2025-10-03T19:48:00Z",
+     0.0
+    ],
+    [
+     "2025-10-03T10:15:00Z",
+     "2025-10-03T19:00:00Z",
+     500.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Under Investigation",
+   "published": "2025-10-03T19:55:42Z"
+  },
+  {
+   "mrid": "IFA202510130648G-ELXP-RMT-00000072",
+   "revision": 111,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1500.0,
+   "start": "2025-10-13T06:48:00Z",
+   "end": "2026-03-16T15:44:00Z",
+   "profile": [
+    [
+     "2025-10-13T15:42:00Z",
+     "2025-10-17T20:00:00Z",
+     500.0
+    ],
+    [
+     "2025-10-13T06:48:00Z",
+     "2025-10-13T15:42:00Z",
+     0.0
+    ],
+    [
+     "2025-10-22T09:00:00Z",
+     "2025-10-22T16:14:00Z",
+     500.0
+    ],
+    [
+     "2025-11-05T16:00:00Z",
+     "2025-11-06T14:45:00Z",
+     1500.0
+    ],
+    [
+     "2025-10-22T16:14:00Z",
+     "2025-11-05T09:19:00Z",
+     1500.0
+    ],
+    [
+     "2025-11-05T09:19:00Z",
+     "2025-11-05T16:00:00Z",
+     500.0
+    ],
+    [
+     "2025-11-06T16:27:00Z",
+     "2025-11-17T06:19:00Z",
+     1500.0
+    ],
+    [
+     "2025-11-06T14:45:00Z",
+     "2025-11-06T16:27:00Z",
+     500.0
+    ],
+    [
+     "2025-11-18T10:30:00Z",
+     "2025-11-18T14:37:00Z",
+     1000.0
+    ],
+    [
+     "2025-10-17T20:00:00Z",
+     "2025-10-22T09:00:00Z",
+     1000.0
+    ],
+    [
+     "2025-11-17T07:41:00Z",
+     "2025-11-18T10:30:00Z",
+     1500.0
+    ],
+    [
+     "2025-11-18T14:37:00Z",
+     "2025-11-21T18:05:00Z",
+     1500.0
+    ],
+    [
+     "2025-11-24T15:45:00Z",
+     "2025-11-25T06:00:00Z",
+     1500.0
+    ],
+    [
+     "2025-11-21T18:05:00Z",
+     "2025-11-21T19:49:00Z",
+     500.0
+    ],
+    [
+     "2025-11-21T19:49:00Z",
+     "2025-11-24T15:17:00Z",
+     1500.0
+    ],
+    [
+     "2025-11-24T15:17:00Z",
+     "2025-11-24T15:45:00Z",
+     1000.0
+    ],
+    [
+     "2025-11-17T06:19:00Z",
+     "2025-11-17T07:41:00Z",
+     500.0
+    ],
+    [
+     "2025-11-25T06:00:00Z",
+     "2025-11-25T07:00:00Z",
+     500.0
+    ],
+    [
+     "2025-11-27T03:39:00Z",
+     "2025-11-27T19:12:00Z",
+     500.0
+    ],
+    [
+     "2025-11-25T07:00:00Z",
+     "2025-11-25T15:00:00Z",
+     1000.0
+    ],
+    [
+     "2025-11-25T15:56:00Z",
+     "2025-11-27T03:39:00Z",
+     1500.0
+    ],
+    [
+     "2025-11-25T15:00:00Z",
+     "2025-11-25T15:56:00Z",
+     500.0
+    ],
+    [
+     "2025-11-27T19:12:00Z",
+     "2025-11-28T15:00:00Z",
+     1000.0
+    ],
+    [
+     "2025-12-01T12:00:00Z",
+     "2025-12-01T15:00:00Z",
+     1000.0
+    ],
+    [
+     "2025-12-01T15:00:00Z",
+     "2025-12-05T11:00:00Z",
+     1250.0
+    ],
+    [
+     "2025-11-28T15:00:00Z",
+     "2025-11-28T15:37:00Z",
+     500.0
+    ],
+    [
+     "2025-12-05T11:00:00Z",
+     "2025-12-05T13:00:00Z",
+     1000.0
+    ],
+    [
+     "2025-11-28T15:37:00Z",
+     "2025-12-01T12:00:00Z",
+     1500.0
+    ],
+    [
+     "2025-12-05T13:00:00Z",
+     "2026-01-05T17:10:00Z",
+     1500.0
+    ],
+    [
+     "2026-01-06T15:00:00Z",
+     "2026-01-06T15:25:00Z",
+     500.0
+    ],
+    [
+     "2026-01-05T19:11:00Z",
+     "2026-01-06T15:00:00Z",
+     1000.0
+    ],
+    [
+     "2026-01-05T17:10:00Z",
+     "2026-01-05T19:11:00Z",
+     500.0
+    ],
+    [
+     "2026-01-19T20:00:00Z",
+     "2026-01-19T21:52:00Z",
+     1400.0
+    ],
+    [
+     "2026-01-19T21:52:00Z",
+     "2026-01-19T23:06:00Z",
+     1000.0
+    ],
+    [
+     "2026-01-23T00:55:00Z",
+     "2026-01-23T01:42:00Z",
+     1000.0
+    ],
+    [
+     "2026-01-19T23:06:00Z",
+     "2026-01-23T00:55:00Z",
+     1500.0
+    ],
+    [
+     "2026-01-23T01:42:00Z",
+     "2026-01-29T07:15:00Z",
+     1500.0
+    ],
+    [
+     "2026-01-06T15:25:00Z",
+     "2026-01-19T20:00:00Z",
+     1500.0
+    ],
+    [
+     "2026-01-29T10:48:00Z",
+     "2026-02-04T15:00:00Z",
+     1000.0
+    ],
+    [
+     "2026-01-29T07:15:00Z",
+     "2026-01-29T10:48:00Z",
+     500.0
+    ],
+    [
+     "2026-02-04T16:37:00Z",
+     "2026-02-08T08:40:00Z",
+     1500.0
+    ],
+    [
+     "2026-02-08T08:40:00Z",
+     "2026-02-08T09:31:00Z",
+     1000.0
+    ],
+    [
+     "2026-02-04T15:00:00Z",
+     "2026-02-04T16:37:00Z",
+     500.0
+    ],
+    [
+     "2026-02-08T09:31:00Z",
+     "2026-02-11T12:00:00Z",
+     1500.0
+    ],
+    [
+     "2026-02-11T16:00:00Z",
+     "2026-03-09T09:40:00Z",
+     1500.0
+    ],
+    [
+     "2026-03-09T09:40:00Z",
+     "2026-03-09T09:46:00Z",
+     1000.0
+    ],
+    [
+     "2026-02-11T12:00:00Z",
+     "2026-02-11T16:00:00Z",
+     1000.0
+    ],
+    [
+     "2026-03-09T09:46:00Z",
+     "2026-03-10T08:00:00Z",
+     1500.0
+    ],
+    [
+     "2026-03-10T08:00:00Z",
+     "2026-03-10T12:30:00Z",
+     1000.0
+    ],
+    [
+     "2026-03-10T12:30:00Z",
+     "2026-03-16T14:00:00Z",
+     1500.0
+    ],
+    [
+     "2026-03-16T14:00:00Z",
+     "2026-03-16T15:44:00Z",
+     1000.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "DC Cable Fault",
+   "published": "2026-03-16T16:14:45Z"
+  },
+  {
+   "mrid": "IFA202510281900G-ELXP-RMT-00000073",
+   "revision": 4,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 500.0,
+   "start": "2025-10-28T19:00:00Z",
+   "end": "2025-10-29T16:21:00Z",
+   "profile": [
+    [
+     "2025-10-28T19:00:00Z",
+     "2025-10-29T08:00:00Z",
+     1400.0
+    ],
+    [
+     "2025-10-29T08:00:00Z",
+     "2025-10-29T16:21:00Z",
+     500.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "DC Switchgear",
+   "published": "2025-10-29T16:36:51Z"
+  },
+  {
+   "mrid": "IFA202511050919G-ELXP-RMT-00000074",
+   "revision": 3,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Dismissed",
+   "normal_mw": 2000.0,
+   "available_mw": 500.0,
+   "start": "2025-11-05T09:19:00Z",
+   "end": "2025-11-05T16:00:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Under Investigation",
+   "published": "2025-11-05T11:56:48Z"
+  },
+  {
+   "mrid": "IFA202511250600G-ELXP-RMT-00000075",
+   "revision": 3,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 500.0,
+   "start": "2025-11-25T06:00:00Z",
+   "end": "2025-11-25T15:56:00Z",
+   "profile": [
+    [
+     "2025-11-25T06:00:00Z",
+     "2025-11-25T07:00:00Z",
+     500.0
+    ],
+    [
+     "2025-11-25T07:00:00Z",
+     "2025-11-25T15:00:00Z",
+     1000.0
+    ],
+    [
+     "2025-11-25T15:00:00Z",
+     "2025-11-25T15:56:00Z",
+     500.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "Planned Maintenance Works",
+   "published": "2025-11-25T16:13:52Z"
+  },
+  {
+   "mrid": "IFA202512011200G-ELXP-RMT-00000076",
+   "revision": 9,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1750.0,
+   "start": "2025-12-01T12:00:00Z",
+   "end": "2025-12-05T13:00:00Z",
+   "profile": [
+    [
+     "2025-12-01T12:00:00Z",
+     "2025-12-01T15:00:00Z",
+     1500.0
+    ],
+    [
+     "2025-12-01T15:00:00Z",
+     "2025-12-05T11:00:00Z",
+     1750.0
+    ],
+    [
+     "2025-12-05T11:00:00Z",
+     "2025-12-05T13:00:00Z",
+     1500.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "Planned Maintenance Work",
+   "published": "2025-12-05T13:12:41Z"
+  },
+  {
+   "mrid": "IFA202602111200G-ELXP-RMT-00000077",
+   "revision": 2,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1500.0,
+   "start": "2026-02-11T12:00:00Z",
+   "end": "2026-02-11T16:00:00Z",
+   "profile": [],
+   "type": "Planned",
+   "cause": "Converter Transformers",
+   "published": "2026-02-11T16:09:51Z"
+  },
+  {
+   "mrid": "IFA202603090940G-ELXP-RMT-00000078",
+   "revision": 2,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1000.0,
+   "start": "2026-03-09T09:40:00Z",
+   "end": "2026-03-09T09:46:00Z",
+   "profile": [],
+   "type": "Planned",
+   "cause": "Converter Transformers",
+   "published": "2026-03-09T09:53:52Z"
+  },
+  {
+   "mrid": "IFA202603210018G-ELXP-RMT-00000080",
+   "revision": 58,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1000.0,
+   "start": "2026-03-21T00:18:00Z",
+   "end": "2026-06-25T15:03:00Z",
+   "profile": [
+    [
+     "2026-03-21T06:11:00Z",
+     "2026-04-02T23:00:00Z",
+     1500.0
+    ],
+    [
+     "2026-03-21T00:18:00Z",
+     "2026-03-21T06:11:00Z",
+     1000.0
+    ],
+    [
+     "2026-04-10T17:48:00Z",
+     "2026-04-20T05:13:00Z",
+     1500.0
+    ],
+    [
+     "2026-04-02T23:23:00Z",
+     "2026-04-08T06:00:00Z",
+     1500.0
+    ],
+    [
+     "2026-04-02T23:00:00Z",
+     "2026-04-02T23:23:00Z",
+     500.0
+    ],
+    [
+     "2026-04-08T06:00:00Z",
+     "2026-04-10T17:48:00Z",
+     500.0
+    ],
+    [
+     "2026-04-20T06:00:00Z",
+     "2026-04-20T10:53:00Z",
+     0.0
+    ],
+    [
+     "2026-04-20T10:53:00Z",
+     "2026-04-21T06:00:00Z",
+     500.0
+    ],
+    [
+     "2026-04-20T05:13:00Z",
+     "2026-04-20T06:00:00Z",
+     500.0
+    ],
+    [
+     "2026-04-21T19:00:00Z",
+     "2026-04-21T19:24:00Z",
+     0.0
+    ],
+    [
+     "2026-04-21T06:00:00Z",
+     "2026-04-21T10:00:00Z",
+     0.0
+    ],
+    [
+     "2026-04-21T10:00:00Z",
+     "2026-04-21T19:00:00Z",
+     500.0
+    ],
+    [
+     "2026-04-21T19:24:00Z",
+     "2026-05-09T18:23:00Z",
+     1000.0
+    ],
+    [
+     "2026-05-09T21:38:00Z",
+     "2026-05-11T11:00:00Z",
+     500.0
+    ],
+    [
+     "2026-05-09T18:23:00Z",
+     "2026-05-09T21:38:00Z",
+     0.0
+    ],
+    [
+     "2026-05-11T11:00:00Z",
+     "2026-05-11T13:03:00Z",
+     0.0
+    ],
+    [
+     "2026-05-11T13:03:00Z",
+     "2026-05-12T18:56:00Z",
+     1000.0
+    ],
+    [
+     "2026-06-12T10:00:00Z",
+     "2026-06-12T10:32:00Z",
+     1000.0
+    ],
+    [
+     "2026-05-12T18:56:00Z",
+     "2026-06-12T10:00:00Z",
+     1500.0
+    ],
+    [
+     "2026-06-12T10:32:00Z",
+     "2026-06-15T19:56:00Z",
+     1500.0
+    ],
+    [
+     "2026-06-16T14:00:00Z",
+     "2026-06-18T14:59:00Z",
+     1500.0
+    ],
+    [
+     "2026-06-15T19:56:00Z",
+     "2026-06-16T14:00:00Z",
+     500.0
+    ],
+    [
+     "2026-06-18T14:59:00Z",
+     "2026-06-18T15:41:00Z",
+     500.0
+    ],
+    [
+     "2026-06-22T15:00:00Z",
+     "2026-06-22T18:00:00Z",
+     1000.0
+    ],
+    [
+     "2026-06-18T15:41:00Z",
+     "2026-06-22T15:00:00Z",
+     1500.0
+    ],
+    [
+     "2026-06-22T18:00:00Z",
+     "2026-06-24T17:41:00Z",
+     1500.0
+    ],
+    [
+     "2026-06-24T17:41:00Z",
+     "2026-06-24T19:37:00Z",
+     800.0
+    ],
+    [
+     "2026-06-24T19:37:00Z",
+     "2026-06-25T08:00:00Z",
+     1500.0
+    ],
+    [
+     "2026-06-25T08:00:00Z",
+     "2026-06-25T15:03:00Z",
+     1000.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "DC Cable",
+   "published": "2026-06-25T15:11:54Z"
+  },
+  {
+   "mrid": "IFA202604080600G-ELXP-RMT-00000044",
+   "revision": 2,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1000.0,
+   "start": "2026-04-08T06:00:00Z",
+   "end": "2026-04-10T17:48:00Z",
+   "profile": [],
+   "type": "Planned",
+   "cause": "Planned Construction Works",
+   "published": "2026-04-10T17:58:50Z"
+  },
+  {
+   "mrid": "IFA202604200600G-ELXP-RMT-00000043",
+   "revision": 2,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1000.0,
+   "start": "2026-04-20T06:00:00Z",
+   "end": "2026-05-12T18:56:00Z",
+   "profile": [],
+   "type": "Planned",
+   "cause": "Planned Maintenance Works",
+   "published": "2026-05-12T19:23:55Z"
+  },
+  {
+   "mrid": "IFA202607020259G-ELXP-RMT-00000085",
+   "revision": 7,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 2000.0,
+   "start": "2026-07-02T02:59:00Z",
+   "end": "2026-07-02T13:38:00Z",
+   "profile": [
+    [
+     "2026-07-02T02:59:00Z",
+     "2026-07-02T06:55:00Z",
+     1000.0
+    ],
+    [
+     "2026-07-02T06:55:00Z",
+     "2026-07-02T13:00:00Z",
+     1500.0
+    ],
+    [
+     "2026-07-02T13:00:00Z",
+     "2026-07-02T13:38:00Z",
+     1000.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Under Investigation",
+   "published": "2026-07-02T13:46:05Z"
+  },
+  {
+   "mrid": "IFA202607100800G-ELXP-RMT-00000086",
+   "revision": 7,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1000.0,
+   "start": "2026-07-10T08:00:00Z",
+   "end": "2026-07-10T17:54:00Z",
+   "profile": [
+    [
+     "2026-07-10T08:00:00Z",
+     "2026-07-10T08:33:00Z",
+     1000.0
+    ],
+    [
+     "2026-07-10T08:33:00Z",
+     "2026-07-10T08:48:00Z",
+     1500.0
+    ],
+    [
+     "2026-07-10T08:48:00Z",
+     "2026-07-10T17:54:00Z",
+     1000.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Converter Transformers",
+   "published": "2026-07-10T18:11:58Z"
+  },
+  {
+   "mrid": "IFA202607231700G-ELXP-RMT-00000087",
+   "revision": 4,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 2000.0,
+   "start": "2026-07-23T17:00:00Z",
+   "end": "2026-07-23T21:44:00Z",
+   "profile": [
+    [
+     "2026-07-23T17:00:00Z",
+     "2026-07-23T18:00:00Z",
+     1000.0
+    ],
+    [
+     "2026-07-23T18:00:00Z",
+     "2026-07-23T21:25:00Z",
+     1500.0
+    ],
+    [
+     "2026-07-23T21:25:00Z",
+     "2026-07-23T21:44:00Z",
+     1000.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "Planned Maintenance",
+   "published": "2026-07-23T21:57:00Z"
+  },
+  {
+   "mrid": "IFA202607291300G-ELXP-RMT-00000088",
+   "revision": 7,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1000.0,
+   "start": "2026-07-29T13:00:00Z",
+   "end": "2026-07-29T19:00:00Z",
+   "profile": [
+    [
+     "2026-07-29T13:00:00Z",
+     "2026-07-29T14:30:00Z",
+     1500.0
+    ],
+    [
+     "2026-07-29T14:30:00Z",
+     "2026-07-29T19:00:00Z",
+     1000.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Converter Transformers",
+   "published": "2026-07-29T19:03:03Z"
+  },
+  {
+   "mrid": "IFA202608141240G-ELXP-RMT-00000092",
+   "revision": 4,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1600.0,
+   "start": "2026-08-14T12:40:00Z",
+   "end": "2026-08-14T16:50:00Z",
+   "profile": [
+    [
+     "2026-08-14T12:40:00Z",
+     "2026-08-14T14:10:00Z",
+     1800.0
+    ],
+    [
+     "2026-08-14T14:10:00Z",
+     "2026-08-14T16:50:00Z",
+     1600.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "Converter Transformers",
+   "published": "2026-08-14T17:08:55Z"
+  },
+  {
+   "mrid": "IFA202608170006G-ELXP-RMT-00000094",
+   "revision": 3,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1000.0,
+   "start": "2026-08-17T00:06:00Z",
+   "end": "2026-08-17T01:40:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Converter Transformers",
+   "published": "2026-08-17T01:53:49Z"
+  },
+  {
+   "mrid": "IFA202608170500G-ELXP-RMT-00000091",
+   "revision": 3,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1000.0,
+   "start": "2026-08-17T05:00:00Z",
+   "end": "2026-08-19T16:00:00Z",
+   "profile": [],
+   "type": "Planned",
+   "cause": "Planned Maintenance Works",
+   "published": "2026-08-19T16:08:46Z"
+  },
+  {
+   "mrid": "IFA202608170657G-ELXP-RMT-00000095",
+   "revision": 2,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 0.0,
+   "start": "2026-08-17T06:57:00Z",
+   "end": "2026-08-17T07:39:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Under Investigation",
+   "published": "2026-08-17T07:44:56Z"
+  },
+  {
+   "mrid": "IFA202609090600G-ELXP-RMT-00000041",
+   "revision": 2,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 1000.0,
+   "start": "2026-09-09T06:00:00Z",
+   "end": "2026-09-29T17:30:00Z",
+   "profile": [],
+   "type": "Planned",
+   "cause": "Planned Construction Works",
+   "published": "2026-09-29T17:41:54Z"
+  },
+  {
+   "mrid": "IFA202610240700G-ELXP-RMT-00000096",
+   "revision": 3,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Active",
+   "normal_mw": 2000.0,
+   "available_mw": 1500.0,
+   "start": "2026-10-24T07:00:00Z",
+   "end": "2026-12-12T20:00:00Z",
+   "profile": [
+    [
+     "2026-10-24T07:00:00Z",
+     "2026-12-01T16:53:00Z",
+     1000.0
+    ],
+    [
+     "2026-12-01T16:53:00Z",
+     "2026-12-11T08:00:00Z",
+     1500.0
+    ],
+    [
+     "2026-12-11T08:00:00Z",
+     "2026-12-12T20:00:00Z",
+     1000.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "Planned Construction Works",
+   "published": "2026-12-01T17:00:12Z"
+  },
+  {
+   "mrid": "IFA202610260904G-ELXP-RMT-00000098",
+   "revision": 17,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 0.0,
+   "start": "2026-10-26T09:04:00Z",
+   "end": "2026-11-12T15:58:00Z",
+   "profile": [
+    [
+     "2026-10-26T09:04:00Z",
+     "2026-10-26T14:00:00Z",
+     0.0
+    ],
+    [
+     "2026-11-02T14:13:00Z",
+     "2026-11-02T16:48:00Z",
+     0.0
+    ],
+    [
+     "2026-10-26T14:00:00Z",
+     "2026-11-02T14:13:00Z",
+     500.0
+    ],
+    [
+     "2026-11-02T16:48:00Z",
+     "2026-11-12T13:00:00Z",
+     500.0
+    ],
+    [
+     "2026-11-12T13:00:00Z",
+     "2026-11-12T15:58:00Z",
+     0.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Under Investigation",
+   "published": "2026-11-12T16:18:57Z"
+  },
+  {
+   "mrid": "IFA202611172316G-ELXP-RMT-00000099",
+   "revision": 4,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 0.0,
+   "start": "2026-11-17T23:16:00Z",
+   "end": "2026-11-18T01:09:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Converter Valve Cooling",
+   "published": "2026-11-18T06:18:01Z"
+  },
+  {
+   "mrid": "IFA202612030105G-ELXP-RMT-00000100",
+   "revision": 6,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Inactive",
+   "normal_mw": 2000.0,
+   "available_mw": 500.0,
+   "start": "2026-12-03T01:05:00Z",
+   "end": "2026-12-03T04:17:00Z",
+   "profile": [
+    [
+     "2026-12-03T01:05:00Z",
+     "2026-12-03T03:42:00Z",
+     500.0
+    ],
+    [
+     "2026-12-03T03:42:00Z",
+     "2026-12-03T03:54:00Z",
+     0.0
+    ],
+    [
+     "2026-12-03T03:54:00Z",
+     "2026-12-03T04:17:00Z",
+     500.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Converter Valve Cooling",
+   "published": "2026-12-03T04:26:21Z"
+  },
+  {
+   "mrid": "IFA202612041759G-ELXP-RMT-00000102",
+   "revision": 5,
+   "asset": "I_IEG-FRAN1",
+   "leg": "INTFR",
+   "status": "Active",
+   "normal_mw": 2000.0,
+   "available_mw": 1000.0,
+   "start": "2026-12-04T17:59:00Z",
+   "end": "2026-12-08T23:00:00Z",
+   "profile": [
+    [
+     "2026-12-04T17:59:00Z",
+     "2026-12-04T22:29:00Z",
+     500.0
+    ],
+    [
+     "2026-12-04T22:29:00Z",
+     "2026-12-08T23:00:00Z",
+     1000.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Under Investigation",
+   "published": "2026-12-05T19:24:11Z"
+  },
+  {
+   "mrid": "NSL130620251318G-ELXP-RMT-00050008",
+   "revision": 5,
+   "asset": "I_IEG-NSL1",
+   "leg": "INTNSL",
+   "status": "Inactive",
+   "normal_mw": 1400.0,
+   "available_mw": 0.0,
+   "start": "2025-06-13T13:17:00Z",
+   "end": "2025-06-13T16:32:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Other - Metering Equipment",
+   "published": "2025-06-13T17:13:09Z"
+  },
+  {
+   "mrid": "NSL202501152011G-ELXP-RMT-00000007",
+   "revision": 4,
+   "asset": "I_IEG-NSL1",
+   "leg": "INTNSL",
+   "status": "Inactive",
+   "normal_mw": 1400.0,
+   "available_mw": 1400.0,
+   "start": "2025-01-15T20:11:00Z",
+   "end": "2025-01-15T21:20:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Other ",
+   "published": "2025-02-20T08:34:04Z"
+  },
+  {
+   "mrid": "NSL202502021424G-ELXP-RMT-00000008",
+   "revision": 4,
+   "asset": "I_IEG-NSL1",
+   "leg": "INTNSL",
+   "status": "Inactive",
+   "normal_mw": 1400.0,
+   "available_mw": 700.0,
+   "start": "2025-02-02T14:24:00Z",
+   "end": "2025-02-02T23:00:00Z",
+   "profile": [
+    [
+     "2025-02-02T14:24:00Z",
+     "2025-02-02T22:45:00Z",
+     700.0
+    ],
+    [
+     "2025-02-02T22:45:00Z",
+     "2025-02-02T23:00:00Z",
+     0.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Converter Valve Cooling",
+   "published": "2025-02-02T23:21:08Z"
+  },
+  {
+   "mrid": "NSL202504081003G-ELXP-RMT-00000009",
+   "revision": 5,
+   "asset": "I_IEG-NSL1",
+   "leg": "INTNSL",
+   "status": "Inactive",
+   "normal_mw": 1400.0,
+   "available_mw": 700.0,
+   "start": "2025-04-08T10:03:00Z",
+   "end": "2025-04-11T12:43:00Z",
+   "profile": [
+    [
+     "2025-04-08T10:03:00Z",
+     "2025-04-11T12:39:00Z",
+     700.0
+    ],
+    [
+     "2025-04-11T12:39:00Z",
+     "2025-04-11T12:43:00Z",
+     0.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Converter Valves",
+   "published": "2025-04-11T13:41:05Z"
+  },
+  {
+   "mrid": "NSL202506012150G-ELXP-RMT-00000014",
+   "revision": 12,
+   "asset": "I_IEG-NSL1",
+   "leg": "INTNSL",
+   "status": "Inactive",
+   "normal_mw": 1400.0,
+   "available_mw": 0.0,
+   "start": "2025-06-01T21:50:00Z",
+   "end": "2025-06-09T19:27:00Z",
+   "profile": [
+    [
+     "2025-06-02T08:35:00Z",
+     "2025-06-02T15:50:00Z",
+     1370.0
+    ],
+    [
+     "2025-06-02T15:50:00Z",
+     "2025-06-02T23:00:00Z",
+     1300.0
+    ],
+    [
+     "2025-06-01T21:50:00Z",
+     "2025-06-02T08:35:00Z",
+     1400.0
+    ],
+    [
+     "2025-06-02T23:00:00Z",
+     "2025-06-02T23:10:00Z",
+     700.0
+    ],
+    [
+     "2025-06-02T23:10:00Z",
+     "2025-06-02T23:40:00Z",
+     0.0
+    ],
+    [
+     "2025-06-02T23:40:00Z",
+     "2025-06-09T19:24:00Z",
+     700.0
+    ],
+    [
+     "2025-06-09T19:24:00Z",
+     "2025-06-09T19:27:00Z",
+     0.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "DC Other Equipment",
+   "published": "2025-06-09T20:16:06Z"
+  },
+  {
+   "mrid": "NSL202507121349G-ELXP-RMT-00000015",
+   "revision": 3,
+   "asset": "I_IEG-NSL1",
+   "leg": "INTNSL",
+   "status": "Inactive",
+   "normal_mw": 1400.0,
+   "available_mw": 1000.0,
+   "start": "2025-07-12T13:49:00Z",
+   "end": "2025-07-14T14:00:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Converter Valve Cooling",
+   "published": "2025-07-14T14:19:43Z"
+  },
+  {
+   "mrid": "NSL202508250500G-ELXP-RMT-00000003",
+   "revision": 2,
+   "asset": "I_IEG-NSL1",
+   "leg": "INTNSL",
+   "status": "Inactive",
+   "normal_mw": 1400.0,
+   "available_mw": 0.0,
+   "start": "2025-08-25T05:00:00Z",
+   "end": "2025-09-05T09:57:00Z",
+   "profile": [],
+   "type": "Planned",
+   "cause": "Annual Planned Maintenance",
+   "published": "2025-09-05T10:09:20Z"
+  },
+  {
+   "mrid": "NSL202601121211G-ELXP-RMT-00000017",
+   "revision": 3,
+   "asset": "I_IEG-NSL1",
+   "leg": "INTNSL",
+   "status": "Inactive",
+   "normal_mw": 1400.0,
+   "available_mw": 700.0,
+   "start": "2026-01-12T12:11:00Z",
+   "end": "2026-01-12T16:30:00Z",
+   "profile": [
+    [
+     "2026-01-12T12:11:00Z",
+     "2026-01-12T16:12:00Z",
+     700.0
+    ],
+    [
+     "2026-01-12T16:12:00Z",
+     "2026-01-12T16:30:00Z",
+     0.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Auxiliary Equipment / Systems",
+   "published": "2026-01-12T16:38:47Z"
+  },
+  {
+   "mrid": "NSL202602022304G-ELXP-RMT-00000018",
+   "revision": 4,
+   "asset": "I_IEG-NSL1",
+   "leg": "INTNSL",
+   "status": "Inactive",
+   "normal_mw": 1400.0,
+   "available_mw": 700.0,
+   "start": "2026-02-02T23:04:00Z",
+   "end": "2026-02-03T01:55:00Z",
+   "profile": [
+    [
+     "2026-02-02T23:04:00Z",
+     "2026-02-03T01:39:00Z",
+     700.0
+    ],
+    [
+     "2026-02-03T01:39:00Z",
+     "2026-02-03T01:55:00Z",
+     0.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Auxiliary Equipment / Systems",
+   "published": "2026-02-03T02:06:51Z"
+  },
+  {
+   "mrid": "NSL202608240400G-ELXP-RMT-00000016",
+   "revision": 3,
+   "asset": "I_IEG-NSL1",
+   "leg": "INTNSL",
+   "status": "Inactive",
+   "normal_mw": 1400.0,
+   "available_mw": 0.0,
+   "start": "2026-08-24T04:00:00Z",
+   "end": "2026-09-04T11:21:00Z",
+   "profile": [],
+   "type": "Planned",
+   "cause": "Annual Planned Maintenance",
+   "published": "2026-09-04T11:25:59Z"
+  },
+  {
+   "mrid": "VLL202501060800G-ELXP-RMT-00000015",
+   "revision": 4,
+   "asset": "I_IEG-VKL1",
+   "leg": "INTVKL",
+   "status": "Inactive",
+   "normal_mw": 1456.0,
+   "available_mw": 728.0,
+   "start": "2025-01-06T08:00:00Z",
+   "end": "2025-01-08T15:15:00Z",
+   "profile": [
+    [
+     "2025-01-06T08:00:00Z",
+     "2025-01-06T09:00:00Z",
+     0.0
+    ],
+    [
+     "2025-01-06T09:00:00Z",
+     "2025-01-08T15:00:00Z",
+     728.0
+    ],
+    [
+     "2025-01-08T15:00:00Z",
+     "2025-01-08T15:15:00Z",
+     0.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "Essential reactive maintenance\n(Pole 2)",
+   "published": "2025-01-08T15:17:07Z"
+  },
+  {
+   "mrid": "VLL202501130400G-ELXP-RMT-00000016",
+   "revision": 2,
+   "asset": "I_IEG-VKL1",
+   "leg": "INTVKL",
+   "status": "Inactive",
+   "normal_mw": 1456.0,
+   "available_mw": 728.0,
+   "start": "2025-01-13T04:00:00Z",
+   "end": "2025-01-14T15:00:00Z",
+   "profile": [
+    [
+     "2025-01-13T04:00:00Z",
+     "2025-01-13T05:00:00Z",
+     0.0
+    ],
+    [
+     "2025-01-13T05:00:00Z",
+     "2025-01-14T14:00:00Z",
+     728.0
+    ],
+    [
+     "2025-01-14T14:00:00Z",
+     "2025-01-14T15:00:00Z",
+     0.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "Essential reactive maintenance\n(Pole 1)",
+   "published": "2025-01-14T15:09:06Z"
+  },
+  {
+   "mrid": "VLL202502110108G-ELXP-RMT-00000017",
+   "revision": 6,
+   "asset": "I_IEG-VKL1",
+   "leg": "INTVKL",
+   "status": "Inactive",
+   "normal_mw": 1456.0,
+   "available_mw": 0.0,
+   "start": "2025-02-11T01:08:00Z",
+   "end": "2025-02-11T09:30:00Z",
+   "profile": [
+    [
+     "2025-02-11T01:08:00Z",
+     "2025-02-11T09:00:00Z",
+     728.0
+    ],
+    [
+     "2025-02-11T09:00:00Z",
+     "2025-02-11T09:30:00Z",
+     0.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Valve hall",
+   "published": "2025-02-11T09:47:04Z"
+  },
+  {
+   "mrid": "VLL202502281700G-ELXP-RMT-00000018",
+   "revision": 2,
+   "asset": "I_IEG-VKL1",
+   "leg": "INTVKL",
+   "status": "Inactive",
+   "normal_mw": 1456.0,
+   "available_mw": 728.0,
+   "start": "2025-02-28T17:00:00Z",
+   "end": "2025-02-28T20:00:00Z",
+   "profile": [
+    [
+     "2025-02-28T17:00:00Z",
+     "2025-02-28T17:30:00Z",
+     0.0
+    ],
+    [
+     "2025-02-28T17:30:00Z",
+     "2025-02-28T19:30:00Z",
+     728.0
+    ],
+    [
+     "2025-02-28T19:30:00Z",
+     "2025-02-28T20:00:00Z",
+     0.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "Reactive maintenance",
+   "published": "2025-02-28T20:08:05Z"
+  },
+  {
+   "mrid": "VLL202504270205G-ELXP-RMT-00000019",
+   "revision": 11,
+   "asset": "I_IEG-VKL1",
+   "leg": "INTVKL",
+   "status": "Inactive",
+   "normal_mw": 1456.0,
+   "available_mw": 0.0,
+   "start": "2025-04-27T02:05:00Z",
+   "end": "2025-04-27T16:00:00Z",
+   "profile": [
+    [
+     "2025-04-27T02:05:00Z",
+     "2025-04-27T11:00:00Z",
+     0.0
+    ],
+    [
+     "2025-04-27T11:00:00Z",
+     "2025-04-27T15:00:00Z",
+     728.0
+    ],
+    [
+     "2025-04-27T15:00:00Z",
+     "2025-04-27T16:00:00Z",
+     0.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Control and Protection Systems",
+   "published": "2025-04-27T16:17:42Z"
+  },
+  {
+   "mrid": "VLL202505120400G-ELXP-RMT-00000004",
+   "revision": 3,
+   "asset": "I_IEG-VKL1",
+   "leg": "INTVKL",
+   "status": "Inactive",
+   "normal_mw": 1456.0,
+   "available_mw": 0.0,
+   "start": "2025-05-12T04:00:00Z",
+   "end": "2025-05-25T09:30:00Z",
+   "profile": [],
+   "type": "Planned",
+   "cause": "Annual Planned Maintenance",
+   "published": "2025-05-25T09:36:07Z"
+  },
+  {
+   "mrid": "VLL202506061542G-ELXP-RMT-00000021",
+   "revision": 3,
+   "asset": "I_IEG-VKL1",
+   "leg": "INTVKL",
+   "status": "Inactive",
+   "normal_mw": 1456.0,
+   "available_mw": 0.0,
+   "start": "2025-06-06T15:42:00Z",
+   "end": "2025-06-06T19:45:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "AC Switch Gear Fault",
+   "published": "2025-06-06T19:57:05Z"
+  },
+  {
+   "mrid": "VLL202508052046G-ELXP-RMT-00000024",
+   "revision": 7,
+   "asset": "I_IEG-VKL1",
+   "leg": "INTVKL",
+   "status": "Inactive",
+   "normal_mw": 1456.0,
+   "available_mw": 728.0,
+   "start": "2025-08-05T20:46:00Z",
+   "end": "2025-08-06T02:25:00Z",
+   "profile": [
+    [
+     "2025-08-05T20:46:00Z",
+     "2025-08-06T02:10:00Z",
+     728.0
+    ],
+    [
+     "2025-08-06T02:10:00Z",
+     "2025-08-06T02:25:00Z",
+     0.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Control and Protection System",
+   "published": "2025-08-06T14:34:55Z"
+  },
+  {
+   "mrid": "VLL202508071218G-ELXP-RMT-00000025",
+   "revision": 3,
+   "asset": "I_IEG-VKL1",
+   "leg": "INTVKL",
+   "status": "Inactive",
+   "normal_mw": 1456.0,
+   "available_mw": 728.0,
+   "start": "2025-08-07T12:18:00Z",
+   "end": "2025-08-07T13:15:00Z",
+   "profile": [],
+   "type": "Unplanned",
+   "cause": "Control Protection Alarm",
+   "published": "2025-08-07T13:20:01Z"
+  },
+  {
+   "mrid": "VLL202508120900G-ELXP-RMT-00000026",
+   "revision": 2,
+   "asset": "I_IEG-VKL1",
+   "leg": "INTVKL",
+   "status": "Inactive",
+   "normal_mw": 1456.0,
+   "available_mw": 728.0,
+   "start": "2025-08-12T09:00:00Z",
+   "end": "2025-08-12T10:48:00Z",
+   "profile": [
+    [
+     "2025-08-12T09:00:00Z",
+     "2025-08-12T09:30:00Z",
+     0.0
+    ],
+    [
+     "2025-08-12T09:30:00Z",
+     "2025-08-12T10:30:00Z",
+     728.0
+    ],
+    [
+     "2025-08-12T10:30:00Z",
+     "2025-08-12T10:48:00Z",
+     0.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "Planned Maintenance",
+   "published": "2025-08-12T11:05:49Z"
+  },
+  {
+   "mrid": "VLL202511221830G-ELXP-RMT-00000028",
+   "revision": 4,
+   "asset": "I_IEG-VKL1",
+   "leg": "INTVKL",
+   "status": "Inactive",
+   "normal_mw": 1456.0,
+   "available_mw": 728.0,
+   "start": "2025-11-22T18:30:00Z",
+   "end": "2025-11-23T06:00:00Z",
+   "profile": [
+    [
+     "2025-11-22T18:30:00Z",
+     "2025-11-22T18:35:00Z",
+     0.0
+    ],
+    [
+     "2025-11-22T18:35:00Z",
+     "2025-11-23T05:30:00Z",
+     728.0
+    ],
+    [
+     "2025-11-23T05:30:00Z",
+     "2025-11-23T06:00:00Z",
+     0.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Converter Transformers",
+   "published": "2025-11-23T06:14:48Z"
+  },
+  {
+   "mrid": "VLL202601200400G-ELXP-RMT-00000029",
+   "revision": 3,
+   "asset": "I_IEG-VKL1",
+   "leg": "INTVKL",
+   "status": "Inactive",
+   "normal_mw": 1456.0,
+   "available_mw": 728.0,
+   "start": "2026-01-20T04:00:00Z",
+   "end": "2026-01-20T16:00:00Z",
+   "profile": [
+    [
+     "2026-01-20T04:00:00Z",
+     "2026-01-20T04:30:00Z",
+     0.0
+    ],
+    [
+     "2026-01-20T04:30:00Z",
+     "2026-01-20T15:30:00Z",
+     728.0
+    ],
+    [
+     "2026-01-20T15:30:00Z",
+     "2026-01-20T16:00:00Z",
+     0.0
+    ]
+   ],
+   "type": "Planned",
+   "cause": "Reactive maintenance\n(Pole 1)\n",
+   "published": "2026-01-20T16:30:52Z"
+  },
+  {
+   "mrid": "VLL202602221023G-ELXP-RMT-00000030",
+   "revision": 5,
+   "asset": "I_IEG-VKL1",
+   "leg": "INTVKL",
+   "status": "Inactive",
+   "normal_mw": 1456.0,
+   "available_mw": 0.0,
+   "start": "2026-02-22T10:23:00Z",
+   "end": "2026-02-22T16:58:00Z",
+   "profile": [
+    [
+     "2026-02-22T10:23:00Z",
+     "2026-02-22T16:30:00Z",
+     728.0
+    ],
+    [
+     "2026-02-22T16:30:00Z",
+     "2026-02-22T16:58:00Z",
+     0.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Sub module fault",
+   "published": "2026-02-22T17:03:57Z"
+  },
+  {
+   "mrid": "VLL202605180300G-ELXP-RMT-00000022",
+   "revision": 3,
+   "asset": "I_IEG-VKL1",
+   "leg": "INTVKL",
+   "status": "Inactive",
+   "normal_mw": 1456.0,
+   "available_mw": 0.0,
+   "start": "2026-05-18T03:00:00Z",
+   "end": "2026-05-31T13:30:00Z",
+   "profile": [],
+   "type": "Planned",
+   "cause": "Annual Planned Maintenance",
+   "published": "2026-05-31T13:34:50Z"
+  }
+ ]
+}

@@ -14,8 +14,9 @@ from engine.reliability import _MIX_COLUMNS
 
 
 def extract_frame(fuelhh_row: dict, embedded_row: dict, ns: NameplateSeries,
-                  caps: dict[str, int], price: float | None) -> dict:
-    """One settled half-hour -> one frame (national basis). See module docstring."""
+                  caps: dict[str, int], price: float | None, avail=None) -> dict:
+    """One settled half-hour -> one frame (national basis). See module docstring. With `avail`
+    (engine.remit.Availability) the import share divides by the capacity declared available."""
     mix = {c: (fuelhh_row.get(c) or 0) for c in _MIX_COLUMNS}
     embedded = {
         "solar_mw": embedded_row.get("embedded_solar_mw") or 0,
@@ -25,7 +26,8 @@ def extract_frame(fuelhh_row: dict, embedded_row: dict, ns: NameplateSeries,
     v = compute_verdict(mix, embedded)
     demand = v["national_demand_mw"]
     net = v["net_import_mw"]
-    active_cap = import_cost.active_capacity_mw(fuelhh_row, caps)
+    active_cap = (import_cost.available_capacity_mw(fuelhh_row, caps, avail) if avail is not None
+                  else import_cost.active_capacity_mw(fuelhh_row, caps))
     wcf = capacity.wind_cf(fuelhh_row, embedded_row, ns)
     scf = capacity.solar_cf(embedded_row)
     pct = lambda x, d: round(x / d * 100, 1) if d else 0.0
@@ -49,7 +51,7 @@ def _price_index(price_rows: list[dict]) -> dict[tuple[str, int], float]:
 
 def extract_series(date_from: str, date_to: str, *, fuelhh_rows: list[dict],
                    embedded_rows: list[dict], price_rows: list[dict],
-                   ns: NameplateSeries, caps: dict[str, int]) -> list[dict]:
+                   ns: NameplateSeries, caps: dict[str, int], avail=None) -> list[dict]:
     """Frames for every half-hour in BOTH FUELHH and embedded within [date_from, date_to]."""
     emb_by_key = {(r["settlement_date"], int(r["settlement_period"])): r for r in embedded_rows}
     prices = _price_index(price_rows)
@@ -62,6 +64,6 @@ def extract_series(date_from: str, date_to: str, *, fuelhh_rows: list[dict],
         emb = emb_by_key.get(k)
         if emb is None:
             continue
-        out.append(extract_frame(fh, emb, ns, caps, prices.get(k)))
+        out.append(extract_frame(fh, emb, ns, caps, prices.get(k), avail=avail))
     out.sort(key=lambda f: f["t"])
     return out

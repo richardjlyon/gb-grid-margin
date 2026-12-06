@@ -461,3 +461,58 @@ def test_guard_power_payload_raises_on_nonpositive_capacity():
     p["capacity_mw"] = 0
     with pytest.raises(GuardError):
         ic.guard_power_payload(p)
+
+
+# ── available capacity (REMIT outage notices, aios-harness#319) ───────────────────
+
+class _HalfOut:
+    """IFA declared at 1000 MW from 22 Jun 12:00; every other cable full."""
+    def leg_mw(self, leg, t, rated):
+        return min(rated, 1000) if leg == "INTFR" and t >= "2026-06-22T12:00:00Z" else rated
+
+
+def test_available_capacity_reads_the_half_hour_midpoint():
+    row = {"period_start_utc": "2026-06-22T11:30:00Z", "INTFR": 900, "INTNED": 500}
+    # Midpoint 11:45 is before the outage: full 2000 + 1000.
+    assert ic.available_capacity_mw(row, _CAPS, _HalfOut()) == 3000
+    row["period_start_utc"] = "2026-06-22T12:00:00Z"
+    assert ic.available_capacity_mw(row, _CAPS, _HalfOut()) == 2000   # IFA 1000 + BritNed 1000
+
+
+def test_import_cf_divides_by_available_capacity():
+    fh = [{"settlement_date": "2026-06-22", "settlement_period": 25,
+           "period_start_utc": "2026-06-22T12:00:00Z", "INTFR": 1000, "INTNED": 500}]
+    days = ic.import_cf_carpet_days(fh, _CAPS, avail=_HalfOut())
+    assert days[0]["cf"][24] == 0.75          # 1500 / (1000 + 1000), not 1500 / 3000
+
+
+_ASSETS = {"INTFR": "I_IEG-FRAN1", "INTNED": "I_IBG-BRTN1", "INTVKL": "I_IEG-VKL1"}
+
+
+def test_power_payload_divides_by_available_and_carries_the_live_inputs():
+    fh = [{"settlement_date": "2026-06-22", "settlement_period": 25,
+           "period_start_utc": "2026-06-22T12:00:00Z", "INTFR": 1000, "INTNED": 500}]
+    p = ic.build_power_payload(fh, _CAPS, 4400, "2026-06-23T00:00:00Z",
+                               avail=_HalfOut(), assets=_ASSETS)
+    assert p["days"][0]["cf"][24] == 0.75
+    # What the browser needs to read REMIT itself: each cable's rating and its REMIT asset.
+    assert p["links"]["INTFR"] == {"capacity_mw": 2000, "remit_asset": "I_IEG-FRAN1"}
+    # Fallback for the dial if the live REMIT read fails: available capacity when the file was built.
+    assert p["available_mw"] == {"at": "2026-06-23T00:00:00Z", "mw": 1000 + 1000 + 1400}
+
+
+def test_guard_power_payload_checks_available_capacity():
+    from engine.guards import GuardError
+    fh = [{"settlement_date": "2026-06-22", "settlement_period": 25,
+           "period_start_utc": "2026-06-22T12:00:00Z", "INTFR": 1000, "INTNED": 500}]
+    p = ic.build_power_payload(fh, _CAPS, 4400, "t2026-06-23T00:00:00Z"[1:],
+                               avail=_HalfOut(), assets=_ASSETS)
+    ic.guard_power_payload(p)
+    for bad in (0, 4401):          # nothing available, or more than the whole fleet
+        p["available_mw"]["mw"] = bad
+        with pytest.raises(GuardError):
+            ic.guard_power_payload(p)
+    p["available_mw"]["mw"] = 3400
+    p["links"]["INTFR"]["remit_asset"] = None   # the live dial could not read this cable
+    with pytest.raises(GuardError):
+        ic.guard_power_payload(p)

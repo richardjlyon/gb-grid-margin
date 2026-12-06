@@ -6,15 +6,76 @@
   "total_capacity_mw": 10300,
   "basis_note": "GB operational interconnector import capacity (not de-rated). Keys are the Elexon FUELHH INT* leg codes. The active capacity for any half-hour is the sum of the capacities of the legs that REPORT that half-hour: the settled FUELHH store blanks a leg before its link was commissioned, so this denominator tracks the fleet exactly as it grew (e.g. Greenlink appearing mid-2025) without needing exact commissioning dates. Net import as a share of this is the import capacity factor, the sibling of the wind/solar capacity factor (output / DUKES nameplate).",
   "links": {
-    "INTFR":   { "name": "IFA",            "country": "France",       "capacity_mw": 2000, "commissioned": 1986 },
-    "INTIFA2": { "name": "IFA2",           "country": "France",       "capacity_mw": 1000, "commissioned": 2021 },
-    "INTELEC": { "name": "ElecLink",       "country": "France",       "capacity_mw": 1000, "commissioned": 2022 },
-    "INTNED":  { "name": "BritNed",        "country": "Netherlands",  "capacity_mw": 1000, "commissioned": 2011 },
-    "INTNEM":  { "name": "Nemo Link",      "country": "Belgium",      "capacity_mw": 1000, "commissioned": 2019 },
-    "INTNSL":  { "name": "North Sea Link", "country": "Norway",       "capacity_mw": 1400, "commissioned": 2021 },
-    "INTVKL":  { "name": "Viking Link",    "country": "Denmark",      "capacity_mw": 1400, "commissioned": 2023 },
-    "INTEW":   { "name": "East-West",      "country": "Ireland",      "capacity_mw": 500,  "commissioned": 2012 },
-    "INTGRNL": { "name": "Greenlink",      "country": "Ireland",      "capacity_mw": 500,  "commissioned": 2025 },
-    "INTIRL":  { "name": "Moyle",          "country": "Ireland (NI)", "capacity_mw": 500,  "commissioned": 2001 }
-  }
+    "INTFR": {
+      "name": "IFA",
+      "country": "France",
+      "capacity_mw": 2000,
+      "commissioned": 1986,
+      "remit_asset": "I_IEG-FRAN1"
+    },
+    "INTIFA2": {
+      "name": "IFA2",
+      "country": "France",
+      "capacity_mw": 1000,
+      "commissioned": 2021,
+      "remit_asset": "I_IEG-IFA2"
+    },
+    "INTELEC": {
+      "name": "ElecLink",
+      "country": "France",
+      "capacity_mw": 1000,
+      "commissioned": 2022,
+      "remit_asset": "I_IEG-ELEC1"
+    },
+    "INTNED": {
+      "name": "BritNed",
+      "country": "Netherlands",
+      "capacity_mw": 1000,
+      "commissioned": 2011,
+      "remit_asset": "I_IBG-BRTN1"
+    },
+    "INTNEM": {
+      "name": "Nemo Link",
+      "country": "Belgium",
+      "capacity_mw": 1000,
+      "commissioned": 2019,
+      "remit_asset": "I_ING-NEMO1"
+    },
+    "INTNSL": {
+      "name": "North Sea Link",
+      "country": "Norway",
+      "capacity_mw": 1400,
+      "commissioned": 2021,
+      "remit_asset": "I_IEG-NSL1"
+    },
+    "INTVKL": {
+      "name": "Viking Link",
+      "country": "Denmark",
+      "capacity_mw": 1400,
+      "commissioned": 2023,
+      "remit_asset": "I_IEG-VKL1"
+    },
+    "INTEW": {
+      "name": "East-West",
+      "country": "Ireland",
+      "capacity_mw": 500,
+      "commissioned": 2012,
+      "remit_asset": "I_IEG-EWIC1"
+    },
+    "INTGRNL": {
+      "name": "Greenlink",
+      "country": "Ireland",
+      "capacity_mw": 500,
+      "commissioned": 2025,
+      "remit_asset": "I_IEG-GRN1"
+    },
+    "INTIRL": {
+      "name": "Moyle",
+      "country": "Ireland (NI)",
+      "capacity_mw": 500,
+      "commissioned": 2001,
+      "remit_asset": "I_IEG-MOYL1"
+    }
+  },
+  "remit_note": "remit_asset is the Elexon REMIT asset id for the cable's import direction into GB (I_IEG-*, or I_IBG-/I_ING- for BritNed and Nemo), checked against Elexon's BM unit reference and a year of REMIT notices on 6 Dec 2026. Outage notices on these assets give the capacity actually available each half-hour (engine/remit.py)."
 }

@@ -47,6 +47,8 @@ _DUKES_62 = {"name": "DUKES 2025, Table 6.2 (UK nameplate, end-2024)",
              "url": "https://www.gov.uk/government/statistical-data-sets/dukes-renewable-sources-of-energy-chapter-6"}
 _DESNZ_INTERCONNECTORS = {"name": "DESNZ GB interconnector capacity",
                           "url": "https://www.gov.uk/government/publications/next-steps-for-electricity-interconnection-in-great-britain/next-steps-for-electricity-interconnection-in-great-britain-accessible-webpage"}
+_ELEXON_REMIT = {"name": "Elexon REMIT (interconnector outage notices)",
+                 "url": "https://data.elexon.co.uk/bmrs/api/v1/remit/list/by-event"}
 _ELEXON_B1610 = {"name": "Elexon B1610 (settlement meter data, per unit)",
                  "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/B1610"}
 _ELEXON_PN = {"name": "Elexon PN (physical notifications, per unit)",
@@ -183,12 +185,16 @@ REGISTRY: dict[str, dict] = {
         "section": "imports",
         "cadence": "settled",
         "method_anchor": "import-cost",
-        "feeds": [_ELEXON_FUELINST, _ELEXON_FUELHH, _DESNZ_INTERCONNECTORS],
-        "basis": ("Net imports as a share of GB interconnector capacity per half-hour = "
-                  "max(net interconnector inflow, 0) ÷ the capacity of the legs reporting that "
-                  "half-hour. The live needle is the same net-import figure as the verdict gauge; "
+        "feeds": [_ELEXON_FUELINST, _ELEXON_FUELHH, _DESNZ_INTERCONNECTORS, _ELEXON_REMIT],
+        "basis": ("Net imports as a share of the GB interconnector capacity available per half-hour = "
+                  "max(net interconnector inflow, 0) ÷ the capacity available on the legs reporting "
+                  "that half-hour: each cable's rated capacity, less what its operator's REMIT outage "
+                  "notices declare out of service. The live needle is the same net-import figure as "
+                  "the verdict gauge, over the capacity the live REMIT notices declare available now; "
                   "export half-hours floor to zero."),
-        "caveats": [],
+        "caveats": ["The denominator is the capacity the operators declare available in their REMIT "
+                    "notices, not a measured limit: a cable can run below its declared figure for "
+                    "market reasons, or briefly above it."],
     },
     "import-cost": {
         "label": "Imports — £ cost (import detail page)",
@@ -239,12 +245,13 @@ REGISTRY: dict[str, dict] = {
         "section": "warnings",
         "cadence": "live",
         "method_anchor": "conditions",
-        "feeds": [_ELEXON_FUELINST, _NESO_EMBEDDED_FORECAST, _DESNZ_INTERCONNECTORS, _DUKES_62],
+        "feeds": [_ELEXON_FUELINST, _NESO_EMBEDDED_FORECAST, _DESNZ_INTERCONNECTORS, _ELEXON_REMIT,
+                  _DUKES_62],
         "basis": ("Each computed lamp goes amber when the live reading leaves the usual half — the "
                   "P25–P75 box of that panel's own rolling-year distribution — on the concerning side: "
                   "UNRELIABLE when firm share of demand < P25, WIND LULL when wind capacity factor "
-                  "(wind ÷ DUKES nameplate) < P25, HEAVY IMPORTS when net imports ÷ interconnector "
-                  "capacity > P75. Each active lamp shows the reading most telling for its condition: "
+                  "(wind ÷ DUKES nameplate) < P25, HEAVY IMPORTS when net imports ÷ available "
+                  "interconnector capacity > P75. Each active lamp shows the reading most telling for its condition: "
                   "WIND LULL the live wind capacity factor itself (the same wind ÷ nameplate it trips "
                   "on); UNRELIABLE the weather-and-imports share of demand; HEAVY IMPORTS the net-import "
                   "share of supply. The threshold is the box-plot beside the panel."),

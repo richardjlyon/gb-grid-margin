@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import csv
 import glob
+from datetime import datetime, timedelta
 from pathlib import Path
 
 import pytest
@@ -264,25 +265,54 @@ def _interconnector_caps() -> dict[str, int]:
     return {code: link["capacity_mw"] for code, link in table["links"].items()}
 
 
-def _independent_import_cf() -> dict[tuple[str, str], float]:
-    """Recompute import CF per (date, SP) from raw FUELHH: max(net,0) / active capacity.
+def _independent_available(leg: str, mid: datetime, rated: int, notices: list[dict]) -> float:
+    """Available MW for one cable at one instant from the raw REMIT store, written afresh: the lowest
+    of the rated capacity and every non-dismissed notice covering the instant (its profile step if it
+    has one, else its headline available figure). The store already keeps one revision per notice."""
+    def ts(s):
+        return datetime.fromisoformat(s.replace("Z", "+00:00"))
+    best = float(rated)
+    for n in notices:
+        if n["leg"] != leg or n["status"] == "Dismissed":
+            continue
+        cap = None
+        hit = [p[2] for p in n["profile"] if ts(p[0]) <= mid < ts(p[1])]
+        if hit:
+            cap = hit[0]
+        elif ts(n["start"]) <= mid and (n["end"] is None or mid < ts(n["end"])):
+            cap = n["available_mw"]
+        if isinstance(cap, (int, float)) and cap >= 0:
+            best = min(best, cap)
+    return best
 
-    Active capacity = Σ capacities of INT legs with a non-blank value that half-hour. Shares NO code
-    with engine.import_cost.
+
+def _independent_import_cf(first_date: str) -> dict[tuple[str, str], float]:
+    """Recompute import CF per (date, SP) from raw FUELHH + the raw REMIT store, from first_date on:
+    max(net,0) / Σ available capacity of the INT legs reporting that half-hour, read at the
+    half-hour's midpoint. Shares NO code with engine.import_cost or engine.remit.
     """
+    import json
     caps = _interconnector_caps()
+    notices = json.loads((HIST / "remit_interconnectors.json").read_text())["notices"]
+    by_leg: dict[str, list[dict]] = {}
+    for n in notices:
+        by_leg.setdefault(n["leg"], []).append(n)
     cells: dict[tuple[str, str], float] = {}
     for path in sorted(glob.glob(FUELHH_GLOB)):
+        if Path(path).stem.split("_")[1] < first_date[:4]:
+            continue
         with open(path, newline="") as f:
             reader = csv.DictReader(f)
             int_cols = [c for c in (reader.fieldnames or [])
                         if c.upper().startswith("INT") and c not in ("INDO", "ITSDO")]
             for row in reader:
                 sp = int(row["settlement_period"])
-                if not (1 <= sp <= 48):
+                if not (1 <= sp <= 48) or row["settlement_date"] < first_date:
                     continue
-                active = sum(caps[c] for c in int_cols
-                            if c in caps and row.get(c) not in (None, ""))
+                mid = (datetime.fromisoformat(row["period_start_utc"].replace("Z", "+00:00"))
+                       + timedelta(minutes=15))
+                active = sum(_independent_available(c, mid, caps[c], by_leg.get(c, []))
+                             for c in int_cols if c in caps and row.get(c) not in (None, ""))
                 if active <= 0:
                     continue
                 net = sum(float(row[c]) if row.get(c) not in (None, "") else 0.0 for c in int_cols)
@@ -291,10 +321,8 @@ def _independent_import_cf() -> dict[tuple[str, str], float]:
 
 
 def _power_payload() -> dict:
-    from engine import history, import_cost
-    caps = _interconnector_caps()
-    total = sum(caps.values())
-    return import_cost.build_power_payload(history.read_store(), caps, total, "test")
+    from engine import derived, history
+    return derived.import_power_payload(history.read_store(), "2026-12-06T00:00:00Z")
 
 
 def test_interconnector_table_sums_to_published_total():
@@ -304,9 +332,11 @@ def test_interconnector_table_sums_to_published_total():
 
 
 def test_import_cf_cells_match_independent_recompute():
-    """Published import-CF cells must exactly match an independent recompute for sample SPs."""
-    indep = _independent_import_cf()
+    """Published import-CF cells must exactly match an independent recompute (available capacity
+    from the raw REMIT store) for sample SPs. Samples the whole year, including the November IFA
+    outage, not only the first days."""
     payload = _power_payload()
+    indep = _independent_import_cf(payload["days"][0]["date"])
     checked = 0
     for day in payload["days"]:
         for sp_idx, published in enumerate(day["cf"]):
@@ -318,6 +348,21 @@ def test_import_cf_cells_match_independent_recompute():
                 f"{key}: published={published} != independent={indep[key]}"
             )
             checked += 1
-            if checked >= 2000:
-                return
     assert checked > 0, "no import-CF cells checked"
+
+
+def test_import_cf_mid_november_2026_divides_by_ifas_declared_1000_mw():
+    """13-22 Nov 2026: IFA ran flat near 1000 MW while its REMIT profile declared 1000 MW available,
+    so the heatmap must not count IFA's full 2000 MW. A known half-hour checked by hand: 18 Nov SP 30
+    (14:30 UTC), all ten cables reporting."""
+    payload = _power_payload()
+    day = next((d for d in payload["days"] if d["date"] == "2026-11-18"), None)
+    if day is None:
+        pytest.skip("18 Nov 2026 outside the rolling year")
+    indep = _independent_import_cf("2026-11-18")
+    assert day["cf"][29] == indep[("2026-11-18", "30")]
+    full = sum(_interconnector_caps().values())
+    row = next(r for r in csv.DictReader(open(HIST / "fuelhh_2026.csv"))
+               if r["settlement_date"] == "2026-11-18" and r["settlement_period"] == "30")
+    net = sum(float(row[c]) for c in _interconnector_caps())
+    assert day["cf"][29] > round(net / full, 4)   # larger than the old full-capacity figure

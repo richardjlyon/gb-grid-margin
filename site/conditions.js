@@ -29,7 +29,8 @@ export function firmMajorityLamp(firmPct, p25) {
   return { state: firmPct < p25 ? 'active' : 'nominal', firmPct };
 }
 
-// Heavy imports: lights when live net imports as a share of interconnector capacity — the SAME figure
+// Heavy imports: lights when live net imports as a share of the interconnector capacity AVAILABLE now
+// (rated capacity less REMIT outage notices, site/interconnect.js) — the SAME figure
 // the Entry-03 dial points to — exceed the P75 of that panel's box-plot (above the usual half: the
 // cables are working harder than they do in a typical hour). `importPct` is signed: an export hour is
 // negative and so never trips, and the value is carried through so the status line can read "X% export".

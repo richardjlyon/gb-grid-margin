@@ -51,6 +51,30 @@ _BASIS_SHARES = (
 
 # --- loading ----------------------------------------------------------------
 
+def _import_power(rows: list[dict], generated: str):
+    """(import_power payload, REMIT Availability). Guards that the REMIT store covers every settled
+    date the payload and the post-mortem windows divide over; raises GuardError if not."""
+    from engine import remit, scenarios as _scenarios
+    interconnectors = json.loads(INTERCONNECTORS_PATH.read_text())
+    links = interconnectors["links"]
+    caps = {code: link["capacity_mw"] for code, link in links.items()}
+    store = remit.read_store()
+    avail = remit.availability(store)
+    payload = import_cost.build_power_payload(
+        rows, caps, interconnectors["total_capacity_mw"], generated, avail=avail,
+        assets={code: link["remit_asset"] for code, link in links.items()})
+    if payload is None:
+        return None, avail
+    first = min([payload["range"]["from"], *(s["window"]["from"] for s in _scenarios.load_scenarios())])
+    remit.guard_store(store, first, payload["range"]["to"])
+    return payload, avail
+
+
+def import_power_payload(rows: list[dict], generated: str) -> dict | None:
+    """The homepage import-power payload exactly as the build writes it (for the gate tests)."""
+    return _import_power(rows, generated)[0]
+
+
 def load_nameplate_series(path: Path = NAMEPLATE_SERIES_PATH) -> NameplateSeries:
     return NameplateSeries.model_validate_json(Path(path).read_text())
 
@@ -283,13 +307,15 @@ def build(out_dir: Path = SITE_DATA, site: Path = Path("site")) -> int:
             print(f"import rate build failed (GuardError): {e}", file=sys.stderr); return 1
         reliability_files.append(("import_rate", ir_payload))
 
-    # Homepage import-power carpet: net imports as a share of interconnector capacity (the §02 sibling).
-    # Capacities (per DESNZ) come from data/interconnectors.json; the per-half-hour denominator is the
-    # capacity of the legs reporting that half-hour, so it tracks the fleet as it grew.
+    # Homepage import-power carpet: net imports as a share of the interconnector capacity AVAILABLE
+    # each half-hour (rated capacity, DESNZ, data/interconnectors.json, less what the operators'
+    # REMIT outage notices declare out; aios-harness#319). The REMIT store must cover the window.
     interconnectors = json.loads(INTERCONNECTORS_PATH.read_text())
     caps = {code: link["capacity_mw"] for code, link in interconnectors["links"].items()}
-    ip_payload = import_cost.build_power_payload(
-        rows, caps, interconnectors["total_capacity_mw"], generated)
+    try:
+        ip_payload, avail = _import_power(rows, generated)
+    except GuardError as e:
+        print(f"import power build failed (GuardError): {e}", file=sys.stderr); return 1
     if ip_payload is None:
         print("no interconnector half-hours — skipping import_power.json", file=sys.stderr)
     else:
@@ -314,7 +340,7 @@ def build(out_dir: Path = SITE_DATA, site: Path = Path("site")) -> int:
     from engine import scenarios as _scenarios
     try:
         scenario_named = _scenarios.build_all(rows, embedded_rows, price_rows, ns, caps, generated,
-                                               site=site)
+                                               site=site, avail=avail)
     except GuardError as e:
         print(f"scenario build failed (GuardError): {e}", file=sys.stderr); return 1
     reliability_files.extend(scenario_named)

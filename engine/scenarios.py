@@ -40,11 +40,11 @@ def validate_scenario(s: dict) -> None:
 
 
 def resolve_payload(scenario: dict, *, fuelhh_rows, embedded_rows, price_rows,
-                    ns, caps, generated_utc: str) -> dict:
+                    ns, caps, generated_utc: str, avail=None) -> dict:
     w = scenario["window"]
     frames = snapshot.extract_series(w["from"], w["to"], fuelhh_rows=fuelhh_rows,
                                      embedded_rows=embedded_rows, price_rows=price_rows,
-                                     ns=ns, caps=caps)
+                                     ns=ns, caps=caps, avail=avail)
     sp_to_index = {f["sp"]: i for i, f in enumerate(frames)}
     markers = [{"index": sp_to_index[c["period"]], "label": c["label"]}
                for c in scenario["commentary"]
@@ -179,7 +179,7 @@ def generate_pages(payloads: list[dict], site: Path = Path("site")) -> list[Path
 
 
 def build_all(fuelhh_rows, embedded_rows, price_rows, ns, caps, generated_utc,
-              site: Path = Path("site")) -> list[tuple[str, dict]]:
+              site: Path = Path("site"), avail=None) -> list[tuple[str, dict]]:
     covered_dates = {r["settlement_date"] for r in embedded_rows}
     payloads, named = [], []
     for s in load_scenarios():
@@ -189,7 +189,8 @@ def build_all(fuelhh_rows, embedded_rows, price_rows, ns, caps, generated_utc,
                   file=sys.stderr)
             continue
         p = resolve_payload(s, fuelhh_rows=fuelhh_rows, embedded_rows=embedded_rows,
-                            price_rows=price_rows, ns=ns, caps=caps, generated_utc=generated_utc)
+                            price_rows=price_rows, ns=ns, caps=caps, generated_utc=generated_utc,
+                            avail=avail)
         guard_payload(p)
         payloads.append(p)
         named.append((f"scenario_{s['slug']}", p))

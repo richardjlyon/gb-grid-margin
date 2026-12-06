@@ -4,7 +4,7 @@
   "category": "import-squeeze",
   "event_date": "2026-06-24",
   "basis": "national",
-  "generated_utc": "2026-12-06T05:00:34.526179+00:00",
+  "generated_utc": "2026-12-06T13:21:53.316735+00:00",
   "hero": {
     "kicker": "24 June 2026",
     "dek": "The day a windless Britain leaned on its neighbours \u2014 until they pulled the plug.",
@@ -302,7 +302,7 @@
       "wind_mw": 3720,
       "solar_cf_pct": 13.3,
       "solar_mw": 3162,
-      "import_cf_pct": 24.7,
+      "import_cf_pct": 28.2,
       "import_share_pct": 8.1,
       "net_import_mw": 2548,
       "price_gbp_mwh": 70.0
@@ -319,7 +319,7 @@
       "wind_mw": 3480,
       "solar_cf_pct": 18.4,
       "solar_mw": 4374,
-      "import_cf_pct": 27.1,
+      "import_cf_pct": 31.4,
       "import_share_pct": 8.6,
       "net_import_mw": 2796,
       "price_gbp_mwh": 81.33
@@ -336,7 +336,7 @@
       "wind_mw": 3192,
       "solar_cf_pct": 24.0,
       "solar_mw": 5710,
-      "import_cf_pct": 45.7,
+      "import_cf_pct": 53.0,
       "import_share_pct": 13.7,
       "net_import_mw": 4702,
       "price_gbp_mwh": 89.36
@@ -353,7 +353,7 @@
       "wind_mw": 3091,
       "solar_cf_pct": 30.0,
       "solar_mw": 7135,
-      "import_cf_pct": 47.3,
+      "import_cf_pct": 54.0,
       "import_share_pct": 13.8,
       "net_import_mw": 4868,
       "price_gbp_mwh": 81.33
@@ -370,7 +370,7 @@
       "wind_mw": 2948,
       "solar_cf_pct": 36.5,
       "solar_mw": 8676,
-      "import_cf_pct": 51.1,
+      "import_cf_pct": 57.4,
       "import_share_pct": 14.3,
       "net_import_mw": 5260,
       "price_gbp_mwh": 91.10290374463891
@@ -387,7 +387,7 @@
       "wind_mw": 3082,
       "solar_cf_pct": 42.5,
       "solar_mw": 10105,
-      "import_cf_pct": 51.5,
+      "import_cf_pct": 57.0,
       "import_share_pct": 14.2,
       "net_import_mw": 5304,
       "price_gbp_mwh": 81.33
@@ -404,7 +404,7 @@
       "wind_mw": 3270,
       "solar_cf_pct": 47.9,
       "solar_mw": 11387,
-      "import_cf_pct": 65.3,
+      "import_cf_pct": 72.3,
       "import_share_pct": 17.6,
       "net_import_mw": 6722,
       "price_gbp_mwh": 78.0
@@ -421,7 +421,7 @@
       "wind_mw": 3238,
       "solar_cf_pct": 52.5,
       "solar_mw": 12487,
-      "import_cf_pct": 65.9,
+      "import_cf_pct": 72.9,
       "import_share_pct": 17.6,
       "net_import_mw": 6784,
       "price_gbp_mwh": 77.0
@@ -438,7 +438,7 @@
       "wind_mw": 3222,
       "solar_cf_pct": 56.6,
       "solar_mw": 13451,
-      "import_cf_pct": 66.9,
+      "import_cf_pct": 74.1,
       "import_share_pct": 17.3,
       "net_import_mw": 6894,
       "price_gbp_mwh": 78.0
@@ -455,7 +455,7 @@
       "wind_mw": 3127,
       "solar_cf_pct": 59.7,
       "solar_mw": 14200,
-      "import_cf_pct": 67.0,
+      "import_cf_pct": 74.2,
       "import_share_pct": 17.2,
       "net_import_mw": 6900,
       "price_gbp_mwh": 77.0
@@ -472,7 +472,7 @@
       "wind_mw": 3054,
       "solar_cf_pct": 61.8,
       "solar_mw": 14690,
-      "import_cf_pct": 61.8,
+      "import_cf_pct": 68.5,
       "import_share_pct": 15.9,
       "net_import_mw": 6368,
       "price_gbp_mwh": 107.0
@@ -489,7 +489,7 @@
       "wind_mw": 3078,
       "solar_cf_pct": 63.0,
       "solar_mw": 14985,
-      "import_cf_pct": 61.5,
+      "import_cf_pct": 68.1,
       "import_share_pct": 15.5,
       "net_import_mw": 6332,
       "price_gbp_mwh": 79.1
@@ -506,7 +506,7 @@
       "wind_mw": 3177,
       "solar_cf_pct": 63.0,
       "solar_mw": 14984,
-      "import_cf_pct": 54.0,
+      "import_cf_pct": 59.8,
       "import_share_pct": 13.7,
       "net_import_mw": 5566,
       "price_gbp_mwh": 69.9896
@@ -523,7 +523,7 @@
       "wind_mw": 3273,
       "solar_cf_pct": 62.0,
       "solar_mw": 14754,
-      "import_cf_pct": 53.5,
+      "import_cf_pct": 59.2,
       "import_share_pct": 13.6,
       "net_import_mw": 5506,
       "price_gbp_mwh": 65.45025641025642
@@ -540,7 +540,7 @@
       "wind_mw": 3246,
       "solar_cf_pct": 60.3,
       "solar_mw": 14336,
-      "import_cf_pct": 44.5,
+      "import_cf_pct": 49.3,
       "import_share_pct": 11.7,
       "net_import_mw": 4582,
       "price_gbp_mwh": 72.0
@@ -557,7 +557,7 @@
       "wind_mw": 3097,
       "solar_cf_pct": 57.6,
       "solar_mw": 13699,
-      "import_cf_pct": 43.6,
+      "import_cf_pct": 48.3,
       "import_share_pct": 11.6,
       "net_import_mw": 4492,
       "price_gbp_mwh": 74.13
@@ -574,7 +574,7 @@
       "wind_mw": 3222,
       "solar_cf_pct": 54.1,
       "solar_mw": 12869,
-      "import_cf_pct": 27.5,
+      "import_cf_pct": 30.4,
       "import_share_pct": 7.4,
       "net_import_mw": 2828,
       "price_gbp_mwh": 101.45
@@ -591,7 +591,7 @@
       "wind_mw": 3746,
       "solar_cf_pct": 49.5,
       "solar_mw": 11770,
-      "import_cf_pct": 26.4,
+      "import_cf_pct": 29.2,
       "import_share_pct": 7.1,
       "net_import_mw": 2720,
       "price_gbp_mwh": 84.8
@@ -608,7 +608,7 @@
       "wind_mw": 3945,
       "solar_cf_pct": 44.5,
       "solar_mw": 10581,
-      "import_cf_pct": 21.8,
+      "import_cf_pct": 24.2,
       "import_share_pct": 6.1,
       "net_import_mw": 2250,
       "price_gbp_mwh": 1.0
@@ -625,7 +625,7 @@
       "wind_mw": 4092,
       "solar_cf_pct": 38.8,
       "solar_mw": 9237,
-      "import_cf_pct": 21.6,
+      "import_cf_pct": 24.0,
       "import_share_pct": 6.0,
       "net_import_mw": 2228,
       "price_gbp_mwh": 10.0
@@ -642,7 +642,7 @@
       "wind_mw": 4024,
       "solar_cf_pct": 32.6,
       "solar_mw": 7749,
-      "import_cf_pct": 27.7,
+      "import_cf_pct": 31.0,
       "import_share_pct": 7.8,
       "net_import_mw": 2852,
       "price_gbp_mwh": 81.5
@@ -659,7 +659,7 @@
       "wind_mw": 4056,
       "solar_cf_pct": 26.6,
       "solar_mw": 6320,
-      "import_cf_pct": 30.1,
+      "import_cf_pct": 34.3,
       "import_share_pct": 8.7,
       "net_import_mw": 3098,
       "price_gbp_mwh": 81.55
@@ -676,7 +676,7 @@
       "wind_mw": 4059,
       "solar_cf_pct": 20.8,
       "solar_mw": 4937,
-      "import_cf_pct": 16.6,
+      "import_cf_pct": 19.0,
       "import_share_pct": 4.9,
       "net_import_mw": 1710,
       "price_gbp_mwh": 101.07
@@ -693,7 +693,7 @@
       "wind_mw": 3943,
       "solar_cf_pct": 15.3,
       "solar_mw": 3637,
-      "import_cf_pct": 18.0,
+      "import_cf_pct": 22.5,
       "import_share_pct": 5.4,
       "net_import_mw": 1858,
       "price_gbp_mwh": 317.0
@@ -710,7 +710,7 @@
       "wind_mw": 3923,
       "solar_cf_pct": 10.7,
       "solar_mw": 2550,
-      "import_cf_pct": 25.2,
+      "import_cf_pct": 31.4,
       "import_share_pct": 7.5,
       "net_import_mw": 2600,
       "price_gbp_mwh": 129.45530365930233
@@ -727,7 +727,7 @@
       "wind_mw": 4018,
       "solar_cf_pct": 7.0,
       "solar_mw": 1655,
-      "import_cf_pct": 26.6,
+      "import_cf_pct": 33.1,
       "import_share_pct": 8.2,
       "net_import_mw": 2740,
       "price_gbp_mwh": 132.32
@@ -744,7 +744,7 @@
       "wind_mw": 4017,
       "solar_cf_pct": 3.6,
       "solar_mw": 867,
-      "import_cf_pct": 30.0,
+      "import_cf_pct": 37.4,
       "import_share_pct": 9.4,
       "net_import_mw": 3090,
       "price_gbp_mwh": 125.0
@@ -761,7 +761,7 @@
       "wind_mw": 3894,
       "solar_cf_pct": 1.3,
       "solar_mw": 304,
-      "import_cf_pct": 30.4,
+      "import_cf_pct": 34.9,
       "import_share_pct": 9.8,
       "net_import_mw": 3134,
       "price_gbp_mwh": 121.56
@@ -778,7 +778,7 @@
       "wind_mw": 3391,
       "solar_cf_pct": 0.1,
       "solar_mw": 32,
-      "import_cf_pct": 36.0,
+      "import_cf_pct": 41.3,
       "import_share_pct": 11.6,
       "net_import_mw": 3706,
       "price_gbp_mwh": 111.0
@@ -795,7 +795,7 @@
       "wind_mw": 3208,
       "solar_cf_pct": 0.0,
       "solar_mw": 0,
-      "import_cf_pct": 35.6,
+      "import_cf_pct": 40.8,
       "import_share_pct": 11.7,
       "net_import_mw": 3662,
       "price_gbp_mwh": 104.5
@@ -812,7 +812,7 @@
       "wind_mw": 3388,
       "solar_cf_pct": 0.0,
       "solar_mw": 0,
-      "import_cf_pct": 36.8,
+      "import_cf_pct": 41.7,
       "import_share_pct": 12.6,
       "net_import_mw": 3790,
       "price_gbp_mwh": 253.65
@@ -829,7 +829,7 @@
       "wind_mw": 3453,
       "solar_cf_pct": 0.0,
       "solar_mw": 0,
-      "import_cf_pct": 34.9,
+      "import_cf_pct": 38.9,
       "import_share_pct": 11.8,
       "net_import_mw": 3592,
       "price_gbp_mwh": 101.07
@@ -846,7 +846,7 @@
       "wind_mw": 3187,
       "solar_cf_pct": 0.0,
       "solar_mw": 0,
-      "import_cf_pct": 6.3,
+      "import_cf_pct": 7.0,
       "import_share_pct": 2.3,
       "net_import_mw": 654,
       "price_gbp_mwh": 169.86
@@ -863,7 +863,7 @@
       "wind_mw": 2982,
       "solar_cf_pct": 0.0,
       "solar_mw": 0,
-      "import_cf_pct": 1.3,
+      "import_cf_pct": 1.5,
       "import_share_pct": 0.5,
       "net_import_mw": 136,
       "price_gbp_mwh": 163.89

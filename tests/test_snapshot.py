@@ -49,3 +49,14 @@ def test_series_real_anchors_8jan2025():
     assert by_sp[31]["price_gbp_mwh"] == 2900.0
     assert by_sp[37]["net_import_mw"] == 6014
     assert frames == sorted(frames, key=lambda f: f["t"])
+
+
+class _IfaHalf:
+    def leg_mw(self, leg, t, rated):
+        return 1000 if leg == "INTFR" else rated
+
+
+def test_frame_import_cf_divides_by_available_capacity():
+    # IFA declared at 1000 MW: available 1000 + 1000 = 2000; net 1500 -> 75.0%, not 50.0%.
+    f = snapshot.extract_frame(FUELHH, EMB, NS, CAPS, price=77.0, avail=_IfaHalf())
+    assert f["import_cf_pct"] == 75.0

@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-06T05:00:34.526179+00:00",
+  "generated_utc": "2026-12-06T13:21:53.316735+00:00",
   "units": {
     "verdict": {
       "label": "Reliability gauge (live)",
@@ -189,10 +189,16 @@
         {
           "name": "DESNZ GB interconnector capacity",
           "url": "https://www.gov.uk/government/publications/next-steps-for-electricity-interconnection-in-great-britain/next-steps-for-electricity-interconnection-in-great-britain-accessible-webpage"
+        },
+        {
+          "name": "Elexon REMIT (interconnector outage notices)",
+          "url": "https://data.elexon.co.uk/bmrs/api/v1/remit/list/by-event"
         }
       ],
-      "basis": "Net imports as a share of GB interconnector capacity per half-hour = max(net interconnector inflow, 0) \u00f7 the capacity of the legs reporting that half-hour. The live needle is the same net-import figure as the verdict gauge; export half-hours floor to zero.",
-      "caveats": []
+      "basis": "Net imports as a share of the GB interconnector capacity available per half-hour = max(net interconnector inflow, 0) \u00f7 the capacity available on the legs reporting that half-hour: each cable's rated capacity, less what its operator's REMIT outage notices declare out of service. The live needle is the same net-import figure as the verdict gauge, over the capacity the live REMIT notices declare available now; export half-hours floor to zero.",
+      "caveats": [
+        "The denominator is the capacity the operators declare available in their REMIT notices, not a measured limit: a cable can run below its declared figure for market reasons, or briefly above it."
+      ]
     },
     "import-cost": {
       "label": "Imports \u2014 \u00a3 cost (import detail page)",
@@ -269,11 +275,15 @@
           "url": "https://www.gov.uk/government/publications/next-steps-for-electricity-interconnection-in-great-britain/next-steps-for-electricity-interconnection-in-great-britain-accessible-webpage"
         },
         {
+          "name": "Elexon REMIT (interconnector outage notices)",
+          "url": "https://data.elexon.co.uk/bmrs/api/v1/remit/list/by-event"
+        },
+        {
           "name": "DUKES 2025, Table 6.2 (UK nameplate, end-2024)",
           "url": "https://www.gov.uk/government/statistical-data-sets/dukes-renewable-sources-of-energy-chapter-6"
         }
       ],
-      "basis": "Each computed lamp goes amber when the live reading leaves the usual half \u2014 the P25\u2013P75 box of that panel's own rolling-year distribution \u2014 on the concerning side: UNRELIABLE when firm share of demand < P25, WIND LULL when wind capacity factor (wind \u00f7 DUKES nameplate) < P25, HEAVY IMPORTS when net imports \u00f7 interconnector capacity > P75. Each active lamp shows the reading most telling for its condition: WIND LULL the live wind capacity factor itself (the same wind \u00f7 nameplate it trips on); UNRELIABLE the weather-and-imports share of demand; HEAVY IMPORTS the net-import share of supply. The threshold is the box-plot beside the panel.",
+      "basis": "Each computed lamp goes amber when the live reading leaves the usual half \u2014 the P25\u2013P75 box of that panel's own rolling-year distribution \u2014 on the concerning side: UNRELIABLE when firm share of demand < P25, WIND LULL when wind capacity factor (wind \u00f7 DUKES nameplate) < P25, HEAVY IMPORTS when net imports \u00f7 available interconnector capacity > P75. Each active lamp shows the reading most telling for its condition: WIND LULL the live wind capacity factor itself (the same wind \u00f7 nameplate it trips on); UNRELIABLE the weather-and-imports share of demand; HEAVY IMPORTS the net-import share of supply. The threshold is the box-plot beside the panel.",
       "caveats": [
         "The amber lamps are this site's own reading of live conditions, not an official statement of system state. Only the red SCARCITY NOTICE carries an authoritative NESO source."
       ]

@@ -72,6 +72,17 @@ jobs:
 
       # Scottish wind (scotland.html): per-unit B1610 + PN for Scottish wind units, last 4 months
       # re-fetched so later settlement runs replace earlier ones. Best-effort: on failure keep last-good.
+      # Interconnector outage notices (aios-harness#319): the import gauges divide by the capacity
+      # the operators declare available. Best-effort like the other stores; if the store falls behind
+      # the settled data, the derived build's coverage guard fails the run loudly.
+      - name: Append + validate REMIT interconnector notices (best-effort, revert on failure)
+        run: |
+          uv run python -m engine.remit append || true
+          if ! uv run python -m engine.remit validate; then
+            echo "::warning::REMIT store invalid — reverting to last-good; derived guard decides"
+            git checkout -- data/history/remit_interconnectors.json
+          fi
+
       - name: Update Scottish wind store (best-effort, revert on failure)
         run: |
           if ! uv run python -m engine.scotland_wind update; then

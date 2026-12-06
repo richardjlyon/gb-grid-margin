@@ -11,7 +11,7 @@ from __future__ import annotations
 
 import math
 from collections import defaultdict
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 
 _ONE_DAY = timedelta(days=1)
 
@@ -187,10 +187,26 @@ def active_capacity_mw(row: dict, caps: dict) -> float:
     return sum(cap for code, cap in caps.items() if row.get(code) not in (None, ""))
 
 
+def _midpoint(period_start_utc: str) -> str:
+    t = datetime.fromisoformat(period_start_utc.replace("Z", "+00:00")) + timedelta(minutes=15)
+    return t.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def available_capacity_mw(row: dict, caps: dict, avail) -> float:
+    """Interconnector capacity AVAILABLE in this half-hour = Σ over the reporting legs of the capacity
+    the operators declared available (Elexon REMIT outage notices, engine.remit), read at the
+    half-hour's midpoint. A leg with no notice counts at its rated capacity. `avail` is an
+    engine.remit.Availability (anything with leg_mw(leg, t, rated))."""
+    t = _midpoint(row["period_start_utc"])
+    return sum(avail.leg_mw(code, t, cap) for code, cap in caps.items()
+               if row.get(code) not in (None, ""))
+
+
 def import_cf_carpet_days(
     fuelhh_rows: list[dict],
     caps: dict,
     span_days: int = 365,
+    avail=None,
 ) -> list[dict]:
     """Per-day SP1..SP48 import capacity-factor grid, date-sorted, rolling last span_days.
 
@@ -206,7 +222,8 @@ def import_cf_carpet_days(
         sp = fh["settlement_period"]
         if not (1 <= sp <= PERIODS):
             continue
-        cap = active_capacity_mw(fh, caps)
+        cap = (available_capacity_mw(fh, caps, avail) if avail is not None
+               else active_capacity_mw(fh, caps))
         row = by_day.setdefault(fh["settlement_date"], [None] * PERIODS)
         if cap <= 0:
             continue   # no interconnector reporting -> leave None
@@ -504,13 +521,15 @@ def guard_rate_payload(payload: dict) -> None:
 # ── power payload (homepage capacity-factor sibling) + guard ─────────────────────
 
 _POWER_BASIS = (
-    "Net imports as a share of GB interconnector capacity per half-hour = max(net interconnector "
-    "inflow, 0) ÷ the capacity of the interconnector legs reporting that half-hour. The sibling of "
-    "the wind/solar capacity factor (output ÷ nameplate). Export half-hours floor to 0; the active "
-    "capacity tracks the fleet as it grew (a leg is blank in settled FUELHH before commissioning). "
-    "Last 365 settled days. Capacities: DESNZ interconnector statistics (see data/interconnectors.json)."
+    "Net imports as a share of the GB interconnector capacity available per half-hour = max(net "
+    "interconnector inflow, 0) ÷ the capacity available on the interconnector legs reporting that "
+    "half-hour. Each leg counts at its rated capacity (DESNZ interconnector statistics, see "
+    "data/interconnectors.json) less what its operator's Elexon REMIT outage notices declare out of "
+    "service at the half-hour's midpoint. Export half-hours floor to 0; a leg is blank in settled "
+    "FUELHH before commissioning, so the fleet grows as it did. Last 365 settled days."
 )
-_POWER_SOURCE = "Elexon FUELHH net interconnector flow ÷ DESNZ GB interconnector capacity"
+_POWER_SOURCE = ("Elexon FUELHH net interconnector flow ÷ GB interconnector capacity available "
+                 "(DESNZ rated capacity less Elexon REMIT outage notices)")
 
 
 def build_power_payload(
@@ -519,6 +538,8 @@ def build_power_payload(
     total_capacity_mw: int,
     generated_utc: str,
     span_days: int = 365,
+    avail=None,
+    assets: dict | None = None,
 ) -> dict | None:
     """Homepage import-power payload: rolling-year hour×date capacity-factor carpet + dial nameplate.
 
@@ -526,9 +547,20 @@ def build_power_payload(
     the MW ring nameplate), the carpet by the per-half-hour active capacity. Returns None when no
     half-hours have any interconnector reporting.
     """
-    days = import_cf_carpet_days(fuelhh_rows, caps, span_days)
+    days = import_cf_carpet_days(fuelhh_rows, caps, span_days, avail=avail)
     if not days:
         return None
+    extra = {}
+    if avail is not None:
+        # The browser reads REMIT live for the dial (site/app.js); it needs each cable's rating and
+        # REMIT asset. `available_mw` is the fallback if that live read fails.
+        extra = {
+            "links": {c: {"capacity_mw": cap, "remit_asset": (assets or {}).get(c)}
+                      for c, cap in caps.items()},
+            "available_mw": {"at": generated_utc,
+                             "mw": round(sum(avail.leg_mw(c, generated_utc, cap)
+                                             for c, cap in caps.items()))},
+        }
     return {
         "basis": _POWER_BASIS,
         "source": _POWER_SOURCE,
@@ -538,6 +570,7 @@ def build_power_payload(
         "capacity_mw": total_capacity_mw,
         "sat": 1.0,
         "distribution": cf_distribution(days),
+        **extra,
         "days": days,
     }
 
@@ -551,6 +584,13 @@ def guard_power_payload(payload: dict) -> None:
     """
     require(payload["capacity_mw"] > 0,
             f"guard_power_payload: capacity_mw {payload['capacity_mw']} is not positive")
+    if "available_mw" in payload:
+        av = payload["available_mw"]["mw"]
+        require(0 < av <= payload["capacity_mw"],
+                f"guard_power_payload: available_mw {av} outside (0, {payload['capacity_mw']}]")
+        for code, link in payload["links"].items():
+            require(link.get("remit_asset"),
+                    f"guard_power_payload: link {code} has no REMIT asset (the live dial needs it)")
     for d in payload["days"]:
         require(len(d["cf"]) == PERIODS,
                 f"guard_power_payload: day {d['date']} has {len(d['cf'])} periods, expected {PERIODS}")
