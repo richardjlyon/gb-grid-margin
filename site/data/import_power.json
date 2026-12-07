@@ -1,21 +1,21 @@
 {
   "basis": "Net imports as a share of the GB interconnector capacity available per half-hour = max(net interconnector inflow, 0) \u00f7 the capacity available on the interconnector legs reporting that half-hour. Each leg counts at its rated capacity (DESNZ interconnector statistics, see data/interconnectors.json) less what its operator's Elexon REMIT outage notices declare out of service at the half-hour's midpoint. Export half-hours floor to 0; a leg is blank in settled FUELHH before commissioning, so the fleet grows as it did. Last 365 settled days.",
   "source": "Elexon FUELHH net interconnector flow \u00f7 GB interconnector capacity available (DESNZ rated capacity less Elexon REMIT outage notices)",
-  "generated_utc": "2026-12-06T23:47:23.049460+00:00",
+  "generated_utc": "2026-12-07T05:26:03.707950+00:00",
   "window": "rolling_365d",
   "range": {
-    "from": "2025-12-01",
-    "to": "2026-12-01"
+    "from": "2025-12-02",
+    "to": "2026-12-02"
   },
   "capacity_mw": 10300,
   "sat": 1.0,
   "distribution": {
     "p10": 0.0,
     "p25": 6.3,
-    "p50": 34.1,
-    "p75": 60.6,
+    "p50": 34.0,
+    "p75": 60.5,
     "p90": 71.7,
-    "mean": 35.0
+    "mean": 34.9
   },
   "links": {
     "INTFR": {
@@ -60,63 +60,10 @@
     }
   },
   "available_mw": {
-    "at": "2026-12-06T23:47:23.049460+00:00",
+    "at": "2026-12-07T05:26:03.707950+00:00",
     "mw": 8289
   },
   "days": [
-    {
-      "date": "2025-12-01",
-      "cf": [
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.3039,
-        0.3384,
-        0.5888,
-        0.6084,
-        0.6988,
-        0.7018,
-        0.6941,
-        0.6933,
-        0.6594,
-        0.6527,
-        0.6022,
-        0.5978,
-        0.4701,
-        0.4652,
-        0.4505,
-        0.4526,
-        0.4919,
-        0.4961,
-        0.6149,
-        0.6176,
-        0.6161,
-        0.6168,
-        0.6735,
-        0.6764,
-        0.6907,
-        0.7208,
-        0.7493,
-        0.7807,
-        0.7757,
-        0.768,
-        0.6308,
-        0.5939
-      ]
-    },
     {
       "date": "2025-12-02",
       "cf": [
@@ -19460,6 +19407,59 @@
         0.1432,
         0.2182,
         0.2251
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "cf": [
+        0.3386,
+        0.346,
+        0.4163,
+        0.4295,
+        0.423,
+        0.4245,
+        0.4191,
+        0.4145,
+        0.2737,
+        0.2588,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.1108,
+        0.1183,
+        0.1975,
+        0.2013,
+        0.2494,
+        0.2532,
+        0.2915,
+        0.2974,
+        0.3217,
+        0.3269,
+        0.4061,
+        0.4067,
+        0.3208,
+        0.3141,
+        0.4115,
+        0.4178,
+        0.454,
+        0.4582,
+        0.3571,
+        0.3523,
+        0.3717,
+        0.3667,
+        0.3361,
+        0.3349,
+        0.2639,
+        0.2528,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
       ]
     }
   ]
