@@ -6,16 +6,16 @@
       "figure": "77%",
       "label": "of Britain's grid ran on firm power \u2014 gas, nuclear and biomass that answer on demand.",
       "kind": "live",
-      "version": "b3ff6e3798",
-      "png": "/share/live-balance.png?v=b3ff6e3798"
+      "version": "21411f1f25",
+      "png": "/share/live-balance.png?v=21411f1f25"
     },
     {
       "slug": "recent-lull",
       "figure": "3 days",
       "label": "the most recent wind lull \u2014 7\u20139 Nov 2026, when wind fell as low as 2.4% of capacity. Britain has had 47 such spells since 2016.",
       "kind": "settled",
-      "version": "9a860dd89a",
-      "png": "/share/recent-lull.png?v=9a860dd89a"
+      "version": "c9ac1e97a7",
+      "png": "/share/recent-lull.png?v=c9ac1e97a7"
     }
   ]
 }
