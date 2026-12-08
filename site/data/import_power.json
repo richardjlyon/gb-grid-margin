@@ -1,7 +1,7 @@
 {
   "basis": "Net imports as a share of the GB interconnector capacity available per half-hour = max(net interconnector inflow, 0) \u00f7 the capacity available on the interconnector legs reporting that half-hour. Each leg counts at its rated capacity (DESNZ interconnector statistics, see data/interconnectors.json) less what its operator's Elexon REMIT outage notices declare out of service at the half-hour's midpoint. Export half-hours floor to 0; a leg is blank in settled FUELHH before commissioning, so the fleet grows as it did. Last 365 settled days.",
   "source": "Elexon FUELHH net interconnector flow \u00f7 GB interconnector capacity available (DESNZ rated capacity less Elexon REMIT outage notices)",
-  "generated_utc": "2026-12-08T00:32:35.931460+00:00",
+  "generated_utc": "2026-12-08T05:59:54.090932+00:00",
   "window": "rolling_365d",
   "range": {
     "from": "2025-12-03",
@@ -60,8 +60,8 @@
     }
   },
   "available_mw": {
-    "at": "2026-12-08T00:32:35.931460+00:00",
-    "mw": 9050
+    "at": "2026-12-08T05:59:54.090932+00:00",
+    "mw": 8289
   },
   "days": [
     {
