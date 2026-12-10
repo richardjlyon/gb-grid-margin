@@ -2,7 +2,7 @@
  "source": "Elexon REMIT outage notices, https://data.elexon.co.uk/bmrs/api/v1/remit (import assets in data/interconnectors.json); latest revision of each notice",
  "coverage": {
   "from": "2025-01-01",
-  "to": "2026-12-16"
+  "to": "2026-12-17"
  },
  "notices": [
   {
@@ -6952,7 +6952,7 @@
   },
   {
    "mrid": "IFA202612041759G-ELXP-RMT-00000102",
-   "revision": 14,
+   "revision": 17,
    "asset": "I_IEG-FRAN1",
    "leg": "INTFR",
    "status": "Active",
@@ -6988,6 +6988,16 @@
     ],
     [
      "2026-12-09T15:23:00Z",
+     "2026-12-09T19:59:00Z",
+     1000.0
+    ],
+    [
+     "2026-12-09T19:59:00Z",
+     "2026-12-09T21:07:00Z",
+     500.0
+    ],
+    [
+     "2026-12-09T21:07:00Z",
      "2026-12-10T08:00:00Z",
      1000.0
     ],
@@ -7014,7 +7024,7 @@
    ],
    "type": "Unplanned",
    "cause": "Under Investigation",
-   "published": "2026-12-09T17:19:37Z"
+   "published": "2026-12-09T21:34:30Z"
   },
   {
    "mrid": "IFA202612140700G-ELXP-RMT-00000101",
