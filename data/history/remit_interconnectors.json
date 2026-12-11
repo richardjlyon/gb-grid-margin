@@ -6834,14 +6834,14 @@
   },
   {
    "mrid": "IFA202610240700G-ELXP-RMT-00000096",
-   "revision": 4,
+   "revision": 5,
    "asset": "I_IEG-FRAN1",
    "leg": "INTFR",
-   "status": "Active",
+   "status": "Inactive",
    "normal_mw": 2000.0,
-   "available_mw": 1500.0,
+   "available_mw": 1000.0,
    "start": "2026-10-24T07:00:00Z",
-   "end": "2026-12-11T20:00:00Z",
+   "end": "2026-12-11T15:07:00Z",
    "profile": [
     [
      "2026-10-24T07:00:00Z",
@@ -6855,13 +6855,13 @@
     ],
     [
      "2026-12-10T08:00:00Z",
-     "2026-12-11T20:00:00Z",
+     "2026-12-11T15:07:00Z",
      1000.0
     ]
    ],
    "type": "Planned",
    "cause": "Planned Construction Works",
-   "published": "2026-12-09T14:30:22Z"
+   "published": "2026-12-11T15:12:21Z"
   },
   {
    "mrid": "IFA202610260904G-ELXP-RMT-00000098",
@@ -6952,12 +6952,12 @@
   },
   {
    "mrid": "IFA202612041759G-ELXP-RMT-00000102",
-   "revision": 19,
+   "revision": 20,
    "asset": "I_IEG-FRAN1",
    "leg": "INTFR",
    "status": "Active",
    "normal_mw": 2000.0,
-   "available_mw": 500.0,
+   "available_mw": 1500.0,
    "start": "2026-12-04T17:59:00Z",
    "end": "2026-12-31T23:00:00Z",
    "profile": [
@@ -7003,11 +7003,11 @@
     ],
     [
      "2026-12-10T08:00:00Z",
-     "2026-12-11T20:00:00Z",
+     "2026-12-11T15:07:00Z",
      500.0
     ],
     [
-     "2026-12-11T20:00:00Z",
+     "2026-12-11T15:07:00Z",
      "2026-12-14T07:00:00Z",
      1500.0
     ],
@@ -7024,7 +7024,7 @@
    ],
    "type": "Unplanned",
    "cause": "Under Investigation",
-   "published": "2026-12-10T14:51:22Z"
+   "published": "2026-12-11T15:20:23Z"
   },
   {
    "mrid": "IFA202612140700G-ELXP-RMT-00000101",
