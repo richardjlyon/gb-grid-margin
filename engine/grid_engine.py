@@ -54,23 +54,21 @@ WIND = {"WIND"}
 # Interconnectors are INT*; pumped storage is PS — both handled specially below.
 
 # Build-time guard tolerances.
-# NESO EMBEDDED_SOLAR_FORECAST vs Sheffield PV_Live OUTTURN. These are a forecast and a
-# measurement, so their normal disagreement IS forecast error, not a feed fault: over the
-# full 2016-2026 store, above the floor, the median gap is 13.5% and p95 is 49%. A 10%
-# tolerance therefore policed the weather — it tripped 19 of the last 20 daily builds
-# (2026-08-21 .. 2026-09-29), each one silently staling site/data/latest.json until the
-# live dashboard passed the 12 h UNAVAILABLE cutoff and went dark on any feed hiccup.
-# The tripwire's actual job is a GROSS feed fault — zeroed, doubled or wrong-unit — each
-# of which is a ~100% error. 0.50 catches all three while tripping 0.46% of the midday
-# half-hours the build samples. Recalibrate with scripts/calibrate_solar_guard.py, never
-# by taste.
-SOLAR_CROSSCHECK_TOL = 0.50   # NESO forecast vs PV_Live outturn — gross-fault tripwire
-# Below this PV_Live reading the relative check does not bind: at dawn/dusk solar is a
-# few hundred MW on a ~22 GW fleet, where forecast-vs-outturn error routinely exceeds
-# 10% while the absolute gap is headline-irrelevant noise (2026-08-11: NESO 256 vs
-# PV_Live 217 = 18% = 39 MW). The tripwire targets a zeroed/doubled/wrong-unit feed,
-# which only distorts published figures once solar is material.
-SOLAR_CROSSCHECK_FLOOR_MW = 1000
+# NESO EMBEDDED_SOLAR_FORECAST vs Sheffield PV_Live OUTTURN: a forecast against a
+# measurement, so their normal disagreement IS forecast error, not a feed fault. The
+# tripwire's job is a GROSS feed fault (zeroed, doubled, frozen or wrong-unit), so it
+# trips only on a gap that is large both as a share of PV_Live and in megawatts.
+# The share alone polices the weather: on a dull winter day a 1,500 MW miss on a 25 GW
+# fleet is 100% of the reading (2026-12-07 and 2026-12-08 failed good builds that way).
+# Nor are the two always the same half-hour: NESO drops past rows on republish, so at
+# dusk its 15:30 met PV_Live's 15:00 (2026-12-11, 463 vs 1322; PV_Live's 15:30 was 447).
+# Measured on 16,525 half-hours of NESO forecasts as issued, Jan 2025 - Dec 2026: 0.17%
+# trip, 0.26% when one half-hour apart; the old rule (50% above a 1,000 MW floor) tripped
+# 2.6% and 9.5% of sunlit ones. Below 3,000 MW of sun a zeroed feed passes: that is the
+# size of an ordinary forecast miss, so no threshold can tell them apart.
+# Recalibrate with scripts/calibrate_solar_guard.py, never by taste.
+SOLAR_CROSSCHECK_TOL = 0.50
+SOLAR_CROSSCHECK_MIN_GAP_MW = 3000
 # Reconciliation is loose by design. INDO (national demand) is the right reference, NOT
 # ITSDO: ITSDO additionally counts interconnector exports, station load and PS pumping
 # as demand, so it diverged from this national-demand reconstruction by the export
@@ -249,9 +247,11 @@ def fetch_indo() -> tuple[int, str]:
     The startTime is needed because INDO lags real time by ~30-60 min: the reconciliation
     must compare it against a reconstruction for the SAME half-hour, not for "now".
     """
-    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    today = datetime.now(timezone.utc).date()
+    # From yesterday: for the first hour of a day Elexon has no demand for "today" yet
+    # (2026-11-18 and 2026-11-20 builds failed on that at ~00:10Z).
     url = (f"{BASE}/demand/outturn"
-           f"?settlementDateFrom={today}&settlementDateTo={today}")
+           f"?settlementDateFrom={today - timedelta(days=1)}&settlementDateTo={today}")
     payload = _get_json(url)
     assert isinstance(payload, dict), "demand/outturn did not return an object"
     rows = [DemandOutturnRow.model_validate(r) for r in payload["data"]]
@@ -338,12 +338,14 @@ def sanity_check(v: dict, pvlive_solar: float, neso_solar_at_pvlive: float | Non
     assert 0 <= v["wind_pct"] <= 100, f"wind_pct out of range: {v['wind_pct']}"
     assert v["gas_plus_imports_pct"] <= 100.0, "gas+imports over 100%"
 
-    # Cross-check: NESO embedded solar vs Sheffield PV_Live, both at PV_Live's timestamp.
-    if pvlive_solar >= SOLAR_CROSSCHECK_FLOOR_MW and neso_solar_at_pvlive is not None:
-        diff = abs(neso_solar_at_pvlive - pvlive_solar) / pvlive_solar
-        assert diff <= SOLAR_CROSSCHECK_TOL, (
+    # Cross-check: NESO embedded solar vs Sheffield PV_Live, at PV_Live's timestamp
+    # (or the next half-hour, when NESO has already dropped that row).
+    if neso_solar_at_pvlive is not None:
+        gap = abs(neso_solar_at_pvlive - pvlive_solar)
+        allowed = max(SOLAR_CROSSCHECK_TOL * pvlive_solar, SOLAR_CROSSCHECK_MIN_GAP_MW)
+        assert gap <= allowed, (
             f"solar cross-check failed: NESO {neso_solar_at_pvlive} vs "
-            f"PV_Live {pvlive_solar:.0f} ({diff:.1%} > {SOLAR_CROSSCHECK_TOL:.0%})")
+            f"PV_Live {pvlive_solar:.0f} (gap {gap:.0f} MW > {allowed:.0f} MW)")
 
     # Reconciliation: supply-side reconstruction vs Elexon INDO (national demand) +
     # embedded, all evaluated at the INDO period's midpoint. PARITY-LOCKED with

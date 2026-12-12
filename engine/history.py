@@ -20,6 +20,7 @@ from __future__ import annotations
 
 import csv
 import json
+import time
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -251,10 +252,16 @@ def daily_mwh(rows: list[dict], day: str, series: str) -> float:
 
 # --- Elexon fetch + backfill ------------------------------------------------
 
-def _get_json(url: str):
+def _get_json(url: str, tries: int = 3):
     req = urllib.request.Request(url, headers={"User-Agent": "grid-gauge/1.0"})
-    with urllib.request.urlopen(req, timeout=120) as r:
-        return json.load(r)
+    for i in range(tries):
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                return json.load(r)
+        except Exception:
+            if i == tries - 1:
+                raise
+            time.sleep(5 * (i + 1))
 
 
 def fetch_fuelhh(date_from: date, date_to: date) -> list[FuelHhRow]:

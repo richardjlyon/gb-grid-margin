@@ -279,3 +279,22 @@ class TestSpotCheck:
         rows = ([{**r, "WIND": 1000} for r in _day("2024-06-01", [1, 2])]
                 + [{**r, "WIND": 9999} for r in _day("2024-06-02", [1, 2])])
         assert daily_mwh(rows, "2024-06-01", "WIND") == (1000 + 1000) * 0.5
+
+
+def test_fuelhh_fetch_rides_out_a_read_timeout(monkeypatch):
+    """16 Nov 2026: one 120 s read timeout here failed two whole runs, live fallback included."""
+    import io
+    import time
+    from datetime import date
+    from engine import history
+
+    replies = [TimeoutError("The read operation timed out"), io.BytesIO(b"[]")]
+
+    def urlopen(*_, **__):
+        r = replies.pop(0)
+        if isinstance(r, Exception):
+            raise r
+        return r
+    monkeypatch.setattr(history.urllib.request, "urlopen", urlopen)
+    monkeypatch.setattr(time, "sleep", lambda s: None)
+    assert history.fetch_fuelhh(date(2026, 11, 15), date(2026, 11, 16)) == []

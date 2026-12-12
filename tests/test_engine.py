@@ -378,3 +378,55 @@ def test_get_json_retries_a_transient_transport_error(monkeypatch):
     with pytest.raises(OSError, match="connection reset"):
         g._get_json("https://example.invalid", retries=1)
     assert len(attempts) == 2, "retries=1 must mean two attempts total"
+
+
+# --- what real forecasts do -------------------------------------------------
+
+@pytest.mark.parametrize("neso_solar, pvlive_solar", [
+    (3016, 1542),   # 8 Dec 2026 12:32Z: dull midday, forecast twice the outturn
+    (2443, 1455),   # 7 Dec 2026 11:32Z: the same
+    (463, 1322),    # 11 Dec 2026 15:32Z: NESO's 15:30 against PV_Live's 15:00, at dusk
+])
+def test_sanity_check_passes_the_winter_readings_that_failed_good_builds(neso_solar, pvlive_solar):
+    v = _verdict()
+    sanity_check(v, pvlive_solar=pvlive_solar, neso_solar_at_pvlive=neso_solar,
+                 indo=17300, recon_demand_mw=v["national_demand_mw"], recon_embedded=EMBEDDED)
+
+
+def test_sanity_check_catches_a_large_solar_figure_in_the_dark():
+    """A frozen or wrong-unit feed must trip even when PV_Live reads nothing."""
+    v = _verdict()
+    with pytest.raises(AssertionError, match="cross-check"):
+        sanity_check(v, pvlive_solar=0, neso_solar_at_pvlive=9000, indo=17300,
+                     recon_demand_mw=v["national_demand_mw"], recon_embedded=EMBEDDED)
+
+
+def test_fetch_indo_just_after_midnight_uses_yesterdays_last_half_hour(monkeypatch):
+    """18 and 20 Nov 2026, ~00:10Z: asked only for today, Elexon has no demand yet and a good
+    build failed. The reply here honours the dates asked for, as Elexon's does."""
+    from datetime import datetime, timezone
+    from urllib.parse import parse_qs, urlparse
+    from engine import grid_engine as g
+
+    class JustAfterMidnight(datetime):
+        @classmethod
+        def now(cls, tz=None):
+            return datetime(2026, 11, 20, 0, 4, tzinfo=timezone.utc)
+
+    published = [
+        {"settlementDate": "2026-11-19", "startTime": "2026-11-19T22:30:00Z", "initialDemandOutturn": 27100, "settlementPeriod": 1,
+         "publishTime": "2026-11-20T00:02:00Z", "initialTransmissionSystemDemandOutturn": 27100},
+        {"settlementDate": "2026-11-19", "startTime": "2026-11-19T23:00:00Z", "initialDemandOutturn": 26400, "settlementPeriod": 1,
+         "publishTime": "2026-11-20T00:02:00Z", "initialTransmissionSystemDemandOutturn": 26400},
+        {"settlementDate": "2026-11-20", "startTime": "2026-11-20T00:00:00Z", "initialDemandOutturn": None, "settlementPeriod": 1,
+         "publishTime": "2026-11-20T00:02:00Z", "initialTransmissionSystemDemandOutturn": None},
+    ]
+
+    def elexon(url, **_):
+        q = parse_qs(urlparse(url).query)
+        a, z = q["settlementDateFrom"][0], q["settlementDateTo"][0]
+        return {"data": [r for r in published if a <= r["settlementDate"] <= z]}
+
+    monkeypatch.setattr(g, "datetime", JustAfterMidnight)
+    monkeypatch.setattr(g, "_get_json", elexon)
+    assert g.fetch_indo() == (26400, "2026-11-19T23:00:00Z")

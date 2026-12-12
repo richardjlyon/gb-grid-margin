@@ -113,3 +113,16 @@ def test_scotland_page_states_its_limits_and_names_no_party():
     lowered = text.lower()
     for banned in ("reform", "massey", "snp", "labour", "conservative"):
         assert banned not in lowered, banned
+
+
+def test_metered_asks_elexon_by_settlement_date(monkeypatch):
+    """Elexon renamed B1610/stream's date fields in Nov 2026 (from/to now answer 400 "Either the
+    Settlement Date fields or the Publish Date fields must be set"), which froze this store at 5 Nov."""
+    from datetime import date
+    from urllib.parse import parse_qs, urlparse
+    asked = []
+    monkeypatch.setattr(sw, "_get", lambda url: asked.append(url) or [])
+    sw._metered((date(2026, 11, 1), date(2026, 12, 1)), ["T_TORN-1", "T_TORN-2"])
+    q = parse_qs(urlparse(asked[0]).query)
+    assert q == {"settlementDateFrom": ["2026-11-01T00:00Z"], "settlementDateTo": ["2026-12-01T00:00Z"],
+                 "bmUnit": ["T_TORN-1", "T_TORN-2"]}

@@ -35,6 +35,22 @@ def patched(monkeypatch):
     monkeypatch.setattr(grid_engine, "fetch_indo", lambda: (INDO, INDO_START))
 
 
+@pytest.fixture
+def clock(monkeypatch):
+    """Sleeping moves this clock instead of waiting; .now is seconds since the build began."""
+    class Clock:
+        now = 0.0
+
+        def monotonic(self):
+            return self.now
+
+        def sleep(self, s):
+            self.now += s
+    c = Clock()
+    monkeypatch.setattr(build_site, "time", c)
+    return c
+
+
 def test_build_writes_payload_with_full_provenance(patched, tmp_path):
     target = tmp_path / "latest.json"
     assert build_site.build(target) == 0
@@ -69,9 +85,49 @@ def test_failed_build_leaves_fallback_byte_identical(patched, monkeypatch, tmp_p
     assert target.read_text() == seed                       # os.replace never ran
 
 
-def test_failed_build_leaves_no_temp_file(patched, monkeypatch, tmp_path):
+def test_failed_build_leaves_no_temp_file(patched, clock, monkeypatch, tmp_path):
     target = tmp_path / "latest.json"
     monkeypatch.setattr(grid_engine, "fetch_indo",
                         lambda: (_ for _ in ()).throw(RuntimeError("feed down")))
     assert build_site.build(target) == 1
     assert list(tmp_path.glob(".latest-*.tmp")) == []
+
+
+# --- waiting out a feed gap --------------------------------------------------
+#
+# 12 Dec 2026: NESO timed out twice at 11:32Z and answered with no records at 15:47Z, and
+# each time the build gave up within seconds. Two such runs in a row darkened the site.
+
+@pytest.mark.parametrize("feed", ["fetch_fuelinst", "fetch_embedded_rows",
+                                  "fetch_pvlive_solar", "fetch_indo"])
+def test_build_waits_out_a_feed_that_is_down_for_three_minutes(patched, clock, monkeypatch, tmp_path, feed):
+    good = getattr(grid_engine, feed)
+
+    def down_then_up():
+        if clock.now < 180:
+            raise TimeoutError("The read operation timed out")
+        return good()
+    monkeypatch.setattr(grid_engine, feed, down_then_up)
+    target = tmp_path / "latest.json"
+    assert build_site.build(target) == 0
+    assert json.loads(target.read_text())["verdict"]["snapshot"] == SNAP
+
+
+def test_build_waits_out_an_empty_fuelinst_reply(patched, clock, monkeypatch, tmp_path):
+    """3 Dec 2026 14:14Z: Elexon answered 200 with no records."""
+    good = grid_engine.fetch_fuelinst
+    monkeypatch.setattr(grid_engine, "fetch_fuelinst", lambda: good() if clock.now >= 180 else [])
+    assert build_site.build(tmp_path / "latest.json") == 0
+
+
+def test_build_gives_up_on_a_feed_that_stays_down(patched, clock, monkeypatch, tmp_path):
+    """An outage must still fail the run, loudly and in bounded time, with the good file kept."""
+    target = tmp_path / "latest.json"
+    target.write_text("SENTINEL")
+
+    def down():
+        raise TimeoutError("The read operation timed out")
+    monkeypatch.setattr(grid_engine, "fetch_embedded_rows", down)
+    assert build_site.build(target) == 1
+    assert target.read_text() == "SENTINEL"
+    assert 180 < clock.now <= 600

@@ -19,7 +19,9 @@ fetch it directly, exactly as it does Elexon.
 
 **Cross-check.** The published NESO solar figure is asserted at build time against
 **Sheffield Solar PV_Live** (`api.solar.sheffield.ac.uk`, national GSP id 0) — the independent
-GB outturn series — and the build fails if they disagree by more than 10%. PV_Live sends no CORS
+GB outturn series — and the build fails if they disagree by more than 50% and by more than 3,000 MW
+(recalibrated 2026-12-12 on NESO's archived forecasts, `scripts/calibrate_solar_guard.py`; a share
+alone failed good builds on dull winter days). PV_Live sends no CORS
 header, so it can only ever be the server-side auditor, never the live figure. This way the one
 headline-moving estimate is policed by an independent source without being load-bearing in the
 browser.
@@ -360,7 +362,7 @@ predicates (not bare `assert`s, so `python -O` cannot strip them).
 
 **Where they run.**
 - *Live verdict* (`engine.grid_engine.sanity_check`, pre-dating this module): demand > 0, share
-  ranges, the PV_Live solar cross-check (±50%, `SOLAR_CROSSCHECK_TOL`) and the INDO reconcile (±33% since 2026-11-09).
+  ranges, the PV_Live solar cross-check (±50% and 3,000 MW, `SOLAR_CROSSCHECK_TOL`, `SOLAR_CROSSCHECK_MIN_GAP_MW`) and the INDO reconcile (±33% since 2026-11-09).
 - *Derived figures* (`engine.derived.guard_outputs`, new): before `derived.build` writes
   `site/data/*.json` it asserts the stripe's daily CF range and date order/uniqueness, the failure
   counters' nesting (`below_5 ≤ below_10 ≤ observed`), each year's transmission shares summing to

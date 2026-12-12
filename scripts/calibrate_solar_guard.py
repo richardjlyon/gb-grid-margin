@@ -1,89 +1,74 @@
-"""Measure the real NESO-embedded-forecast vs PV_Live-outturn divergence.
+"""Measure how often the live solar cross-check would trip on good data.
 
-The build guard asserts these two agree within 10%. But NESO's
-EMBEDDED_SOLAR_FORECAST is a *forecast* and PV_Live is a *measured outturn*, so
-the guard is policing forecast error, not feed integrity. This measures the
-actual half-hourly divergence over a long window so any new tolerance is set
-from the distribution rather than picked.
+The guard compares NESO's embedded solar FORECAST, as it stood at build time, with
+PV_Live's measured outturn. So this pairs NESO's archived forecasts (the last one issued
+within about an hour of each half-hour) with PV_Live. The settled embedded store is no
+substitute: it is a retrospective estimate and agrees with PV_Live far better than the
+forecast the build actually sees.
 
-Only half-hours above the guard's own floor (1000 MW) count, since below that
-the guard is skipped. The window comes from the embedded store's own extent,
-because that store lags the live feed by ~3 weeks.
+Both feeds label a half-hour by its END (NESO 18:30 is settlement period 37, 18:00-18:30).
+
+    uv run python -m scripts.calibrate_solar_guard
 """
 from __future__ import annotations
 
-import statistics
-from datetime import date
+import json
+import urllib.parse
+import urllib.request
+from datetime import datetime, timedelta
 
-from engine import embedded_history as eh
 from engine import grid_engine as ge
 
-FLOOR = ge.SOLAR_CROSSCHECK_FLOOR_MW
-
-store = eh.read_store()
-store_days = sorted({str(r["settlement_date"]) for r in store})
-START = date.fromisoformat(store_days[0])
-END = date.fromisoformat(store_days[-1])
-print(f"embedded store: {len(store)} half-hours, {START} .. {END}")
-print(f"floor {FLOOR} MW, current tolerance {ge.SOLAR_CROSSCHECK_TOL:.0%}\n")
-
-pv_by_time: dict[str, float] = {}
-# Fetch in yearly slices: one long request times out.
-cur = START
-while cur <= END:
-    stop = min(date(cur.year, 12, 31), END)
-    series = eh.fetch_pvlive(cur, stop)
-    for t, v in series.rows():
-        pv_by_time[str(t)[:16].replace(" ", "T")] = v
-    cur = date(stop.year + 1, 1, 1)
-print(f"PV_Live half-hours fetched: {len(pv_by_time)}")
-
-diffs: list[float] = []
-signed: list[float] = []
-midday: list[float] = []
-for r in store:
-    key = str(r["period_start_utc"])[:16]
-    pvv = pv_by_time.get(key)
-    if pvv is None or pvv < FLOOR:
-        continue
-    neso = float(r["embedded_solar_mw"])
-    d = abs(neso - pvv) / pvv * 100
-    diffs.append(d)
-    signed.append((neso - pvv) / pvv * 100)
-    if 10 <= int(key[11:13]) < 13:
-        midday.append(d)
-
-print(f"paired half-hours above floor: {len(diffs)}")
-if not diffs:
-    raise SystemExit("no overlap — cannot calibrate")
-
-diffs.sort()
+ARCHIVES = {2025: "fc13df13-2dad-4a1c-b9e3-4569efba4955",
+            2026: "31861619-0b86-47ba-bac2-d008a760af54"}
+HALF_HOUR = timedelta(minutes=30)
 
 
-def pct(p: float) -> float:
-    return diffs[min(len(diffs) - 1, int(len(diffs) * p / 100))]
+def _get(url: str) -> dict:
+    with urllib.request.urlopen(url, timeout=180) as r:
+        return json.load(r)
 
 
-print("\nabsolute divergence |NESO-PVLive|/PVLive, percent:")
-print(f"  mean   {statistics.mean(diffs):6.1f}")
-print(f"  median {pct(50):6.1f}")
-for p in (75, 90, 95, 99, 99.5):
-    print(f"  p{p:<5} {pct(p):6.1f}")
-print(f"  max    {diffs[-1]:6.1f}")
-print(f"\nsigned mean (bias): {statistics.mean(signed):+.1f}%")
+def forecasts() -> dict[datetime, int]:
+    """Half-hour end (UTC) -> solar MW in the latest forecast issued around that time."""
+    best: dict[datetime, tuple[str, int]] = {}
+    for year, rid in ARCHIVES.items():
+        for m in range(1, 13):
+            a, z = f"{year}-{m:02d}-01", f"{year + m // 12}-{m % 12 + 1:02d}-01"
+            # monthly: NESO's SQL endpoint caps a reply at 32,000 rows
+            sql = (f'SELECT "DATE_GMT" AS d, "TIME_GMT"::text AS t, "EMBEDDED_SOLAR_FORECAST" AS mw, '
+                   f'"Forecast_Datetime" AS issued FROM "{rid}" '
+                   f"WHERE \"DATE_GMT\" >= '{a}' AND \"DATE_GMT\" < '{z}' "
+                   f'AND "EMBEDDED_SOLAR_FORECAST" > 0 '
+                   f'AND ("DATE_GMT" + "TIME_GMT"::time) - "Forecast_Datetime"::timestamp '
+                   f"BETWEEN interval '-35 minutes' AND interval '65 minutes'")
+            url = f"{ge.NESO}/datastore_search_sql?sql={urllib.parse.quote(sql)}"
+            for r in _get(url)["result"]["records"]:
+                k = datetime.fromisoformat(f"{r['d'][:10]}T{r['t'][:5]}")
+                if k not in best or r["issued"] > best[k][0]:
+                    best[k] = (r["issued"], r["mw"])
+    return {k: mw for k, (_, mw) in best.items()}
 
-print("\nshare of half-hours that would TRIP a given tolerance:")
-for tol in (10, 15, 20, 25, 30, 40, 50, 60):
-    trip = sum(1 for d in diffs if d > tol) / len(diffs) * 100
-    print(f"  tol {tol:3d}%  ->  {trip:6.2f}% of half-hours trip")
 
-# The guard fires on ONE half-hour (the build's snapshot), so a build's daily
-# failure chance is the trip rate in the window the cron actually lands in.
-if midday:
-    midday.sort()
-    print("\nrestricted to 10:00-13:00 UTC (where the daily cron lands):")
-    print(f"  n={len(midday)}  median {midday[len(midday)//2]:.1f}  "
-          f"p95 {midday[int(len(midday)*0.95)]:.1f}  max {midday[-1]:.1f}")
-    for tol in (10, 20, 25, 30, 40, 50):
-        trip = sum(1 for d in midday if d > tol) / len(midday) * 100
-        print(f"  tol {tol:3d}%  ->  {trip:6.2f}% of midday half-hours trip")
+def outturn() -> dict[datetime, float]:
+    """Half-hour end (UTC) -> PV_Live national MW."""
+    out: dict[datetime, float] = {}
+    for year in ARCHIVES:                         # one long request times out
+        body = _get(f"{ge.PVLIVE}/gsp/0?start={year}-01-01T00:00:00&end={year}-12-31T23:59:59")
+        out.update({datetime.fromisoformat(t[:16]): mw for _, t, mw in body["data"] if mw is not None})
+    return out
+
+
+def main() -> None:
+    neso, pv = forecasts(), outturn()
+    for offset, label in ((0, "same half-hour"), (-1, "PV_Live one half-hour behind")):
+        pairs = [(mw, pv[k + offset * HALF_HOUR]) for k, mw in neso.items() if k + offset * HALF_HOUR in pv]
+        print(f"\n{label}: {len(pairs)} half-hours")
+        for floor in (1000, 1500, 2000, 2500, 3000, 3500, 4000):
+            trips = sum(1 for n, p in pairs if abs(n - p) > max(ge.SOLAR_CROSSCHECK_TOL * p, floor))
+            mark = "  <- in force" if floor == ge.SOLAR_CROSSCHECK_MIN_GAP_MW else ""
+            print(f"  gap > 50% and > {floor} MW: {trips:4d} trip ({trips / len(pairs):.2%}){mark}")
+
+
+if __name__ == "__main__":
+    main()

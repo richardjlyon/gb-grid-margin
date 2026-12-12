@@ -17,6 +17,7 @@ import json
 import os
 import sys
 import tempfile
+import time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
@@ -234,6 +235,33 @@ def _payload(verdict: dict, snapshot: str, embedded: dict, pvlive: dict,
     }
 
 
+# How long the build waits for each live feed. Unlike the browser (NESO_RETRIES in
+# site/live.js, a reader is waiting) nobody is watching this job, and giving up costs the
+# site its fallback for hours: NESO timed out and came back empty for longer than the old
+# 2 s retry on 2026-12-12, and two such runs in a row darkened the dashboard.
+FEED_PATIENCE_S = 300
+FEED_RETRY_S = 20
+
+
+def _wait_for(name: str, fetch):
+    """fetch(), tried again every FEED_RETRY_S until it answers or FEED_PATIENCE_S has passed."""
+    give_up = time.monotonic() + FEED_PATIENCE_S
+    while True:
+        try:
+            return fetch()
+        except Exception as e:  # noqa: BLE001 — any transport, empty-reply or parse fault
+            if time.monotonic() >= give_up:
+                raise
+            print(f"{name} not answering ({type(e).__name__}: {e}); trying again in {FEED_RETRY_S} s",
+                  file=sys.stderr)
+            time.sleep(FEED_RETRY_S)
+
+
+def _fuelinst() -> tuple:
+    records = grid_engine.fetch_fuelinst()
+    return records, *grid_engine.latest_snapshot(records)   # raises on an empty reply
+
+
 def build(target: Path = LATEST_JSON) -> int:
     """Fetch live feeds, compute + guard the verdict, write latest.json atomically.
 
@@ -241,12 +269,11 @@ def build(target: Path = LATEST_JSON) -> int:
     error, returns non-zero, and leaves the existing target byte-identical.
     """
     try:
-        records = grid_engine.fetch_fuelinst()
-        snapshot, mix = grid_engine.latest_snapshot(records)
-        embedded_rows = grid_engine.fetch_embedded_rows()
+        records, snapshot, mix = _wait_for("Elexon FUELINST", _fuelinst)
+        embedded_rows = _wait_for("NESO embedded forecast", grid_engine.fetch_embedded_rows)
         embedded = grid_engine.pick_embedded(embedded_rows, datetime.now(timezone.utc))
-        pvlive = grid_engine.fetch_pvlive_solar()
-        indo, indo_start = grid_engine.fetch_indo()
+        pvlive = _wait_for("PV_Live", grid_engine.fetch_pvlive_solar)
+        indo, indo_start = _wait_for("Elexon demand", grid_engine.fetch_indo)
 
         verdict = compute_verdict(mix, embedded)
         verdict["snapshot"] = snapshot

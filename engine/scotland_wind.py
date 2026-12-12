@@ -100,7 +100,7 @@ def _q(units: list[str]) -> str:
 
 def _metered(month: tuple[date, date], units: list[str]) -> list[dict]:
     a, z = month
-    return _get(f"{B1610_URL}?from={a}T00:00Z&to={z}T00:00Z&{_q(units)}")
+    return _get(f"{B1610_URL}?settlementDateFrom={a}T00:00Z&settlementDateTo={z}T00:00Z&{_q(units)}")
 
 
 def _pn(month: tuple[date, date], units: list[str]) -> list[dict]:
