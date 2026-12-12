@@ -2,7 +2,7 @@
  "source": "Elexon REMIT outage notices, https://data.elexon.co.uk/bmrs/api/v1/remit (import assets in data/interconnectors.json); latest revision of each notice",
  "coverage": {
   "from": "2025-01-01",
-  "to": "2026-12-18"
+  "to": "2026-12-19"
  },
  "notices": [
   {

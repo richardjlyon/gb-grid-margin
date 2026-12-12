@@ -1,7 +1,7 @@
 {
   "basis": "Transmission-system mix: settled FUELHH generation + net interconnector flow over transmission supply. Pumped-storage round-trip and embedded solar/wind are both excluded. This is NOT the live national-demand verdict and must not be compared to it: embedded solar is netted off national demand and cannot appear in a settled-data transmission share. Source: Elexon FUELHH (settled).",
   "source": "Elexon FUELHH (settled)",
-  "generated_utc": "2026-12-11T22:33:33.178971+00:00",
+  "generated_utc": "2026-12-12T04:53:09.936647+00:00",
   "no_solar_note": "Embedded solar is netted off national demand and absent from settled FUELHH; it cannot appear in a settled-data transmission share.",
   "signed_imports_note": "net_imports is a signed net flow: a net-export year is negative (e.g. 2022). Shares still sum to 100% but a pie/stacked chart must render net interconnectors as a signed bar, not a wedge.",
   "latest_year": 2026,
@@ -130,14 +130,14 @@
       "partial": false
     },
     "2026": {
-      "supply_mwh": 221435829.0,
+      "supply_mwh": 222266592.5,
       "shares_pct": {
-        "wind": 30.59,
-        "gas": 31.53,
-        "nuclear": 14.68,
+        "wind": 30.54,
+        "gas": 31.64,
+        "nuclear": 14.67,
         "biomass": 8.56,
-        "other": 4.26,
-        "net_imports": 10.38
+        "other": 4.27,
+        "net_imports": 10.33
       },
       "partial": true
     }
