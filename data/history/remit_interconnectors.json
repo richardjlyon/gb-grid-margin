@@ -7095,12 +7095,12 @@
   },
   {
    "mrid": "IFA202612041759G-ELXP-RMT-00000102",
-   "revision": 20,
+   "revision": 21,
    "asset": "I_IEG-FRAN1",
    "leg": "INTFR",
    "status": "Active",
    "normal_mw": 2000.0,
-   "available_mw": 1500.0,
+   "available_mw": 1000.0,
    "start": "2026-12-04T17:59:00Z",
    "end": "2026-12-31T23:00:00Z",
    "profile": [
@@ -7167,7 +7167,7 @@
    ],
    "type": "Unplanned",
    "cause": "Under Investigation",
-   "published": "2026-12-11T15:20:23Z"
+   "published": "2026-12-14T07:13:55Z"
   },
   {
    "mrid": "IFA202612140700G-ELXP-RMT-00000101",
