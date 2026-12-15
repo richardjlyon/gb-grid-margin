@@ -1757,14 +1757,14 @@
   },
   {
    "mrid": "2026102105240001-ELXP-RMT-20261021",
-   "revision": 8,
+   "revision": 9,
    "asset": "I_IEG-MOYL1",
    "leg": "INTIRL",
    "status": "Active",
    "normal_mw": 0.0,
    "available_mw": 250.0,
    "start": "2026-10-21T05:24:00Z",
-   "end": "2026-12-19T23:00:00Z",
+   "end": "2026-12-16T23:00:00Z",
    "profile": [
     [
      "2026-10-21T05:24:00Z",
@@ -1803,13 +1803,13 @@
     ],
     [
      "2026-12-13T23:00:00Z",
-     "2026-12-19T23:00:00Z",
+     "2026-12-16T23:00:00Z",
      250.0
     ]
    ],
    "type": "Unplanned",
-   "cause": "Detail: Original message posted 21/10/26 - Fault on pole one cable equipment. Under investigation.\r\n\r\nRevision 8 posted 4/12/26 - Completion of pole one cable equipment repair and reinstatement of cable protection.",
-   "published": "2026-12-04T16:40:03Z"
+   "cause": "Detail: Original message posted 21/10/26 - Fault on pole one cable equipment. Under investigation.\r\n\r\nRevision 9 posted 15/12/26 - Event end date updated to reflect expected return to full capacity.",
+   "published": "2026-12-15T14:36:24Z"
   },
   {
    "mrid": "2026102817230000-ELXP-RMT-00000001",
@@ -7095,12 +7095,12 @@
   },
   {
    "mrid": "IFA202612041759G-ELXP-RMT-00000102",
-   "revision": 21,
+   "revision": 22,
    "asset": "I_IEG-FRAN1",
    "leg": "INTFR",
    "status": "Active",
    "normal_mw": 2000.0,
-   "available_mw": 1000.0,
+   "available_mw": 1500.0,
    "start": "2026-12-04T17:59:00Z",
    "end": "2026-12-31T23:00:00Z",
    "profile": [
@@ -7135,14 +7135,14 @@
      1000.0
     ],
     [
-     "2026-12-09T19:59:00Z",
-     "2026-12-09T21:07:00Z",
-     500.0
-    ],
-    [
      "2026-12-09T21:07:00Z",
      "2026-12-10T08:00:00Z",
      1000.0
+    ],
+    [
+     "2026-12-09T19:59:00Z",
+     "2026-12-09T21:07:00Z",
+     500.0
     ],
     [
      "2026-12-10T08:00:00Z",
@@ -7156,33 +7156,33 @@
     ],
     [
      "2026-12-14T07:00:00Z",
-     "2026-12-15T16:00:00Z",
+     "2026-12-15T14:54:00Z",
      1000.0
     ],
     [
-     "2026-12-15T16:00:00Z",
+     "2026-12-15T14:54:00Z",
      "2026-12-31T23:00:00Z",
      1500.0
     ]
    ],
    "type": "Unplanned",
    "cause": "Under Investigation",
-   "published": "2026-12-14T07:13:55Z"
+   "published": "2026-12-15T15:04:30Z"
   },
   {
    "mrid": "IFA202612140700G-ELXP-RMT-00000101",
-   "revision": 2,
+   "revision": 3,
    "asset": "I_IEG-FRAN1",
    "leg": "INTFR",
-   "status": "Active",
+   "status": "Inactive",
    "normal_mw": 2000.0,
    "available_mw": 1000.0,
    "start": "2026-12-14T07:00:00Z",
-   "end": "2026-12-15T16:00:00Z",
+   "end": "2026-12-15T14:54:00Z",
    "profile": [],
    "type": "Planned",
    "cause": "Planned Maintenance Works",
-   "published": "2026-12-10T14:49:29Z"
+   "published": "2026-12-15T15:02:29Z"
   },
   {
    "mrid": "NSL130620251318G-ELXP-RMT-00050008",
