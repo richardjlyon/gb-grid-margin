@@ -3,11 +3,11 @@
   "cards": [
     {
       "slug": "live-balance",
-      "figure": "60%",
+      "figure": "51%",
       "label": "of Britain's grid was firm power \u2014 the rest depended on weather and imports, in roughly equal measure.",
       "kind": "live",
-      "version": "c8a37ef2d7",
-      "png": "/share/live-balance.png?v=c8a37ef2d7"
+      "version": "3d47a99a48",
+      "png": "/share/live-balance.png?v=3d47a99a48"
     },
     {
       "slug": "recent-lull",
