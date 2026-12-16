@@ -1,10 +1,10 @@
 {
   "basis": "Daily wind capacity factor = mean-power of (transmission WIND [Elexon FUELHH, settled] + embedded wind [NESO outturn]) over the day's joined half-hours / DUKES total UK wind nameplate (annual-step). Combined basis: a true load factor, artifact-free across years (unlike the transmission-only lower bound). A lull is a run of consecutive days with CF below 10%; severity is the lowest CF reached (below 5% = severe). Supersedes the former stripe/tally figures.",
   "source": "Elexon FUELHH (settled) + NESO embedded wind / DUKES 6.2 wind nameplate (annual-step)",
-  "generated_utc": "2026-12-15T19:03:59.376699+00:00",
+  "generated_utc": "2026-12-16T01:31:52.362863+00:00",
   "range": {
     "from": "2016-01-01",
-    "to": "2026-11-20"
+    "to": "2026-11-21"
   },
   "partial_years": [
     2026
@@ -4403,7 +4403,7 @@
         0.2755,
         0.2988,
         0.1449,
-        null,
+        0.1148,
         null,
         null,
         null,
@@ -6483,7 +6483,7 @@
       "2025": 3,
       "2026": 3
     },
-    "mean_cf": 0.2926,
+    "mean_cf": 0.2925,
     "below_10pct_days": 438,
     "below_5pct_days": 81
   }
