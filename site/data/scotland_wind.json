@@ -1,7 +1,7 @@
 {
   "basis": "Scottish wind = every transmission-connected wind unit in Elexon's register whose grid zone is North Scotland (_P) or South Scotland (_N); the zone comes from gspGroupId where Elexon fills it and otherwise from the unit's transmission loss factor, which Elexon sets per zone. Output = Elexon B1610 settlement meter data, latest settlement run. Capacity = registered capacity of the units that generated in the month. Planned output = Final Physical Notification (FPN). What the wind allowed = the larger of metered and planned output, so a farm paid to switch off is not counted as becalmed. A calm is a run of half-hours in which what the wind allowed stayed below 10% of capacity. Firm = metered Torness + Peterhead. Small distribution-connected wind is not metered by Elexon and is not included.",
   "source": "Elexon B1610 (settlement meter data) + PN (physical notifications) + BM unit register",
-  "generated_utc": "2026-12-17T04:02:10.644308+00:00",
+  "generated_utc": "2026-12-17T10:33:22.728263+00:00",
   "range": {
     "from": "2019-03-01",
     "to": "2026-12-09"
@@ -3274,7 +3274,7 @@
         0.586,
         0.747,
         0.5157,
-        0.2295,
+        0.2308,
         0.3863,
         0.131,
         0.1514,
@@ -5091,7 +5091,7 @@
     "half_hours": 17472,
     "fleet_mw": 13286,
     "mean_mw": 2962,
-    "metered_mean_cf": 0.2134,
+    "metered_mean_cf": 0.2135,
     "mean_cf": 0.3277,
     "hours_below_10pct": 1513.0,
     "hours_below_5pct": 549.5,
@@ -5305,7 +5305,7 @@
     "rest_below_10pct": 154,
     "rest_below_15pct": 236,
     "rest_mean_cf_on_those_days": 0.1615,
-    "rest_mean_cf_all_days": 0.3004
+    "rest_mean_cf_all_days": 0.3003
   },
   "coverage": {
     "year": 2025,
