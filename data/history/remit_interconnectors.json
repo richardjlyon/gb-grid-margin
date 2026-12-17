@@ -1757,14 +1757,14 @@
   },
   {
    "mrid": "2026102105240001-ELXP-RMT-20261021",
-   "revision": 10,
+   "revision": 11,
    "asset": "I_IEG-MOYL1",
    "leg": "INTIRL",
    "status": "Active",
    "normal_mw": 0.0,
    "available_mw": 250.0,
    "start": "2026-10-21T05:24:00Z",
-   "end": "2026-12-17T23:00:00Z",
+   "end": "2026-12-17T15:50:00Z",
    "profile": [
     [
      "2026-10-21T05:24:00Z",
@@ -1808,13 +1808,13 @@
     ],
     [
      "2026-12-16T23:00:00Z",
-     "2026-12-17T23:00:00Z",
+     "2026-12-17T15:50:00Z",
      250.0
     ]
    ],
    "type": "Unplanned",
-   "cause": "Detail: Original message posted 21/10/26 - Fault on pole one cable equipment. Under investigation.\r\n\r\nRevision 10 posted 16/12/26 - Event end date updated to reflect expected return to full capacity.",
-   "published": "2026-12-16T15:14:13Z"
+   "cause": "Detail: Original message posted 21/10/26 - Fault on pole one cable equipment. Under investigation.\r\n\r\nRevision 11 posted 17/12/26 - Moyle back to full capacity as of 15:50 17/12/16.",
+   "published": "2026-12-17T16:21:39Z"
   },
   {
    "mrid": "2026102817230000-ELXP-RMT-00000001",
