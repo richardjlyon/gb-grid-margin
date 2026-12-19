@@ -3,10 +3,10 @@
   "source": "Elexon FUELHH net interconnector flow \u00d7 Elexon system (cash-out) price, settled, back to 2016",
   "metric_label": "net imported energy valued at the GB system price",
   "caveat": "Net imported energy valued at the GB system (cash-out) price \u2014 not the contractual cost of the imports, which clear in the day-ahead auction.",
-  "generated_utc": "2026-12-18T21:29:14.420312+00:00",
+  "generated_utc": "2026-12-19T03:17:50.780867+00:00",
   "range": {
     "first": "2016-01-01",
-    "last": "2026-12-13"
+    "last": "2026-12-14"
   },
   "partial_years": [
     2026
@@ -21,12 +21,12 @@
     ]
   },
   "distribution": {
-    "p10": 698772.0,
-    "p25": 1915234.7,
-    "p50": 3250810.8,
-    "p75": 7182240.0,
-    "p90": 11286670.6,
-    "mean": 5020771.3
+    "p10": 697953.7,
+    "p25": 1914153.0,
+    "p50": 3247875.0,
+    "p75": 7181142.4,
+    "p90": 11275867.7,
+    "mean": 5019528.3
   },
   "carpet": {
     "years": [
@@ -4440,7 +4440,7 @@
         17630527.9,
         8035836.7,
         7889008.8,
-        null,
+        47818.6,
         null,
         null,
         null,
@@ -4511,8 +4511,8 @@
       "2023": 2658141582.8,
       "2024": 2567642834.3,
       "2025": 2645874927.1,
-      "2026": 3137604673.1
+      "2026": 3137652491.7
     },
-    "year_to_date": 3137604673.1
+    "year_to_date": 3137652491.7
   }
 }
