@@ -3,11 +3,11 @@
   "cards": [
     {
       "slug": "live-balance",
-      "figure": "71%",
-      "label": "of Britain's grid ran on firm power \u2014 gas, nuclear and biomass that answer on demand.",
+      "figure": "64%",
+      "label": "of Britain's grid was firm power \u2014 the rest depended on weather and imports, in roughly equal measure.",
       "kind": "live",
-      "version": "74ab965247",
-      "png": "/share/live-balance.png?v=74ab965247"
+      "version": "b06d38f953",
+      "png": "/share/live-balance.png?v=b06d38f953"
     },
     {
       "slug": "recent-lull",
