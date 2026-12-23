@@ -1,13 +1,13 @@
 {
-  "asof": "22 December 2026",
+  "asof": "23 December 2026",
   "cards": [
     {
       "slug": "live-balance",
-      "figure": "67%",
-      "label": "of Britain's grid ran on firm power \u2014 gas, nuclear and biomass that answer on demand.",
+      "figure": "43%",
+      "label": "of Britain's grid was firm power \u2014 the rest depended on weather and imports, in roughly equal measure.",
       "kind": "live",
-      "version": "b183c33aa5",
-      "png": "/share/live-balance.png?v=b183c33aa5"
+      "version": "eaec8383a5",
+      "png": "/share/live-balance.png?v=eaec8383a5"
     },
     {
       "slug": "recent-lull",
