@@ -3,11 +3,11 @@
   "cards": [
     {
       "slug": "live-balance",
-      "figure": "64%",
+      "figure": "72%",
       "label": "of Britain's grid depended on weather and imports \u2014 wind, solar and interconnectors that fall away together.",
       "kind": "live",
-      "version": "005dbf88f1",
-      "png": "/share/live-balance.png?v=005dbf88f1"
+      "version": "c28fb17b59",
+      "png": "/share/live-balance.png?v=c28fb17b59"
     },
     {
       "slug": "recent-lull",
