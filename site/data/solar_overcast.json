@@ -2,8 +2,8 @@
   "basis": "Per (week-of-year, settlement-period) cell: the empirical distribution of half-hourly solar capacity factor (embedded solar / NESO embedded-solar capacity) over the whole record, pooled across a +/-1-week window. p25 = the relative overcast line (live CF below it = the cloudiest quarter for this slot); ceiling = P95 of the cell, a robust clear-sky reference (not the raw max). The OVERCAST lamp trips below p25 and reads live CF / ceiling as '% of a clear day'. Night / low-sun cells (ceiling <= 0.05) are null \u2014 a daytime-only instrument. Entirely empirical; no clear-sky physics model.",
   "source": "NESO embedded solar / NESO embedded-solar capacity (settled outturn, whole record)",
   "seam_note": "The live lamp reads NESO's embedded FORECAST capacity factor; this grid is settled OUTTURN \u2014 the same measure, a forecast-vs-settlement seam.",
-  "generated_utc": "2026-12-24T22:23:31.364208+00:00",
-  "rows": 191328,
+  "generated_utc": "2026-12-25T03:59:42.257433+00:00",
+  "rows": 191376,
   "weeks": 52,
   "periods": 48,
   "day_floor": 0.05,
@@ -5464,19 +5464,19 @@
         0.3475
       ],
       [
-        0.0965,
+        0.0964,
         0.3561
       ],
       [
-        0.0958,
+        0.0951,
         0.3516
       ],
       [
-        0.0904,
+        0.0892,
         0.3347
       ],
       [
-        0.0763,
+        0.0754,
         0.2937
       ],
       [
@@ -5484,15 +5484,15 @@
         0.2522
       ],
       [
-        0.0439,
+        0.0436,
         0.196
       ],
       [
-        0.0273,
+        0.0266,
         0.1257
       ],
       [
-        0.0113,
+        0.0112,
         0.0629
       ],
       null,
@@ -5560,27 +5560,27 @@
         0.3399
       ],
       [
-        0.0827,
+        0.0825,
         0.3306
       ],
       [
-        0.0769,
+        0.0757,
         0.314
       ],
       [
-        0.0636,
+        0.0635,
         0.2814
       ],
       [
-        0.0542,
+        0.0526,
         0.2319
       ],
       [
-        0.0349,
+        0.0345,
         0.1759
       ],
       [
-        0.0211,
+        0.0192,
         0.1041
       ],
       null,
@@ -5649,27 +5649,27 @@
         0.3306
       ],
       [
-        0.0808,
+        0.0794,
         0.312
       ],
       [
-        0.0731,
+        0.073,
         0.2834
       ],
       [
-        0.0639,
+        0.0636,
         0.2555
       ],
       [
-        0.0479,
+        0.0477,
         0.2138
       ],
       [
-        0.0321,
+        0.0315,
         0.1573
       ],
       [
-        0.017,
+        0.0163,
         0.0921
       ],
       null,
