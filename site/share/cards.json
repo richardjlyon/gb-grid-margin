@@ -1,13 +1,13 @@
 {
-  "asof": "27 December 2026",
+  "asof": "28 December 2026",
   "cards": [
     {
       "slug": "live-balance",
-      "figure": "62%",
+      "figure": "67%",
       "label": "of Britain's grid depended on weather and imports \u2014 wind, solar and interconnectors that fall away together.",
       "kind": "live",
-      "version": "6d31887088",
-      "png": "/share/live-balance.png?v=6d31887088"
+      "version": "7cfe1ece5e",
+      "png": "/share/live-balance.png?v=7cfe1ece5e"
     },
     {
       "slug": "recent-lull",
