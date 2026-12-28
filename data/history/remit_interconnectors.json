@@ -369,6 +369,27 @@
    "published": "2026-11-30T09:36:16Z"
   },
   {
+   "mrid": "10X1001A1001A58S-ELXP-RMT-26122902",
+   "revision": 1,
+   "asset": "I_IBG-BRTN1",
+   "leg": "INTNED",
+   "status": "Active",
+   "normal_mw": 1016.0,
+   "available_mw": 0.0,
+   "start": "2026-12-29T07:00:00Z",
+   "end": "2026-12-29T08:00:00Z",
+   "profile": [
+    [
+     "2026-12-29T07:00:00Z",
+     "2026-12-29T08:00:00Z",
+     0.0
+    ]
+   ],
+   "type": "Unplanned",
+   "cause": "Unplanned outage: Foreseen maintenance",
+   "published": "2026-12-28T10:47:32Z"
+  },
+  {
    "mrid": "10X1001C--00004R-ELXP-RMT-22071101",
    "revision": 3,
    "asset": "I_ING-NEMO1",
