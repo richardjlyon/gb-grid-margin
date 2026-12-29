@@ -1,10 +1,10 @@
 {
   "basis": "Scottish wind = every transmission-connected wind unit in Elexon's register whose grid zone is North Scotland (_P) or South Scotland (_N); the zone comes from gspGroupId where Elexon fills it and otherwise from the unit's transmission loss factor, which Elexon sets per zone. Output = Elexon B1610 settlement meter data, latest settlement run. Capacity = registered capacity of the units that generated in the month. Planned output = Final Physical Notification (FPN). What the wind allowed = the larger of metered and planned output, so a farm paid to switch off is not counted as becalmed. A calm is a run of half-hours in which what the wind allowed stayed below 10% of capacity. Firm = metered Torness + Peterhead. Small distribution-connected wind is not metered by Elexon and is not included.",
   "source": "Elexon B1610 (settlement meter data) + PN (physical notifications) + BM unit register",
-  "generated_utc": "2026-12-29T01:24:41.956297+00:00",
+  "generated_utc": "2026-12-29T14:19:39.081116+00:00",
   "range": {
     "from": "2019-03-01",
-    "to": "2026-12-17"
+    "to": "2026-12-20"
   },
   "partial_years": [
     2019,
@@ -3309,7 +3309,7 @@
         0.6986,
         0.5412,
         0.2444,
-        0.1478,
+        0.1504,
         0.2652,
         0.336,
         0.1698,
@@ -3324,9 +3324,9 @@
         0.5321,
         0.461,
         0.6779,
-        null,
-        null,
-        null,
+        0.548,
+        0.3048,
+        0.3659,
         null,
         null,
         null,
@@ -5086,16 +5086,16 @@
     "lulls_7d_plus": 6
   },
   "year": {
-    "from": "2025-12-18",
-    "to": "2026-12-17",
+    "from": "2025-12-21",
+    "to": "2026-12-20",
     "half_hours": 17472,
     "fleet_mw": 13998,
-    "mean_mw": 2969,
-    "metered_mean_cf": 0.2135,
-    "mean_cf": 0.327,
-    "hours_below_10pct": 1527.5,
-    "hours_below_5pct": 557.0,
-    "share_below_10pct": 0.1749,
+    "mean_mw": 2968,
+    "metered_mean_cf": 0.2134,
+    "mean_cf": 0.3261,
+    "hours_below_10pct": 1538.5,
+    "hours_below_5pct": 558.5,
+    "share_below_10pct": 0.1761,
     "spells_24h_plus": 15,
     "longest_calm": {
       "start": "2026-07-11",
@@ -5109,16 +5109,16 @@
       "fpn_mean_mw": 639,
       "firm_mean_mw": 1852
     },
-    "avail_mean_mw": 4550,
+    "avail_mean_mw": 4540,
     "lowest": {
       "date": "2026-07-16",
       "sp": 18,
       "mw": 39,
       "fleet_mw": 14067
     },
-    "calm_fpn_mean_mw": 792,
-    "calm_metered_mean_mw": 674,
-    "calm_firm_mean_mw": 1599
+    "calm_fpn_mean_mw": 793,
+    "calm_metered_mean_mw": 675,
+    "calm_firm_mean_mw": 1593
   },
   "year_spells": [
     {
