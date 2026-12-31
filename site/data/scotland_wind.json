@@ -1,10 +1,10 @@
 {
   "basis": "Scottish wind = every transmission-connected wind unit in Elexon's register whose grid zone is North Scotland (_P) or South Scotland (_N); the zone comes from gspGroupId where Elexon fills it and otherwise from the unit's transmission loss factor, which Elexon sets per zone. Output = Elexon B1610 settlement meter data, latest settlement run. Capacity = registered capacity of the units that generated in the month. Planned output = Final Physical Notification (FPN). What the wind allowed = the larger of metered and planned output, so a farm paid to switch off is not counted as becalmed. A calm is a run of half-hours in which what the wind allowed stayed below 10% of capacity. Firm = metered Torness + Peterhead. Small distribution-connected wind is not metered by Elexon and is not included.",
   "source": "Elexon B1610 (settlement meter data) + PN (physical notifications) + BM unit register",
-  "generated_utc": "2026-12-31T04:31:46.462484+00:00",
+  "generated_utc": "2026-12-31T13:43:35.904166+00:00",
   "range": {
     "from": "2019-03-01",
-    "to": "2026-12-21"
+    "to": "2026-12-22"
   },
   "partial_years": [
     2019,
@@ -3312,8 +3312,8 @@
         0.1504,
         0.2669,
         0.3381,
-        0.1698,
-        0.2511,
+        0.1722,
+        0.2516,
         null,
         0.4026,
         0.4344,
@@ -3328,7 +3328,7 @@
         0.3048,
         0.3659,
         0.2855,
-        null,
+        0.4188,
         null,
         null,
         null,
@@ -5086,13 +5086,13 @@
     "lulls_7d_plus": 6
   },
   "year": {
-    "from": "2025-12-22",
-    "to": "2026-12-21",
+    "from": "2025-12-23",
+    "to": "2026-12-22",
     "half_hours": 17472,
     "fleet_mw": 13998,
-    "mean_mw": 2968,
-    "metered_mean_cf": 0.2134,
-    "mean_cf": 0.3259,
+    "mean_mw": 2970,
+    "metered_mean_cf": 0.2135,
+    "mean_cf": 0.3261,
     "hours_below_10pct": 1541.5,
     "hours_below_5pct": 560.5,
     "share_below_10pct": 0.1765,
@@ -5109,7 +5109,7 @@
       "fpn_mean_mw": 639,
       "firm_mean_mw": 1852
     },
-    "avail_mean_mw": 4537,
+    "avail_mean_mw": 4540,
     "lowest": {
       "date": "2026-07-16",
       "sp": 18,
