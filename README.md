@@ -1,106 +1,83 @@
-# GB Grid Margin
+<div align="center">
 
-**Live at [gridmargin.co.uk](https://gridmargin.co.uk).**
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-dark.png">
+    <img alt="GB Grid Margin — Britain's electricity grid reliability, live" src="docs/assets/hero-light.png" width="900">
+  </picture>
+</h1>
 
-A live, public dashboard that reads Britain's electricity grid for **reliability** — not how
-clean the power is, but whether you can count on it. In plain numbers: how much of the
-country's electricity, at any moment, comes from firm, dispatchable power available whatever
-the weather (gas, nuclear, biomass), and how much leans on wind, solar and imports — the
-sources that fall away together when a cold, still spell settles over north-west Europe.
+**A live public monitor reading Great Britain's electricity grid for reliability — not how clean the power is, but whether you can count on it.<br>Every figure traces directly to Elexon, NESO, or DUKES. Nothing is modelled.**
 
-GB Grid Margin is built on one rule: **every figure traces to a public Elexon, NESO or DUKES
-dataset and can be checked.** The data sources, the formulas and the code are all open. No
-figure on the site is modelled — each one is measured.
+[![Live Site](https://img.shields.io/badge/live-gridmargin.co.uk-bf4520?style=flat-square)](https://gridmargin.co.uk)
+[![Python](https://img.shields.io/badge/python-3.12%2B-2d3142?style=flat-square&logo=python&logoColor=white)](pyproject.toml)
+[![Data Sources](https://img.shields.io/badge/data-Elexon%20%C2%B7%20NESO%20%C2%B7%20DUKES-555555?style=flat-square)](engine/NOTES.md)
 
-A companion to *The Energy Trap*, and sibling to the [Subsidy Clock](https://subsidyclock.co.uk):
-the Clock measures the cost of energy policy; this measures the risk.
+**[Live Monitor](https://gridmargin.co.uk) · [Methodology](https://gridmargin.co.uk/methodology) · [Engine Notes](engine/NOTES.md)**
 
-## How it works (hybrid)
+[How it works](#how-it-works) · [Quickstart](#quickstart) · [Data sources](#data-sources) · [What it does not do](#what-it-does-not-do) · [About](#about)
 
-- **History layer (daily).** A scheduled job pulls settled half-hourly generation (FUELHH),
-  interconnector flows and demand after Elexon publishes them, appends to a committed
-  data store, recomputes the derived series, and writes static JSON the site reads.
-- **Live layer (in-browser, ~5 min).** The page fetches the latest 5-minute generation
-  snapshot (FUELINST), demand and interconnector flows directly from Elexon and renders the
-  live figures. A build-written `latest.json` is the fallback.
+<code>uv sync && uv run python -m engine.grid_engine</code>
 
-### Direct browser fetch
+<br><br>
 
-Elexon's BMRS Insights API (`data.elexon.co.uk`) sends `Access-Control-Allow-Origin: *` and
-permits CORS preflight, so the live layer fetches Elexon directly from the browser — no proxy.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/gb-grid-margin-architecture-dark.png">
+  <img src="docs/assets/gb-grid-margin-architecture-light.png" alt="GB Grid Margin hybrid architecture: Elexon BMRS and NESO/DUKES feeding a daily settled FUELHH history store alongside direct 5-minute in-browser CORS fetches of FUELINST" width="900">
+</picture>
 
-## Layout
+</div>
 
-```
-engine/        Python data engine (retrieval, compute, site-data build)
-engine/NOTES.md  Methodology decisions and known limitations
-site/          Static dashboard (no framework, no bundler)
-site/data/     Build-written JSON consumed by the site
-data/          Committed reference data (capacity figures, append-only store)
-tests/         Engine tests (methodology guards, feed-boundary models)
-```
+<br>
 
-## Running
+## How it works
 
-The engine is a [uv](https://docs.astral.sh/uv/) project. From the repo root:
+GB Grid Margin separates **firm, dispatchable power** (gas, nuclear, biomass — available regardless of the weather) from **weather-dependent supply and interruptible imports** (wind, solar, interconnectors — which fall away together during a cold, still European anticyclone).
 
-```
+It runs on a two-layer hybrid architecture with zero backend proxy:
+
+- **History layer (daily settled):** A scheduled job pulls settled half-hourly generation (`FUELHH`), interconnector flows, and demand from Elexon, appends to an immutable annual store (`data/history/fuelhh_YYYY.csv`, back to 2016-01-01), validates against `known_gaps.csv`, and writes static JSON for the dashboard.
+- **Live layer (in-browser, ~5 min):** Because Elexon's BMRS Insights API (`data.elexon.co.uk`) sends `Access-Control-Allow-Origin: *`, the browser fetches 5-minute `FUELINST` generation and `SYSWARN` scarcity notices directly — falling back to build-written `latest.json` if the feed stalls.
+
+---
+
+## Quickstart
+
+Requires [uv](https://docs.astral.sh/uv/).
+
+```bash
 uv sync                                   # create the environment
-uv run python -m engine.grid_engine       # print the live verdict
+uv run python -m engine.grid_engine       # print the live grid verdict
 uv run python -m engine.history append    # append newly-settled half-hours to the store
-uv run python -m engine.history validate  # check the store (counts, gaps, duplicates)
-uv run pytest                             # run the tests
+uv run python -m engine.history validate  # verify counts, known gaps, and zero duplicates
+uv run pytest                             # run methodology guards and tests
 ```
 
-The settled history store lives in `data/history/` (`fuelhh_YYYY.csv`, wide, one row per
-half-hour, back to 2016-01-01 — the Elexon clean-data edge). `known_gaps.csv` is the frozen
-record of half-hours Elexon never published; `validate` passes on those but fails on any new gap.
+---
 
 ## Data sources
 
-- **FUELINST** — 5-minute transmission generation by fuel type (live layer).
-- **FUELHH** — settled half-hourly generation by fuel type (history layer).
-- **Interconnectors** — the `INT*` fuel types (net import/export flows).
-- **Capacity (nameplate)** — installed wind and solar capacity from DUKES 2025 (Table 6.2,
-  UK), used as the denominator for capacity-factor figures. The end-2024 anchor (live layer) is
-  in `data/nameplate.json`; the 2009–2024 annual series (historical capacity factors, applied
-  annual-step) is in `data/nameplate_series.json`. Cited and dated.
-- **Solar** — not present in FUELINST (embedded solar is netted off demand). The published
-  figure is NESO's embedded estimate, cross-checked at build time against Sheffield Solar
-  PV_Live. See `engine/NOTES.md`.
+| Feed / dataset | Layer | Purpose |
+|---|---|---|
+| **Elexon `FUELINST`** | Live (~5 min) | Real-time transmission generation by fuel type and interconnector (`INT*`) |
+| **Elexon `SYSWARN`** | Live | Active Electricity Margin Notice (EMN) and Capacity Market Notice (CMN) lamp |
+| **Elexon `FUELHH`** | Daily settled | Append-only half-hourly generation history back to 2016-01-01 |
+| **NESO embedded solar** | Live & daily | Embedded solar estimate (cross-checked at build time against Sheffield Solar PV_Live) |
+| **DUKES Table 6.2** | Reference | Installed wind and solar nameplate capacity (`data/nameplate.json`, `data/nameplate_series.json`) |
 
-## Methodology and provenance
+---
 
-Each published figure carries a source line and a "last updated" timestamp. The formulas and
-their datasets are documented in `engine/NOTES.md` and on the site's methodology page.
-Build-time checks reject implausible values so a bad pull fails loudly rather than publishing
-silently.
+## What it does not do
 
-## Status
+- **Zero modelling or forecasting.** Every figure on [gridmargin.co.uk](https://gridmargin.co.uk) is measured from official feeds; forward system stress-testing lives in **[GridSim](https://gridsim.co.uk)**.
+- **No silent bad pulls.** Build-time checks reject implausible values and unexpected gaps rather than publishing broken snapshots. Open methodology notes live in [`engine/NOTES.md`](engine/NOTES.md).
 
-The dashboard and engine are built, tested, and live: three sections — the reliability gauge, the
-capacity trap, and wind unreliability — on the live and settled layers, with a full methodology
-page. The settled layer refreshes daily via a scheduled job that appends newly-settled half-hours,
-rebuilds the derived series, and publishes. Open methodology decisions are tracked in `engine/NOTES.md`.
+---
 
-## Changelog
+## About
 
-### 0.2.0 — 2026-07-09
+Built by **Richard Lyon** — energy economist, former oil and gas operations manager, and author of [*The Energy Trap*](https://richardlyon.net/).
 
-- Operational-warnings scarcity ladder corrected: removed the obsolete NISM (Notice of
-  Insufficient System Margin) tier — National Grid retired it in 2016; it was the Electricity
-  Margin Notice's predecessor, not a separate or more-severe notice.
-- Live scarcity lamp fixed to query the Elexon SYSWARN feed by warning type, so an in-force
-  EMN/CMN is detected reliably rather than only when it happens to be the most recent notice of
-  any type.
-- Scarcity lamp shows a steady authoritative red while an EMN or CMN is in force (the rapid
-  pulse dropped), kept distinct from the amber computed lamps; which notice it is appears in the
-  label text and the dot shape — EMN a filled dot, CMN a hollow ring. A hotter red is reserved
-  for the future HRDR/DCI emergency tier.
-- Corrected the methodology wording that described the SYSWARN feed as "active-only".
+GB Grid Margin is part of an open-model suite on the GB electricity system alongside **[The Subsidy Clock](https://subsidyclock.co.uk)** (policy cost), **[GridSim](https://gridsim.co.uk)** (40-year system simulator), and the **[Affordable Energy Report Series](https://richardlyon.net/programmes/affordable-energy/)**.
 
-## Licence
-
-- **Code** — [MIT](LICENSE). Use it freely.
-- **Derived figures and series** (the JSON this project computes and publishes) — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): reuse with attribution to GB Grid Margin.
-- **Raw data** — Elexon (BMRS), NESO and DUKES remain under their own terms; this project does not relicense them.
+For board briefings, independent plan reviews, or commissioned energy studies, see **[richardlyon.net/consulting](https://richardlyon.net/consulting/)**.
