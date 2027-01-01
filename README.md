@@ -9,9 +9,9 @@
 
 **A live public monitor reading Great Britain's electricity grid for reliability — not how clean the power is, but whether you can count on it.<br>Every figure traces directly to Elexon, NESO, or DUKES. Nothing is modelled.**
 
-[![Live Site](https://img.shields.io/badge/live-gridmargin.co.uk-bf4520?style=flat-square)](https://gridmargin.co.uk)
-[![Python](https://img.shields.io/badge/python-3.12%2B-2d3142?style=flat-square&logo=python&logoColor=white)](pyproject.toml)
-[![Data Sources](https://img.shields.io/badge/data-Elexon%20%C2%B7%20NESO%20%C2%B7%20DUKES-555555?style=flat-square)](engine/NOTES.md)
+[![Live Site](https://img.shields.io/badge/live-gridmargin.co.uk-8F2427?style=flat-square)](https://gridmargin.co.uk)
+[![Python](https://img.shields.io/badge/python-3.12%2B-141413?style=flat-square&logo=python&logoColor=white)](pyproject.toml)
+[![Data Sources](https://img.shields.io/badge/data-Elexon%20%C2%B7%20NESO%20%C2%B7%20DUKES-1C3554?style=flat-square)](engine/NOTES.md)
 
 **[Live Monitor](https://gridmargin.co.uk) · [Methodology](https://gridmargin.co.uk/methodology) · [Engine Notes](engine/NOTES.md)**
 
@@ -76,8 +76,8 @@ uv run pytest                             # run methodology guards and tests
 
 ## About
 
-Built by **Richard Lyon** — energy economist, former oil and gas operations manager, and author of [*The Energy Trap*](https://richardlyon.net/).
+Built by **Richard Lyon** — energy economist, former energy executive, and author of [*The Energy Trap*](https://richardlyon.net/).
 
 GB Grid Margin is part of an open-model suite on the GB electricity system alongside **[The Subsidy Clock](https://subsidyclock.co.uk)** (policy cost), **[GridSim](https://gridsim.co.uk)** (40-year system simulator), and the **[Affordable Energy Report Series](https://richardlyon.net/programmes/affordable-energy/)**.
 
-For board briefings, independent plan reviews, or commissioned energy studies, see **[richardlyon.net/consulting](https://richardlyon.net/consulting/)**.
+Published research and essays live at **[richardlyon.net](https://richardlyon.net/)**. For speaking or independent advisory enquiries, see **[richardlyon.net/consulting](https://richardlyon.net/consulting/)**.
